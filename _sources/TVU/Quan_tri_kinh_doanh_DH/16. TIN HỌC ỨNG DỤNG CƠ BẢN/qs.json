@@ -12,7 +12,8 @@
       "Bo mạch chủ",
       "Vỏ máy tính"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ nhớ</span> <div class=\"note\">Bộ nhớ (RAM, ROM, ổ cứng) là thiết bị vật lý dùng để lưu trữ dữ liệu và chương trình.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ nhớ</span> <div class=\"note\">Bộ nhớ (RAM, ROM, ổ cứng) là thiết bị vật lý dùng để lưu trữ dữ liệu và chương trình.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -27,7 +28,8 @@
       "Thanh ghi",
       "Bo mạch chủ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bàn phím</span> <div class=\"note\">Bàn phím là thiết bị nhập dữ liệu cơ bản nhất của máy tính.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bàn phím</span> <div class=\"note\">Bàn phím là thiết bị nhập dữ liệu cơ bản nhất của máy tính.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -42,7 +44,8 @@
       "Mozilla Firefox",
       "<span class=\"answer-keyword\">Trojan Horse</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trojan Horse</span> <div class=\"note\">Trojan Horse là một loại phần mềm độc hại ngụy trang dưới dạng phần mềm hợp pháp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trojan Horse</span> <div class=\"note\">Trojan Horse là một loại phần mềm độc hại ngụy trang dưới dạng phần mềm hợp pháp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -57,7 +60,8 @@
       "TCP/IP (Transmission Control Protocol/Internet Protocol)",
       "<span class=\"answer-keyword\">IM</span> (Instant Messaging)"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">IM</span> (Instant Messaging) <div class=\"note\">IM (Instant Messaging) là dịch vụ nhắn tin tức thời qua mạng Internet.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">IM</span> (Instant Messaging) <div class=\"note\">IM (Instant Messaging) là dịch vụ nhắn tin tức thời qua mạng Internet.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -72,7 +76,8 @@
       "Khối điều khiển",
       "Bộ nhớ trung gian"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Khối <span class=\"answer-keyword\">tính toán số học và logic</span> <div class=\"note\">ALU (Arithmetic-Logic Unit) là khối chuyên đảm nhận các phép tính số học và phép toán logic trong CPU.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Khối <span class=\"answer-keyword\">tính toán số học và logic</span> <div class=\"note\">ALU (Arithmetic-Logic Unit) là khối chuyên đảm nhận các phép tính số học và phép toán logic trong CPU.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -87,7 +92,8 @@
       "ALU (Arithmetic-Logic Unit)",
       "<span class=\"answer-keyword\">CU</span> (Control Unit)"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CU</span> (Control Unit) <div class=\"note\">CU (Control Unit) là khối điều khiển, đóng vai trò giải mã lệnh và điều phối hoạt động của toàn hệ thống.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CU</span> (Control Unit) <div class=\"note\">CU (Control Unit) là khối điều khiển, đóng vai trò giải mã lệnh và điều phối hoạt động của toàn hệ thống.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -102,7 +108,8 @@
       "1",
       "<span class=\"answer-keyword\">3</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3</span> <div class=\"note\">CPU thường gồm 3 bộ phận chính: Khối điều khiển (CU), Khối tính toán số học và logic (ALU), và Các thanh ghi (Registers).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3</span> <div class=\"note\">CPU thường gồm 3 bộ phận chính: Khối điều khiển (CU), Khối tính toán số học và logic (ALU), và Các thanh ghi (Registers).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -117,7 +124,8 @@
       "Unix",
       "Linux"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Google Chrome</span> <div class=\"note\">Google Chrome là trình duyệt web (phần mềm ứng dụng), trong khi Windows 10, Unix, Linux là hệ điều hành.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Google Chrome</span> <div class=\"note\">Google Chrome là trình duyệt web (phần mềm ứng dụng), trong khi Windows 10, Unix, Linux là hệ điều hành.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -132,7 +140,8 @@
       "<span class=\"answer-keyword\">Dấu huyền</span>",
       "Dấu sắc"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dấu huyền</span> <div class=\"note\">Trong bảng gõ Telex: s (sắc), f (huyền), r (hỏi), x (ngã), j (nặng).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dấu huyền</span> <div class=\"note\">Trong bảng gõ Telex: s (sắc), f (huyền), r (hỏi), x (ngã), j (nặng).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -147,7 +156,8 @@
       "Ctrl + P",
       "Ctrl + C"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + V</span> <div class=\"note\">Ctrl + V dùng để dán (Paste) dữ liệu đã được copy.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + V</span> <div class=\"note\">Ctrl + V dùng để dán (Paste) dữ liệu đã được copy.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -162,7 +172,8 @@
       "Alt + Shift",
       "<span class=\"answer-keyword\">Ctrl + Shift</span> + F6"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + Shift</span> <div class=\"note\">Mặc định Unikey sử dụng tổ hợp phím Ctrl + Shift hoặc Alt + Z để chuyển đổi nhanh giữa tiếng Việt và tiếng Anh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + Shift</span> <div class=\"note\">Mặc định Unikey sử dụng tổ hợp phím Ctrl + Shift hoặc Alt + Z để chuyển đổi nhanh giữa tiếng Việt và tiếng Anh.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -177,7 +188,8 @@
       "<span class=\"answer-keyword\">Tập tin</span>",
       "Thư mục"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tập tin</span> <div class=\"note\">Chỉ có tập tin (file) mới có phần mở rộng (extension) để hệ điều hành nhận biết định dạng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tập tin</span> <div class=\"note\">Chỉ có tập tin (file) mới có phần mở rộng (extension) để hệ điều hành nhận biết định dạng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -192,7 +204,8 @@
       "Properties",
       "<span class=\"answer-keyword\">Restore</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Restore</span> <div class=\"note\">Lệnh Restore dùng để khôi phục các file/folder đã bị xóa vào Recycle Bin trở về vị trí ban đầu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Restore</span> <div class=\"note\">Lệnh Restore dùng để khôi phục các file/folder đã bị xóa vào Recycle Bin trở về vị trí ban đầu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -207,7 +220,8 @@
       "<span class=\"answer-keyword\">Time</span>",
       "Currency"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Time</span> <div class=\"note\">Thẻ Time trong Customize Format cho phép định dạng lại kiểu hiển thị thời gian (giờ, phút, giây).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Time</span> <div class=\"note\">Thẻ Time trong Customize Format cho phép định dạng lại kiểu hiển thị thời gian (giờ, phút, giây).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -222,7 +236,8 @@
       "!",
       "<span class=\"answer-keyword\">?</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">?</span> <div class=\"note\">Ký tự hỏi chấm (?) đại diện cho đúng một ký tự bất kỳ, còn dấu sao (*) đại diện cho chuỗi ký tự.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">?</span> <div class=\"note\">Ký tự hỏi chấm (?) đại diện cho đúng một ký tự bất kỳ, còn dấu sao (*) đại diện cho chuỗi ký tự.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -237,7 +252,8 @@
       "<span class=\"answer-keyword\">Fonts</span>",
       "Date and Time"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fonts</span> <div class=\"note\">Chức năng Fonts trong Control Panel dùng để quản lý (cài đặt, gỡ bỏ) các font chữ của hệ thống.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fonts</span> <div class=\"note\">Chức năng Fonts trong Control Panel dùng để quản lý (cài đặt, gỡ bỏ) các font chữ của hệ thống.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -252,7 +268,8 @@
       "Giải nén dữ liệu",
       "Duyệt web"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Gõ dấu tiếng việt</span> <div class=\"note\">Unikey là một bộ gõ tiếng Việt phổ biến trên Windows.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Gõ dấu tiếng việt</span> <div class=\"note\">Unikey là một bộ gõ tiếng Việt phổ biến trên Windows.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -267,7 +284,8 @@
       "!",
       "#"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">*</span> <div class=\"note\">Ký tự dấu sao (*) đại diện cho một chuỗi nhiều ký tự (hoặc không có ký tự nào) trong tìm kiếm.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">*</span> <div class=\"note\">Ký tự dấu sao (*) đại diện cho một chuỗi nhiều ký tự (hoặc không có ký tự nào) trong tìm kiếm.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -282,7 +300,8 @@
       "Open",
       "Clipboard"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Organize</span> <div class=\"note\">Trong ribbon Home của File Explorer, lệnh Rename, Delete, Move to, Copy to thuộc nhóm lệnh Organize.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Organize</span> <div class=\"note\">Trong ribbon Home của File Explorer, lệnh Rename, Delete, Move to, Copy to thuộc nhóm lệnh Organize.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -297,7 +316,8 @@
       "Vni-Times",
       "<span class=\"answer-keyword\">Times New Roman</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Times New Roman</span> <div class=\"note\">Times New Roman là font chữ chuẩn quốc tế hỗ trợ đầy đủ bảng mã Unicode (khác với .VnTime dùng mã TCVN3 hay Vni-Times dùng mã VNI).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Times New Roman</span> <div class=\"note\">Times New Roman là font chữ chuẩn quốc tế hỗ trợ đầy đủ bảng mã Unicode (khác với .VnTime dùng mã TCVN3 hay Vni-Times dùng mã VNI).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -312,7 +332,8 @@
       "<span class=\"answer-keyword\">Màn hình</span>",
       "Máy quét"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Màn hình</span> <div class=\"note\">Màn hình là thiết bị xuất dữ liệu, không phải thiết bị nhập.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Màn hình</span> <div class=\"note\">Màn hình là thiết bị xuất dữ liệu, không phải thiết bị nhập.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -327,7 +348,8 @@
       "WAN",
       "INTERNET"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">LAN</span> <div class=\"note\">LAN (Local Area Network) là mạng cục bộ, phạm vi giới hạn trong một tòa nhà, công ty.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">LAN</span> <div class=\"note\">LAN (Local Area Network) là mạng cục bộ, phạm vi giới hạn trong một tòa nhà, công ty.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -342,7 +364,8 @@
       "Spyware",
       "Trojan Horse"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Unikey</span> <div class=\"note\">Unikey là bộ gõ tiếng Việt hợp pháp. Adware, Spyware, Trojan là các loại mã độc.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Unikey</span> <div class=\"note\">Unikey là bộ gõ tiếng Việt hợp pháp. Adware, Spyware, Trojan là các loại mã độc.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -357,7 +380,8 @@
       "Devices and Printers",
       "User Accounts"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fonts</span> <div class=\"note\">Mục Fonts dùng để xem, cài đặt và gỡ bỏ font chữ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fonts</span> <div class=\"note\">Mục Fonts dùng để xem, cài đặt và gỡ bỏ font chữ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -372,7 +396,8 @@
       "SHIFT+F4",
       "ALT+TAB"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ALT+F4</span> <div class=\"note\">ALT + F4 đóng cửa sổ ứng dụng hiện tại. CTRL + F4 chỉ đóng tab bên trong ứng dụng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ALT+F4</span> <div class=\"note\">ALT + F4 đóng cửa sổ ứng dụng hiện tại. CTRL + F4 chỉ đóng tab bên trong ứng dụng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -387,7 +412,8 @@
       "Vẽ cơ bản",
       "<span class=\"answer-keyword\">Giải nén dữ liệu</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giải nén dữ liệu</span> <div class=\"note\">WinRAR là phần mềm quản lý và nén/giải nén các tệp tin lưu trữ (ZIP, RAR).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giải nén dữ liệu</span> <div class=\"note\">WinRAR là phần mềm quản lý và nén/giải nén các tệp tin lưu trữ (ZIP, RAR).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -402,7 +428,8 @@
       "Windows+TAB",
       "CTRL+TAB"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ALT+TAB</span> <div class=\"note\">ALT + TAB giúp chuyển nhanh (switch) giữa các cửa sổ chương trình đang mở.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ALT+TAB</span> <div class=\"note\">ALT + TAB giúp chuyển nhanh (switch) giữa các cửa sổ chương trình đang mở.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -417,7 +444,8 @@
       "<span class=\"answer-keyword\">Page Layout, Nhóm Page Setup, Columns</span>",
       "Design, Nhóm Page Background, Columns"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Page Layout, Nhóm Page Setup, Columns</span> <div class=\"note\">Tính năng chia cột văn bản nằm trong thẻ Page Layout (hoặc Layout), nhóm Page Setup.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Page Layout, Nhóm Page Setup, Columns</span> <div class=\"note\">Tính năng chia cột văn bản nằm trong thẻ Page Layout (hoặc Layout), nhóm Page Setup.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -432,7 +460,8 @@
       "<span class=\"answer-keyword\">Distance from text</span>",
       "Position"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Distance from text</span> <div class=\"note\">Distance from text dùng để thiết lập khoảng cách (độ rỗng) giữa chữ Drop Cap lớn và phần văn bản kế bên.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Distance from text</span> <div class=\"note\">Distance from text dùng để thiết lập khoảng cách (độ rỗng) giữa chữ Drop Cap lớn và phần văn bản kế bên.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -447,7 +476,8 @@
       "Color",
       "Width"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Styles</span> <div class=\"note\">Styles quy định kiểu đường nét (liền, đứt khúc, dấu chấm...). Color (Màu) và Width (Độ dày).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Styles</span> <div class=\"note\">Styles quy định kiểu đường nét (liền, đứt khúc, dấu chấm...). Color (Màu) và Width (Độ dày).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -462,7 +492,8 @@
       "Align Text",
       "Shape Effects"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Outline</span> <div class=\"note\">Shape Outline quản lý màu và độ dày của viền hình vẽ, trong khi Shape Fill là màu nền bên trong.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Outline</span> <div class=\"note\">Shape Outline quản lý màu và độ dày của viền hình vẽ, trong khi Shape Fill là màu nền bên trong.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -477,7 +508,8 @@
       "CTRL+U",
       "CTRL+Z"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+I</span> <div class=\"note\">CTRL+I = Italic (Nghiêng), CTRL+B = Bold (Đậm), CTRL+U = Underline (Gạch chân).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+I</span> <div class=\"note\">CTRL+I = Italic (Nghiêng), CTRL+B = Bold (Đậm), CTRL+U = Underline (Gạch chân).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -492,7 +524,8 @@
       "<span class=\"answer-keyword\">Cell Size</span>",
       "Rows & Columns"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cell Size</span> <div class=\"note\">Nhóm Cell Size chứa Height và Width để điều chỉnh chiều cao và độ rộng của hàng/cột.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cell Size</span> <div class=\"note\">Nhóm Cell Size chứa Height và Width để điều chỉnh chiều cao và độ rộng của hàng/cột.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -507,7 +540,8 @@
       "Underline Color",
       "<span class=\"answer-keyword\">Font Color</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Font Color</span> <div class=\"note\">Font Color là tùy chọn để thay đổi màu sắc của văn bản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Font Color</span> <div class=\"note\">Font Color là tùy chọn để thay đổi màu sắc của văn bản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -522,7 +556,8 @@
       "<span class=\"answer-keyword\">Color</span>",
       "Preview"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Color</span> <div class=\"note\">Tùy chọn Color thiết lập màu sắc cho khung viền của trang (Page Border).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Color</span> <div class=\"note\">Tùy chọn Color thiết lập màu sắc cho khung viền của trang (Page Border).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -537,7 +572,8 @@
       "<span class=\"answer-keyword\">Repeat Header Rows</span>",
       "Sort"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Repeat Header Rows</span> <div class=\"note\">Repeat Header Rows giúp dòng đầu tiên của bảng tự động lặp lại khi bảng bị tràn sang trang mới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Repeat Header Rows</span> <div class=\"note\">Repeat Header Rows giúp dòng đầu tiên của bảng tự động lặp lại khi bảng bị tràn sang trang mới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -551,7 +587,8 @@
       "Máy in",
       "Loa"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Máy quét</span> <div class=\"note\">Các thiết bị nhập cơ bản gồm: bàn phím (keyboard), chuột (mouse), máy quét (scanner).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Máy quét</span> <div class=\"note\">Các thiết bị nhập cơ bản gồm: bàn phím (keyboard), chuột (mouse), máy quét (scanner).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -565,7 +602,8 @@
       "Bộ nhớ chỉ đọc",
       "Bộ nhớ truy xuất ngẫu nhiên"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ nhớ ngoài</span> <div class=\"note\">Bộ nhớ ngoài là thiết bị lưu trữ thông tin với dung lượng lớn, thông tin không bị mất khi không có điện. Hiện nay có các loại bộ nhớ ngoài phổ biến như: Đĩa cứng (hard disk); Đĩa quang (Compact disk); thẻ nhớ...</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ nhớ ngoài</span> <div class=\"note\">Bộ nhớ ngoài là thiết bị lưu trữ thông tin với dung lượng lớn, thông tin không bị mất khi không có điện. Hiện nay có các loại bộ nhớ ngoài phổ biến như: Đĩa cứng (hard disk); Đĩa quang (Compact disk); thẻ nhớ...</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -579,7 +617,8 @@
       "Loa",
       "Màn hình"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chuột</span> <div class=\"note\">Các thiết bị nhập cơ bản gồm: bàn phím (keyboard), chuột (mouse), máy quét (scanner).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chuột</span> <div class=\"note\">Các thiết bị nhập cơ bản gồm: bàn phím (keyboard), chuột (mouse), máy quét (scanner).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -593,7 +632,8 @@
       "<span class=\"answer-keyword\">Ctrl + C</span>",
       "Ctrl + P"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + C</span> <div class=\"note\">Ctrl + C dùng để sao chép đối tượng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ctrl + C</span> <div class=\"note\">Ctrl + C dùng để sao chép đối tượng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -622,7 +662,8 @@
       "Cell Margins",
       "Text Direction"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Auto Fit</span> <div class=\"note\">Auto Fit (Tự động canh chỉnh) dùng để tự động vừa vặn cột bảng biểu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Auto Fit</span> <div class=\"note\">Auto Fit (Tự động canh chỉnh) dùng để tự động vừa vặn cột bảng biểu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -636,7 +677,8 @@
       "Shape Styles",
       "<span class=\"answer-keyword\">Text</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Text</span> <div class=\"note\">Nhóm Text chứa các định dạng hướng chữ (Text Direction) cho Shape.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Text</span> <div class=\"note\">Nhóm Text chứa các định dạng hướng chữ (Text Direction) cho Shape.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -650,7 +692,8 @@
       "Links",
       "<span class=\"answer-keyword\">Text</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Text</span> <div class=\"note\">WordArt nằm trong nhóm Text của thẻ Insert.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Text</span> <div class=\"note\">WordArt nằm trong nhóm Text của thẻ Insert.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -664,7 +707,8 @@
       "Insert Below",
       "Insert Right"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert Above</span> <div class=\"note\">Insert Above để chèn một dòng mới phía trên dòng hiện tại trong bảng biểu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert Above</span> <div class=\"note\">Insert Above để chèn một dòng mới phía trên dòng hiện tại trong bảng biểu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -678,7 +722,8 @@
       "<span class=\"answer-keyword\">Number of columns</span>",
       "Equal column width"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Number of columns</span> <div class=\"note\">Tùy chọn Number of columns xác định số cột cần chia đoạn văn bản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Number of columns</span> <div class=\"note\">Tùy chọn Number of columns xác định số cột cần chia đoạn văn bản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -692,7 +737,8 @@
       "Margin",
       "Size"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Orientation</span> <div class=\"note\">Thông số Orientation giúp xác định hướng giấy (dọc hoặc ngang).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Orientation</span> <div class=\"note\">Thông số Orientation giúp xác định hướng giấy (dọc hoặc ngang).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -721,7 +767,8 @@
       "<span class=\"answer-keyword\">Transform</span>",
       "Shadow"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Transform</span> <div class=\"note\">Hiệu ứng Transform sử dụng để thay đổi hình dáng cho đối tượng WordArt.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Transform</span> <div class=\"note\">Hiệu ứng Transform sử dụng để thay đổi hình dáng cho đối tượng WordArt.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -735,7 +782,8 @@
       "Align Text",
       "Shape Effects"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Fill</span> <div class=\"note\">Shape Fill dùng để đổ màu nền cho đối tượng Shape.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Fill</span> <div class=\"note\">Shape Fill dùng để đổ màu nền cho đối tượng Shape.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -749,7 +797,8 @@
       "MID",
       "<span class=\"answer-keyword\">UPPER</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">UPPER</span> <div class=\"note\">UPPER dùng để viết hoa toàn bộ chuỗi ký tự.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">UPPER</span> <div class=\"note\">UPPER dùng để viết hoa toàn bộ chuỗi ký tự.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -763,7 +812,8 @@
       "Delete Sheet Rows",
       "Delete Cells"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Delete Sheet</span> <div class=\"note\">Lệnh Delete Sheet dùng để xóa toàn bộ một trang tính (worksheet).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Delete Sheet</span> <div class=\"note\">Lệnh Delete Sheet dùng để xóa toàn bộ một trang tính (worksheet).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -777,7 +827,8 @@
       "Trả về giá trị dạng Date theo qui định của hệ thống",
       "<span class=\"answer-keyword\">Trả về ngày và giờ hiện hành của hệ thống</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trả về ngày và giờ hiện hành của hệ thống</span> <div class=\"note\">Hàm NOW() trả về cả ngày và giờ hiện hành của hệ thống máy tính.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trả về ngày và giờ hiện hành của hệ thống</span> <div class=\"note\">Hàm NOW() trả về cả ngày và giờ hiện hành của hệ thống máy tính.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -791,7 +842,8 @@
       "Percentage",
       "Number"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Date</span> <div class=\"note\">Format Cells > Date cho phép định dạng ngày tháng hiển thị theo vùng (Locale).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Date</span> <div class=\"note\">Format Cells > Date cho phép định dạng ngày tháng hiển thị theo vùng (Locale).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -805,7 +857,8 @@
       "Insert…",
       "<span class=\"answer-keyword\">Unhide</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Unhide</span> <div class=\"note\">Lệnh Unhide dùng để hiển thị lại những sheet, cột, hoặc dòng đã bị ẩn.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Unhide</span> <div class=\"note\">Lệnh Unhide dùng để hiển thị lại những sheet, cột, hoặc dòng đã bị ẩn.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -819,7 +872,8 @@
       "TODAY",
       "DATE"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WEEKDAY</span> <div class=\"note\">Hàm WEEKDAY trả về một số thứ tự tương ứng với ngày trong tuần.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WEEKDAY</span> <div class=\"note\">Hàm WEEKDAY trả về một số thứ tự tương ứng với ngày trong tuần.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -863,7 +917,8 @@
       "View Code",
       "<span class=\"answer-keyword\">Rename</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Rename</span> <div class=\"note\">Lệnh Rename cho phép đổi tên một Sheet.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Rename</span> <div class=\"note\">Lệnh Rename cho phép đổi tên một Sheet.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -892,7 +947,8 @@
       "Don’t show on title slide",
       "<span class=\"answer-keyword\">Slide number</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Slide number</span> <div class=\"note\">Tùy chọn Slide number trong Header and Footer dùng để đánh số trang cho từng slide.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Slide number</span> <div class=\"note\">Tùy chọn Slide number trong Header and Footer dùng để đánh số trang cho từng slide.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -921,7 +977,8 @@
       "<span class=\"answer-keyword\">pptx</span>",
       "docx"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">pptx</span> <div class=\"note\">Định dạng file trình chiếu của PowerPoint từ 2007 trở đi là .pptx.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">pptx</span> <div class=\"note\">Định dạng file trình chiếu của PowerPoint từ 2007 trở đi là .pptx.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -935,7 +992,8 @@
       "Slide number",
       "<span class=\"answer-keyword\">Don’t show on title slide</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Don’t show on title slide</span> <div class=\"note\">Tùy chọn Don’t show on title slide giúp ẩn footer ở slide đầu tiên (slide tiêu đề).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Don’t show on title slide</span> <div class=\"note\">Tùy chọn Don’t show on title slide giúp ẩn footer ở slide đầu tiên (slide tiêu đề).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -949,7 +1007,8 @@
       "CTRL+A",
       "<span class=\"answer-keyword\">CTRL+N</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+N</span> <div class=\"note\">Tổ hợp phím Ctrl + N (New) dùng để tạo mới một file trình chiếu trắng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+N</span> <div class=\"note\">Tổ hợp phím Ctrl + N (New) dùng để tạo mới một file trình chiếu trắng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -993,7 +1052,8 @@
       "<span class=\"answer-keyword\">CTRL + D</span>",
       "CTRL + Z"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL + D</span> <div class=\"note\">Ctrl + D (Bookmark) dùng để đánh dấu và lưu trữ trang web trên trình duyệt.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL + D</span> <div class=\"note\">Ctrl + D (Bookmark) dùng để đánh dấu và lưu trữ trang web trên trình duyệt.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1007,7 +1067,8 @@
       "Chats",
       "Drafts"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Inbox</span> <div class=\"note\">Inbox (Hộp thư đến) là nơi chứa các email mới gửi tới tài khoản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Inbox</span> <div class=\"note\">Inbox (Hộp thư đến) là nơi chứa các email mới gửi tới tài khoản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1021,7 +1082,8 @@
       "Paint",
       "Notepad"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mozilla Firefox</span> <div class=\"note\">Mozilla Firefox là phần mềm trình duyệt web mã nguồn mở phổ biến.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mozilla Firefox</span> <div class=\"note\">Mozilla Firefox là phần mềm trình duyệt web mã nguồn mở phổ biến.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1050,7 +1112,8 @@
       "Bộ nhớ trung gian",
       "<span class=\"answer-keyword\">Khối điều khiển</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Khối điều khiển</span><div class=\"note\">Khối điều khiển (CU: Control Unit): là trung tâm điều hành máy tính, có nhiệm vụ giải mã các lệnh, tạo ra các tín hiệu điều khiển công việc của các bộ phận khác của máy tính theo yêu cầu của người sử dụng hoặc theo chương trình đã cài đặt</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Khối điều khiển</span><div class=\"note\">Khối điều khiển (CU: Control Unit): là trung tâm điều hành máy tính, có nhiệm vụ giải mã các lệnh, tạo ra các tín hiệu điều khiển công việc của các bộ phận khác của máy tính theo yêu cầu của người sử dụng hoặc theo chương trình đã cài đặt</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1064,7 +1127,8 @@
       "TCVN3",
       "<span class=\"answer-keyword\">VNI Windows</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">VNI Windows</span><div class=\"note\">Sự kết hợp giữa bảng mã và font chữ để gõ được tiếng Việt trong các trình soạn thảo: Các font chữ bắt đầu bằng \"VNI-\" sử dụng chung bảng mã VNI Windows.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">VNI Windows</span><div class=\"note\">Sự kết hợp giữa bảng mã và font chữ để gõ được tiếng Việt trong các trình soạn thảo: Các font chữ bắt đầu bằng \"VNI-\" sử dụng chung bảng mã VNI Windows.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1078,7 +1142,8 @@
       "Organize",
       "<span class=\"answer-keyword\">Clipboard</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Clipboard</span><div class=\"note\">Lệnh Paste, Copy và Cut đều nằm trong nhóm lệnh Clipboard của thẻ Home.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Clipboard</span><div class=\"note\">Lệnh Paste, Copy và Cut đều nằm trong nhóm lệnh Clipboard của thẻ Home.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1092,7 +1157,8 @@
       "CTRL+E",
       "ALT+E"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Windows+E</span><div class=\"note\">Phím Windows kết hợp với phím E (viết tắt của Explorer) là phím tắt mặc định để mở File Explorer.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Windows+E</span><div class=\"note\">Phím Windows kết hợp với phím E (viết tắt của Explorer) là phím tắt mặc định để mở File Explorer.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1106,7 +1172,8 @@
       "<span class=\"answer-keyword\">Microsoft Word</span>",
       "WinRAR"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Microsoft Word</span><div class=\"note\">Microsoft Word là phần mềm chuyên dụng và phổ biến nhất được sử dụng cho mục đích soạn thảo và xử lý văn bản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Microsoft Word</span><div class=\"note\">Microsoft Word là phần mềm chuyên dụng và phổ biến nhất được sử dụng cho mục đích soạn thảo và xử lý văn bản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1120,7 +1187,8 @@
       "Clear All",
       "Leader"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Alignment</span><div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Alignment</span><div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1134,7 +1202,8 @@
       "Editing",
       "Clipboard"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Paragraph</span><div class=\"note\">Nhóm lệnh Paragraph chứa các lệnh liên quan đến định dạng đoạn văn bản như căn lề, khoảng cách dòng, khoảng cách đoạn...</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Paragraph</span><div class=\"note\">Nhóm lệnh Paragraph chứa các lệnh liên quan đến định dạng đoạn văn bản như căn lề, khoảng cách dòng, khoảng cách đoạn...</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1148,7 +1217,8 @@
       "Notepad",
       "Microsoft Word"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WinRAR</span><div class=\"note\">WinRAR là phần mềm dùng để nén và giải nén dữ liệu, không dùng để soạn thảo văn bản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WinRAR</span><div class=\"note\">WinRAR là phần mềm dùng để nén và giải nén dữ liệu, không dùng để soạn thảo văn bản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1162,7 +1232,8 @@
       "Merge",
       "Cell Size"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Rows & Columns</span><div class=\"note\">Nhóm lệnh Rows & Columns được dùng để chèn thêm hoặc xóa các dòng và cột trong bảng biểu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Rows & Columns</span><div class=\"note\">Nhóm lệnh Rows & Columns được dùng để chèn thêm hoặc xóa các dòng và cột trong bảng biểu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1176,7 +1247,8 @@
       "Page Margin",
       "<span class=\"answer-keyword\">Top of Page</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Top of Page</span><div class=\"note\">Top of Page được sử dụng để chèn số trang ở tiêu đề của mỗi trang; Bottom of Page: chèn số trang ở chân trang (footer); Current Position: chèn tại vị trí con trỏ; Page Margin: chèn ở lề.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Top of Page</span><div class=\"note\">Top of Page được sử dụng để chèn số trang ở tiêu đề của mỗi trang; Bottom of Page: chèn số trang ở chân trang (footer); Current Position: chèn tại vị trí con trỏ; Page Margin: chèn ở lề.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1190,7 +1262,8 @@
       "<span class=\"answer-keyword\">Save</span>",
       "Open"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Save</span><div class=\"note\">Lệnh Save được sử dụng để lưu lại toàn bộ nội dung và thay đổi của trang bảng tính.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Save</span><div class=\"note\">Lệnh Save được sử dụng để lưu lại toàn bộ nội dung và thay đổi của trang bảng tính.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1204,7 +1277,8 @@
       "Insert Sheet Columns",
       "Insert Sheet"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert Sheet Rows</span><div class=\"note\">Lệnh Insert Sheet Rows được dùng để chèn thêm một hoặc nhiều dòng mới vào bảng tính hiện tại.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert Sheet Rows</span><div class=\"note\">Lệnh Insert Sheet Rows được dùng để chèn thêm một hoặc nhiều dòng mới vào bảng tính hiện tại.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1218,7 +1292,8 @@
       "Margins",
       "Scaling"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Page Size</span><div class=\"note\">Tùy chọn Page Size trong thiết lập in ấn giúp bạn chọn khổ giấy tương ứng (A4, A3, Letter, v.v.).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Page Size</span><div class=\"note\">Tùy chọn Page Size trong thiết lập in ấn giúp bạn chọn khổ giấy tương ứng (A4, A3, Letter, v.v.).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1232,7 +1307,8 @@
       "Order",
       "Sort by"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Then By</span><div class=\"note\">Tùy chọn Then By cho phép bạn thêm các tiêu chí sắp xếp phụ có mức độ ưu tiên thứ hai, thứ ba... sau khi ưu tiên chính (Sort by) đã được áp dụng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Then By</span><div class=\"note\">Tùy chọn Then By cho phép bạn thêm các tiêu chí sắp xếp phụ có mức độ ưu tiên thứ hai, thứ ba... sau khi ưu tiên chính (Sort by) đã được áp dụng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1246,7 +1322,8 @@
       "Date",
       "<span class=\"answer-keyword\">General</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">General</span><div class=\"note\">Định dạng mặc định General sẽ tự động hiển thị số dưới dạng khoa học (Scientific) nếu số đó có nhiều hơn 12 chữ số.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">General</span><div class=\"note\">Định dạng mặc định General sẽ tự động hiển thị số dưới dạng khoa học (Scientific) nếu số đó có nhiều hơn 12 chữ số.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1260,7 +1337,8 @@
       "Add Level",
       "<span class=\"answer-keyword\">Copy Level</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Copy Level</span><div class=\"note\">Nút Copy Level giúp bạn nhân bản nhanh một tiêu chí sắp xếp (cột, kiểu, thứ tự) đã được thiết lập trước đó.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Copy Level</span><div class=\"note\">Nút Copy Level giúp bạn nhân bản nhanh một tiêu chí sắp xếp (cột, kiểu, thứ tự) đã được thiết lập trước đó.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1289,7 +1367,8 @@
       "<span class=\"answer-keyword\">F2</span>",
       "F1"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">F2</span><div class=\"note\">Phím tắt F2 được dùng để kích hoạt chế độ chỉnh sửa (Edit mode) trực tiếp trên ô đang được chọn.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">F2</span><div class=\"note\">Phím tắt F2 được dùng để kích hoạt chế độ chỉnh sửa (Edit mode) trực tiếp trên ô đang được chọn.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1303,7 +1382,8 @@
       "Insert, Themes, chọn mẫu",
       "Home, Themes, chọn mẫu"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Design, Themes, chọn mẫu</span><div class=\"note\">Để áp dụng các giao diện chủ đề (Themes) cho bài thuyết trình, bạn cần truy cập vào thẻ Design, tìm nhóm Themes và nhấp chọn mẫu phù hợp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Design, Themes, chọn mẫu</span><div class=\"note\">Để áp dụng các giao diện chủ đề (Themes) cho bài thuyết trình, bạn cần truy cập vào thẻ Design, tìm nhóm Themes và nhấp chọn mẫu phù hợp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1317,7 +1397,8 @@
       "Size",
       "Shape styles"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WordArt Styles</span><div class=\"note\">Trong thẻ Format của WordArt, nhóm lệnh WordArt Styles chứa các công cụ như Text Fill, Text Outline và Text Effects để tạo hiệu ứng cho chữ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">WordArt Styles</span><div class=\"note\">Trong thẻ Format của WordArt, nhóm lệnh WordArt Styles chứa các công cụ như Text Fill, Text Outline và Text Effects để tạo hiệu ứng cho chữ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1331,7 +1412,8 @@
       "Pattern fill",
       "Solid fill"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Picture or texture fill</span><div class=\"note\">Picture or texture fill cho phép chọn một hình ảnh (từ máy tính hoặc online) hoặc các mẫu vân (texture) để làm nền cho slide.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Picture or texture fill</span><div class=\"note\">Picture or texture fill cho phép chọn một hình ảnh (từ máy tính hoặc online) hoặc các mẫu vân (texture) để làm nền cho slide.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1345,7 +1427,8 @@
       "<span class=\"answer-keyword\">Thẻ File</span>",
       "Thẻ Insert"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ File</span><div class=\"note\">Thẻ File (Backstage View) quản lý các thao tác hệ thống trên tập tin như New (Tạo mới), Open (Mở), Save/Save As (Lưu), Print (In).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ File</span><div class=\"note\">Thẻ File (Backstage View) quản lý các thao tác hệ thống trên tập tin như New (Tạo mới), Open (Mở), Save/Save As (Lưu), Print (In).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1359,7 +1442,8 @@
       "From Beginning",
       "<span class=\"answer-keyword\">Custom Slide Show</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Custom Slide Show</span><div class=\"note\">Custom Slide Show (Trình chiếu tùy chỉnh) cho phép bạn chọn ra một số slide nhất định từ bài thuyết trình gốc và sắp xếp chúng thành một phiên trình chiếu mới độc lập mà không cần phải xóa hay ẩn các slide khác.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Custom Slide Show</span><div class=\"note\">Custom Slide Show (Trình chiếu tùy chỉnh) cho phép bạn chọn ra một số slide nhất định từ bài thuyết trình gốc và sắp xếp chúng thành một phiên trình chiếu mới độc lập mà không cần phải xóa hay ẩn các slide khác.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1373,7 +1457,8 @@
       "Google Chrome",
       "Opera"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Microsoft Word</span><div class=\"note\">Microsoft Word là phần mềm soạn thảo văn bản. Các phần mềm như Google Chrome, Opera, và Internet Explorer đều là các trình duyệt web.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Microsoft Word</span><div class=\"note\">Microsoft Word là phần mềm soạn thảo văn bản. Các phần mềm như Google Chrome, Opera, và Internet Explorer đều là các trình duyệt web.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1402,7 +1487,8 @@
       "Dịch vụ tin điện tử",
       "Dịch vụ thư điện tử"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch vụ Web</span><div class=\"note\">WWW (World Wide Web) là một không gian thông tin toàn cầu trên Internet, nơi chứa các tài liệu, trang web đa phương tiện được liên kết với nhau qua các siêu liên kết (hyperlinks) và có thể truy cập qua trình duyệt web. Do đó, đây là Dịch vụ Web.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch vụ Web</span><div class=\"note\">WWW (World Wide Web) là một không gian thông tin toàn cầu trên Internet, nơi chứa các tài liệu, trang web đa phương tiện được liên kết với nhau qua các siêu liên kết (hyperlinks) và có thể truy cập qua trình duyệt web. Do đó, đây là Dịch vụ Web.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1431,7 +1517,8 @@
       "<span class=\"answer-keyword\">?</span>",
       "*"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">?</span><div class=\"note\">Tìm kiếm tập tin/thư mục là chức năng vô cùng quan trọng của Windows, ta dùng các ký hiệu “?” và “*” để hỗ trợ đắc lực cho việc tìm kiếm với công cụ Search Tools: - Dấu “?”: Đại diện cho 1 ký tự bất kỳ - Dấu “*”: Đại diện cho nhiều ký tự bất kỳ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">?</span><div class=\"note\">Tìm kiếm tập tin/thư mục là chức năng vô cùng quan trọng của Windows, ta dùng các ký hiệu “?” và “*” để hỗ trợ đắc lực cho việc tìm kiếm với công cụ Search Tools: - Dấu “?”: Đại diện cho 1 ký tự bất kỳ - Dấu “*”: Đại diện cho nhiều ký tự bất kỳ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1445,7 +1532,8 @@
       "<span class=\"answer-keyword\">Winrar</span>",
       "File Explorer"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Winrar</span><div class=\"note\">Hiện nay có rất nhiều phần mềm tiện ích giúp nén dung lượng tập tin: Zip (hỗ trợ sẵn trong Windows), Winrar (cài đặt ngoài).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Winrar</span><div class=\"note\">Hiện nay có rất nhiều phần mềm tiện ích giúp nén dung lượng tập tin: Zip (hỗ trợ sẵn trong Windows), Winrar (cài đặt ngoài).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1459,7 +1547,8 @@
       "Merge",
       "<span class=\"answer-keyword\">Data</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Data</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Data</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1488,7 +1577,8 @@
       "<span class=\"answer-keyword\">Print Layout</span>",
       "Web Layout"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Print Layout</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Print Layout</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1502,7 +1592,8 @@
       "Home, Nhóm Header & Footer, chọn Header",
       "Home, Nhóm Header & Footer, chọn Footer"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert, Nhóm Header & Footer, chọn Header</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert, Nhóm Header & Footer, chọn Header</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1516,7 +1607,8 @@
       "Page Margins",
       "<span class=\"answer-keyword\">Bottom of Page</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bottom of Page</span><div class=\"note\">Trong chương trình Microsoft Office Word 2013, tùy chọn: - Top of Page được sử dụng để chèn số trang ở tiêu đề của mỗi trang tài liệu - Bottom of Page: được sử dụng để chèn số trang ở phần chân trang (footer) của mỗi trang tài liệu - Current Position: được sử dụng để chèn số trang tại vị trí hiện hành của con trỏ - Page Margin: được sử dụng để chèn số trang ở phạm vi lề của mỗi trang tài liệu</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bottom of Page</span><div class=\"note\">Trong chương trình Microsoft Office Word 2013, tùy chọn: - Top of Page được sử dụng để chèn số trang ở tiêu đề của mỗi trang tài liệu - Bottom of Page: được sử dụng để chèn số trang ở phần chân trang (footer) của mỗi trang tài liệu - Current Position: được sử dụng để chèn số trang tại vị trí hiện hành của con trỏ - Page Margin: được sử dụng để chèn số trang ở phạm vi lề của mỗi trang tài liệu</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1530,7 +1622,8 @@
       "Insert Shapes",
       "<span class=\"answer-keyword\">Shape Styles</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Styles</span><div class=\"note\">Trong chương trình Microsoft Office Word 2013, để định dạng màu nền cho đối tượng Shape, người sử dụng thực hiện thao tác: Format > Nhóm Shape Styles và chọn Shape Fill</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Shape Styles</span><div class=\"note\">Trong chương trình Microsoft Office Word 2013, để định dạng màu nền cho đối tượng Shape, người sử dụng thực hiện thao tác: Format > Nhóm Shape Styles và chọn Shape Fill</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1544,7 +1637,8 @@
       "Xác định cách dò tìm",
       "Xác định dòng sẽ lấy giá trị"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xác định trị dò tìm</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xác định trị dò tìm</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1558,7 +1652,8 @@
       "Home, Alignment, All Border",
       "<span class=\"answer-keyword\">Home, Font, All Border</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Home, Font, All Border</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Home, Font, All Border</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1572,7 +1667,8 @@
       "Protect Sheet…",
       "Move or Copy…"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert…</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert…</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1586,7 +1682,8 @@
       "<span class=\"answer-keyword\">Data, Sort & Filter, Sort</span>",
       "Data, Sort & Filter, Filter"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Data, Sort & Filter, Sort</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Data, Sort & Filter, Sort</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1600,7 +1697,8 @@
       "Decrease Indent",
       "Wrap Text"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Merge & Center</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Merge & Center</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1614,7 +1712,8 @@
       "<span class=\"answer-keyword\">6</span>",
       "-9"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">6</span><div class=\"note\">Trong chương trình Microsoft Office Excel 2013, kết quả trả về của công thức =MAX(1,-9,3,6) là 6 vì hàm Max sẽ trả về giá trị lớn nhất trong danh sách giá trị</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">6</span><div class=\"note\">Trong chương trình Microsoft Office Excel 2013, kết quả trả về của công thức =MAX(1,-9,3,6) là 6 vì hàm Max sẽ trả về giá trị lớn nhất trong danh sách giá trị</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1628,7 +1727,8 @@
       "Merge and Center",
       "Increase Indent"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Wrap Text</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Wrap Text</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1657,7 +1757,8 @@
       "Thẻ Slide Show",
       "Thẻ Review"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ Animations</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ Animations</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1671,7 +1772,8 @@
       "Slide Sorter",
       "Reading View"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Normal</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Normal</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1685,7 +1787,8 @@
       "<span class=\"answer-keyword\">Thẻ File</span>",
       "Thẻ Design"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ File</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ File</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1714,7 +1817,8 @@
       "<span class=\"answer-keyword\">Forward</span>",
       "Attach"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Forward</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Forward</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1788,7 +1892,8 @@
       "Picture styles",
       "Adjust"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Arrange</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Arrange</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1817,7 +1922,8 @@
       "Insert, NhómIllustrations, Table",
       "Insert, Nhóm text, Table"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert, Nhóm Tables, Table</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Insert, Nhóm Tables, Table</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1831,7 +1937,8 @@
       "CTRL",
       "Shift"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tab</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tab</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1845,7 +1952,8 @@
       "Fill",
       "Number"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Border</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Border</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1874,7 +1982,8 @@
       "<span class=\"answer-keyword\">Alignment</span>",
       "Fill"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Alignment</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Alignment</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1888,7 +1997,8 @@
       "<span class=\"answer-keyword\">Title bar</span>",
       "Notes Pane"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Title bar</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Title bar</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1902,7 +2012,8 @@
       "Selection Objects",
       "Group Objects"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Position Objects</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Position Objects</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1916,7 +2027,8 @@
       "<span class=\"answer-keyword\">Reading View</span>",
       "Normal"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Reading View</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Reading View</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1930,7 +2042,8 @@
       "Thẻ Home",
       "Thẻ Design"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ Insert</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẻ Insert</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1959,7 +2072,8 @@
       "Reading View",
       "Normal"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Notes Page</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Notes Page</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2018,7 +2132,8 @@
       "Auto Fit",
       "Text Direction"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Draw Table</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Draw Table</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2032,7 +2147,8 @@
       "<span class=\"answer-keyword\">RANK</span>",
       "FIND"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">RANK</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">RANK</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2046,7 +2162,8 @@
       "<span class=\"answer-keyword\">Delete Level</span>",
       "Copy Level"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Delete Level</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Delete Level</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2060,7 +2177,8 @@
       "<span class=\"answer-keyword\">Margins</span>",
       "Size"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Margins</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Margins</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2074,7 +2192,8 @@
       "Font Color",
       "Format Painter"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fill Color</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Fill Color</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2088,7 +2207,8 @@
       "<span class=\"answer-keyword\">Ruler units</span>",
       "Show formula bar"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ruler units</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ruler units</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2102,7 +2222,8 @@
       "dấu ;",
       "<span class=\"answer-keyword\">dấu , hoặc dấu ;</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">dấu , hoặc dấu ;</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">dấu , hoặc dấu ;</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2131,7 +2252,8 @@
       "<span class=\"answer-keyword\">CTRL+O</span>",
       "CTRL+N"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+O</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+O</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2145,7 +2267,8 @@
       "Duplicate slide",
       "Reset slide"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hide slide</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hide slide</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2159,7 +2282,8 @@
       "CTRL+S",
       "CTRL+N"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+M</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">CTRL+M</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2173,7 +2297,8 @@
       "Send",
       "Inbox"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Drafts</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Drafts</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2187,7 +2312,8 @@
       "F4",
       "F2"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">F5</span><div class=\"note\"></div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">F5</span><div class=\"note\"></div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2216,7 +2342,8 @@
       "Tab stop position",
       "Clear All"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Leader</span> <div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Leader</span> <div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2230,7 +2357,8 @@
       "<span class=\"answer-keyword\">Insert</span>",
       "Design"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert</span> <div class=\"note\">Thẻ Insert chứa các lệnh để chèn đối tượng, bao gồm chèn số trang (Page Number) vào tài liệu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert</span> <div class=\"note\">Thẻ Insert chứa các lệnh để chèn đối tượng, bao gồm chèn số trang (Page Number) vào tài liệu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2244,7 +2372,8 @@
       "Leader",
       "Clear All"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tab stop position</span> <div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tab stop position</span> <div class=\"note\">Khi thực hiện thao tác định dạng Tab cho văn bản tùy chọn<br>- Tab stop position: xác định khoảng cách TAB<br>- Alignment: xác định loại mốc TAB<br>- Leader: xác định kiểu khoảng cách TAB<br>- Clear All: Xóa tất cả các mốc Tab</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2258,7 +2387,8 @@
       "Insert",
       "Home"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">View</span> <div class=\"note\">Thẻ View chứa các nhóm lệnh cho phép người dùng thay đổi chế độ hiển thị và xem tài liệu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">View</span> <div class=\"note\">Thẻ View chứa các nhóm lệnh cho phép người dùng thay đổi chế độ hiển thị và xem tài liệu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2272,7 +2402,8 @@
       "Width and spacing",
       "<span class=\"answer-keyword\">Equal column width</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Equal column width</span> <div class=\"note\">Trong chương trình Microsoft Office Word 2013, trong khi thực hiện thao tác chia cột cho đoạn văn bản tùy chọn:<br>- Width and spacing: xác định độ rộng cột và khoảng cách giữa các cột<br>- Line between: thiết lập đường phân cách giữa các cột<br>- Equal column width: thiết lập độ rộng giữa các cột bằng nhau<br>- Number of columns: xác định số cột cần chia đoạn văn bản</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Equal column width</span> <div class=\"note\">Trong chương trình Microsoft Office Word 2013, trong khi thực hiện thao tác chia cột cho đoạn văn bản tùy chọn:<br>- Width and spacing: xác định độ rộng cột và khoảng cách giữa các cột<br>- Line between: thiết lập đường phân cách giữa các cột<br>- Equal column width: thiết lập độ rộng giữa các cột bằng nhau<br>- Number of columns: xác định số cột cần chia đoạn văn bản</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2286,7 +2417,8 @@
       "Styles",
       "<span class=\"answer-keyword\">Width</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Width</span> <div class=\"note\">Tùy chọn Width trong hộp thoại Borders and Shading cho phép điều chỉnh độ dày của khung viền trang giấy.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Width</span> <div class=\"note\">Tùy chọn Width trong hộp thoại Borders and Shading cho phép điều chỉnh độ dày của khung viền trang giấy.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2300,7 +2432,8 @@
       "CTRL+L",
       "CTRL+F"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">CTRL+H</span> <div class=\"note\">Tổ hợp phím CTRL+H sẽ mở nhanh hộp thoại Find and Replace, chuyển sẵn tới tab Replace (Tìm kiếm và thay thế).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">CTRL+H</span> <div class=\"note\">Tổ hợp phím CTRL+H sẽ mở nhanh hộp thoại Find and Replace, chuyển sẵn tới tab Replace (Tìm kiếm và thay thế).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2314,7 +2447,8 @@
       "Insert, Nhóm Illustrations, Chọn loại đồ thị",
       "<span class=\"answer-keyword\">Insert, Nhóm Charts, Chọn loại đồ thị</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert, Nhóm Charts, Chọn loại đồ thị</span> <div class=\"note\">Để vẽ đồ thị, ta vào thẻ Insert, tìm đến nhóm Charts và chọn loại đồ thị tương ứng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert, Nhóm Charts, Chọn loại đồ thị</span> <div class=\"note\">Để vẽ đồ thị, ta vào thẻ Insert, tìm đến nhóm Charts và chọn loại đồ thị tương ứng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2328,7 +2462,8 @@
       "Percentage",
       "Date"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Currency</span> <div class=\"note\">Định dạng Currency (hoặc Accounting) được sử dụng để hiển thị các con số dưới dạng đơn vị tiền tệ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Currency</span> <div class=\"note\">Định dạng Currency (hoặc Accounting) được sử dụng để hiển thị các con số dưới dạng đơn vị tiền tệ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2372,7 +2507,8 @@
       "Reflection",
       "Shadow"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Soft Edges</span> <div class=\"note\">Hiệu ứng Soft Edges giúp làm mờ dần đường viền của đối tượng để tạo sự hòa trộn mềm mại với nền.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Soft Edges</span> <div class=\"note\">Hiệu ứng Soft Edges giúp làm mờ dần đường viền của đối tượng để tạo sự hòa trộn mềm mại với nền.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2386,7 +2522,8 @@
       "Thẻ File",
       "<span class=\"answer-keyword\">Thẻ View</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thẻ View</span> <div class=\"note\">Thẻ View kiểm soát tất cả các chế độ xem tổng quan, sắp xếp cửa sổ và các thước đo hiển thị trên màn hình.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thẻ View</span> <div class=\"note\">Thẻ View kiểm soát tất cả các chế độ xem tổng quan, sắp xếp cửa sổ và các thước đo hiển thị trên màn hình.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2400,7 +2537,8 @@
       "Merge Cells",
       "<span class=\"answer-keyword\">Split Cells</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Split Cells</span> <div class=\"note\">Lệnh Split Cells (chia tách ô) được dùng để tách 1 ô thành nhiều cột/dòng nhỏ lẻ theo mong muốn.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Split Cells</span> <div class=\"note\">Lệnh Split Cells (chia tách ô) được dùng để tách 1 ô thành nhiều cột/dòng nhỏ lẻ theo mong muốn.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2414,7 +2552,8 @@
       "<span class=\"answer-keyword\">Move or Copy…</span>",
       "View Code"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Move or Copy…</span> <div class=\"note\">Lệnh Move or Copy… cho phép người dùng di chuyển hoặc tạo một bản sao của các Sheet đang chọn sang một vị trí mới hoặc một tập tin khác.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Move or Copy…</span> <div class=\"note\">Lệnh Move or Copy… cho phép người dùng di chuyển hoặc tạo một bản sao của các Sheet đang chọn sang một vị trí mới hoặc một tập tin khác.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2443,7 +2582,8 @@
       "Trả về giá trị ngày trong tháng của biểu thức kiểu Date",
       "Trả về giá trị tháng trong năm của biểu thức kiểu Date"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trả về giá trị năm của biểu thức kiểu Date</span> <div class=\"note\">Hàm YEAR trích xuất và trả về con số tương ứng với phần năm (ví dụ: 2023) từ một giá trị ngày tháng kiểu Date.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trả về giá trị năm của biểu thức kiểu Date</span> <div class=\"note\">Hàm YEAR trích xuất và trả về con số tương ứng với phần năm (ví dụ: 2023) từ một giá trị ngày tháng kiểu Date.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2472,7 +2612,8 @@
       "<span class=\"answer-keyword\">Slides from Outline</span>",
       "Duplicate selected Slides"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Slides from Outline</span> <div class=\"note\">Tính năng Slides from Outline tự động tạo các slide mới dựa trên các tiêu đề (Heading) được định dạng sẵn trong tài liệu Word (.docx).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Slides from Outline</span> <div class=\"note\">Tính năng Slides from Outline tự động tạo các slide mới dựa trên các tiêu đề (Heading) được định dạng sẵn trong tài liệu Word (.docx).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2486,7 +2627,8 @@
       "<span class=\"answer-keyword\">Slide number</span>",
       "Date & time"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Slide number</span> <div class=\"note\">Tùy chọn Slide number trong hộp thoại Header and Footer kích hoạt tính năng tự động đánh số thứ tự cho các trang trình chiếu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Slide number</span> <div class=\"note\">Tùy chọn Slide number trong hộp thoại Header and Footer kích hoạt tính năng tự động đánh số thứ tự cho các trang trình chiếu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2515,7 +2657,8 @@
       "<span class=\"answer-keyword\">Insert Above</span>",
       "Split Cells"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert Above</span> <div class=\"note\">Lệnh Insert Above trong nhóm Rows & Columns dùng để chèn ngay một dòng (row) mới ở phía trên dòng hiện tại.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Insert Above</span> <div class=\"note\">Lệnh Insert Above trong nhóm Rows & Columns dùng để chèn ngay một dòng (row) mới ở phía trên dòng hiện tại.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
