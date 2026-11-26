@@ -1273,5 +1273,155 @@
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án TVU:</div><span class=\"answer-keyword\">Tam đoạn luận rút gọn kết luận</span> <div class=\"note\"><b>💡 Bẫy đáp án LMS TVU:</b> Thuật ngữ 'Logic học' xuất hiện ở cả hai câu nên nó chính là thuật ngữ giữa M (M: Logic học; P: Khoa học công cụ; S: Khoa học xã hội). Hai câu phát biểu ở đề bài đóng vai trò là hai tiền đề: M là P và M không là S. Câu kết luận liên hệ giữa P và S ('Một số khoa học công cụ không phải là khoa học xã hội') đã bị rút gọn. Do đó đáp án chuẩn LMS TVU là <b>Tam đoạn luận rút gọn kết luận</b>.</div>",
     "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Cho tiền đề: <span class=\"keyword\">“Mọi số lẻ không là số chẵn”</span>, kết luận nào sau đây là sai?",
+    "options": [
+      "<span class=\"answer-keyword\">Không phải, số</span> lẻ không là số chẵn",
+      "Mọi số chẵn không là số lẻ",
+      "Mọi số lẻ là không phải số chẵn",
+      "Một số số lẻ không là số chẵn"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Không phải, số</span> lẻ không là số chẵn",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Chọn phương án trả lời đúng nhất của suy luận: “Mọi loài cá đều là động vật sống dưới nước, do vậy mọi động vật sống dưới <span class=\"keyword\">nước là cá”</span>",
+    "options": [
+      "Suy luận diễn dịch trực tiếp kiểu đổi chất, suy luận sai.",
+      "Suy luận diễn dịch trực tiếp kiểu hình vuông logic, suy luận sai.",
+      "Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận đúng.",
+      "<span class=\"answer-keyword\">Suy luận diễn</span> dịch trực tiếp kiểu đổi chổ, suy luận sai."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Suy luận diễn</span> dịch trực tiếp kiểu đổi chổ, suy luận sai.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Đặc trưng của tam đoạn luận thuộc <span class=\"keyword\">loại hình 3</span> là:",
+    "options": [
+      "<span class=\"answer-keyword\">Thuật ngữ giữa</span> làm chủ từ trong cả hai phán đoán tiền đề.",
+      "Thuật ngữ giữa làm vị từ trong cả hai phán đoán tiền đề.",
+      "Thuật ngữ giữa làm chủ từ trong tiền đề lớn, vị từ trong tiền đề nhỏ.",
+      "Thuật ngữ giữa làm vị từ trong tiền đề lớn, chủ từ trong tiền đề nhỏ."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thuật ngữ giữa</span> làm chủ từ trong cả hai phán đoán tiền đề.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Tam đoạn luận: “Thủy ngân không phải là chất rắn, mà thủy ngân là kim loại. Vậy có kim loại là chất rắn” vi phạm <span class=\"keyword\">quy tắc chung</span> nào?",
+    "options": [
+      "Nếu thuật ngữ không chu diên ở tiền đề thì không chu diên ở kết luận",
+      "Nếu phán đoán tiền đề đều là phán đoán phủ định thì không thể suy ra được kết luận.",
+      "Một trong hai tiền đề là phán đoán phủ định thì kết <span class=\"answer-keyword\">luận cũng phải</span> là phán đoán phủ định.",
+      "Trong hai tiền đề, thuật ngữ giữa phải chu diên ít nhất một lần."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Một trong hai tiền đề là phán đoán phủ định thì kết <span class=\"answer-keyword\">luận cũng phải</span> là phán đoán phủ định.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Chọn phương án trả lời đúng nhất của suy luận: “Mọi câu nghi vấn đều không biểu đạt phán đoán, mọi phán đoán đều có giá <span class=\"keyword\">trị đúng sai”</span>",
+    "options": [
+      "Suy luận diễn dịch trực tiếp",
+      "Tam đoạn luận rút gọn tiền đề lớn",
+      "Tam đoạn luận rút <span class=\"answer-keyword\">gọn kết luận</span>",
+      "Tam đoạn luận rút gọn tiền đề nhỏ."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tam đoạn luận rút <span class=\"answer-keyword\">gọn kết luận</span>",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Suy Luận & Tam Đoạn Luận",
+      "Cấu trúc"
+    ],
+    "question": "Tam đoạn luận có bao <span class=\"keyword\">nhiêu thuật ngữ</span>?",
+    "options": [
+      "Tam đoạn luận có không quá 3 thuật ngữ",
+      "Tam đoạn luận có nhiều nhất 3 thuật ngữ",
+      "<span class=\"answer-keyword\">Tam đoạn luận</span> có 3 thuật ngữ",
+      "Tam đoạn luận có ít nhất 3 thuật ngữ"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tam đoạn luận</span> có 3 thuật ngữ",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Chứng Minh & Bác Bỏ",
+      "Logic & Nguyên tắc"
+    ],
+    "question": "Trong chứng minh, sai lầm <span class=\"keyword\">“chứng minh vòng quanh”</span> là do vi phạm:",
+    "options": [
+      "Quy tắc đối với luận đề và luận cứ",
+      "<span class=\"answer-keyword\">Quy tắc đối</span> với luận cứ",
+      "Quy tắc đối với luận đề",
+      "Quy tắc đối với luận chứng"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quy tắc đối</span> với luận cứ",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Chứng Minh & Bác Bỏ",
+      "Logic & Nguyên tắc"
+    ],
+    "question": "Hãy chọn phương án trả <span class=\"keyword\">lời đúng nhất</span>.",
+    "options": [
+      "Ngụy biện là những sai lầm, có chủ định của tư tưởng trong lập luận.",
+      "Ngụy biện là những sai lầm cố ý trong lập luận.",
+      "<span class=\"answer-keyword\">Ngụy biện là</span> những sai lầm cố ý, có chủ định nhằm đánh tráo giá trị của tư tưởng trong lập luận.",
+      "Ngụy biện là những sai lầm cố ý nhằm đánh tráo giá trị của tư tưởng."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ngụy biện là</span> những sai lầm cố ý, có chủ định nhằm đánh tráo giá trị của tư tưởng trong lập luận.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Khái Niệm",
+      "Nền tảng"
+    ],
+    "question": "Sai lầm do trái với quy <span class=\"keyword\">luật đồng nhất</span> là:",
+    "options": [
+      "Mơ hồ",
+      "Tự mâu thuẩn",
+      "<span class=\"answer-keyword\">Đánh tráo khái niệm</span>",
+      "Mơ hồ không xác định"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đánh tráo khái niệm</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Hình Vuông Logic",
+      "Hệ thống"
+    ],
+    "question": "<span class=\"keyword\">“Phán đoán khẳng định chung”</span> và “phán đoán khẳng định riêng” có cùng chủ từ, vị từ có quan hệ:",
+    "options": [
+      "đối lập riêng",
+      "mâu thuẫn",
+      "đối lập chung",
+      "<span class=\"answer-keyword\">phụ thuộc</span>"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">phụ thuộc</span>",
+    "weight": "high"
   }
 ]

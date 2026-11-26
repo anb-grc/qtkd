@@ -1,0 +1,457 @@
+PHẦN 4: LOGIC HỌC ĐẠI CƯƠNG (76 CÂU)
+Câu 1. Ví dụ nào là trái với quy luật mâu thuẫn?
+A. Phủ định cả SAP và SEP
+B. Khẳng định SAP, phủ định SIP
+C. Khẳng định cả SIP và SOP
+✓ D. Khẳng định cả SAP và SEP
+Giải thích: Sai. Đáp án đúng là : Khẳng định cả SAP và SEP
+Câu 2. Đặc trưng của quy luật mâu thuẫn là:
+A. Thừa nhận tư tưởng tự mâu thuẫn
+B. Không thừa nhận mọi tư tưởng đều mâu thuẫn
+✓ C. Không cho phép tư tưởng tự mâu thuẫn
+D. Thừa nhận mọi tư tưởng đều mâu thuẫn
+Giải thích: Sai. Đáp án đúng là : Không cho phép tư tưởng tự mâu thuẫn
+Câu 3. Câu ca dao: “Có thương thì nói là thương. Không thương thì nói một đường cho xong”, là bị chi phối bởi quy luật nào?
+A. Luật lý do đầy đủ
+B. Quy luật đồng nhất
+✓ C. Quy luật bài trung
+D. Quy luật mâu thuẫn
+Giải thích: Đúng. Đáp án đúng là : Quy luật bài trung
+Câu 4. Công thức của quy luật bài trung là:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Sai. Đáp án đúng là :
+Câu 5. Công thức của quy luật mâu thuẫn là:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Sai. Đáp án đúng là :
+Câu 6. Khái niệm tam giác vuông có thể mở rộng một lần thành:
+A. Khái niệm tam giác đều
+B. Khái niệm tứ giác
+C. Khái niệm tam giác vuông cân
+✓ D. Khái niệm tam giác
+Giải thích: Đúng. Đáp án đúng là : Khái niệm tam giác Vì : Mở rộng khái niệm là thao tác logic làm phong phú ngoại diên của khái niệm, bằng cách thu hẹp nội hàm của khái niệm.
+Câu 7. Chọn phương án trả lời đúng nhất về phân chia.
+A. “Học sinh” được phân chia thành “học sinh nam”, “học sinh nữ” và “đoàn viên”
+B. “Tam giác” được phân chia thành “tam giác cân” và “tam giác đều”
+C. “Nghệ thuật biểu diễn” được phân chia thành “âm nhạc”, “múa” và “điện ảnh”
+✓ D. “Nghệ thuật tạo hình” được phân chia thành “hội họa” và “điêu khắc”
+Giải thích: Sai. Đáp án đúng là : “Nghệ thuật tạo hình” được phân chia thành “hội họa” và “điêu khắc”
+Câu 8. Mở rộng ngoại diên của khái niệm cũng là quá trình:
+A. mở rộng nội hàm của khái niệm
+B. làm cho nội hàm của khái niệm trở nên phong phú
+✓ C. thu hẹp nội hàm của khái niệm
+D. làm rõ bản chất biện chứng của khái niệm
+Giải thích: Sai. Đáp án đúng là : thu hẹp nội hàm của khái niệm
+Câu 9. Dựa vào nội hàm, khái niệm có thể được phân chia thành:
+A. Khái niệm tập hợp và khái niệm rỗng
+✓ B. Khái niệm khẳng định và khái niệm phủ định
+C. Khái niệm rỗng và khái niệm cụ thể
+D. Khái niệm chung và khái niệm riêng
+Giải thích: Sai. Đáp án đúng là : Khái niệm khẳng định và khái niệm phủ định
+Câu 10. Hai khái niệm: “văn hóa vật thể” và “văn hóa phi vật thể” có quan hệ:
+✓ A. Mâu thuẫn
+B. Đồng nhất
+C. Giao nhau
+D. Bao hàm
+Giải thích: Đúng. Đáp án đúng là : Mâu thuẫn Vì : Quan hệ mâu thuẫn là quan hệ giữa hai khái niệm mà trong đó nội hàm của chúng phủ định nhau, ngoại diên không có gì trùng nhau và tổng ngoại diên của chúng bằng ngoại diên của khái niệm loại bao chứa đóng.
+Câu 11. Xác định tính chu diên của chủ từ và vị từ trong phán đoán “Mọi tam giác đều là tam giác cân”
+A. Chủ từ và vị từ cùng chu diên
+B. Chủ từ và vị từ không chu diên
+✓ C. Chủ từ chu diên và vị từ không chu diên
+D. Chủ từ không chu diên, vị từ chu diên
+Giải thích: Sai. Đáp án đúng là : Chủ từ chu diên và vị từ không chu diên
+Câu 12. Quan hệ giữa “Phán đoán phủ định riêng” và “phán đoán khẳng định riêng”, có cùng chủ từ, vị từ là
+A. Quan hệ đối lập chung
+✓ B. Quan hệ đối lập riêng
+C. Quan hệ mâu thuẫn
+D. Quan hệ phụ thuộc
+Giải thích: Sai. Đáp án đúng là : Quan hệ đối lập riêng
+Câu 13. Cho p và q là hai mệnh đề p: Cử nhân phải là người có tri thức chuyên môn q: Cử nhân phải là người có đạo đức tốt Phán đoán: “Cử nhân phải là người vừa có tri thức chuyên môn vừa có đạo đức tốt”có công thức:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Đúng. Đáp án đúng là :
+Câu 14. Nếu phán đoán phủ định riêng có giá trị sai thì giá trị phán đoán nào sau đây đúng?
+✓ A. Phán đoán khẳng định chung có giá trị đúng
+B. Phán đoán khẳng chung có giá trị sai
+C. Phán đoán phủ định chung có giá trị đúng
+D. Chưa xác định được giá trị của phán đoán khẳng định chung.
+Giải thích: Đúng. Đáp án đúng là : Phán đoán khẳng định chung có giá trị đúng
+Câu 15. Phán đoán có chủ từ và vị từ luôn chu diên là:
+A. Phán đoán phủ định riêng
+B. Phán đoán khẳng định chung
+✓ C. Phán đoán phủ định chung
+D. Phán đoán khẳng định riêng
+Giải thích: Sai. Đáp án đúng là : Phán đoán phủ định chung
+Câu 16. Phán đoán có giá trị sai khi và chỉ khỉ:
+A. p và q cùng sai
+B. p và q không cùng giá trị
+✓ C. p đúng và q sai
+D. p và q cùng đúng
+Giải thích: Sai. Đáp án đúng là : p đúng và q sai
+Câu 17. Phán đoán: “Nhân dân lao động không chỉ sáng tạo ra giá trị vật chất mà còn sáng tạo ra những giá trị tinh thần” có công thức:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Sai. Đáp án đúng là :
+Câu 18. Quan hệ giữa “Phán đoán phủ định chung” và “phán đoán khẳng định chung” có cùng chủ từ, vị từ là
+A. Quan hệ đối lập riêng
+✓ B. Quan hệ đối lập chung
+C. Quan hệ phụ thuộc
+D. Quan hệ mâu thuẫn
+Giải thích: Sai. Đáp án đúng là : Quan hệ đối lập chung
+Câu 19. Phán đoán nào có cùng giá trị với phán đoán có cùng giá trị với phán đoán “Mọi loại gỗ đều không dẫn điện” là
+A. Mọi loại gỗ đều dẫn điện
+B. Có một loại gỗ dẫn điện
+C. Số ít loại gỗ dẫn điện
+✓ D. Không loại gỗ nào dẫn điện
+Giải thích: Sai. Đáp án đúng là : Không loại gỗ nào dẫn điện
+Câu 20. Phán đoán có công thức “Không S nào là P” là:
+A. Phán đoán khẳng định riêng
+B. Phán đoán phủ định riêng
+✓ C. Phán đoán phủ định chung
+D. Phán đoán khẳng định chung
+Giải thích: Đúng. Đáp án đúng là : Phán đoán phủ định chung
+Câu 21. Chọn câu trả lời đúng nhất về tính chu diên của chủ từ và vị từ trong phán đoán khẳng định riêng.
+A. Chủ từ không chu diên, vị từ chu diên
+✓ B. Chủ từ không chu diên, vị từ chu diên hoặc không chu diên
+C. Chủ từ và vị từ luôn chu diên
+D. Chủ từ và vị từ luôn không chu diên
+Giải thích: Sai. Đáp án đúng là : Chủ từ không chu diên, vị từ chu diên hoặc không chu diên
+Câu 22. Nếu phán đoán khẳng định chung có giá trị đúng thì giá trị phán đoán nào sau đây đúng?
+A. Phán đoán phủ định chung có giá trị đúng
+✓ B. Phán đoán khẳng định riêng có giá trị đúng.
+C. Phán đoán khẳng định riêng có giá trị sai
+D. Phán đoán phủ định riêng có giá trị đúng
+Giải thích: Đúng. Đáp án đúng là : Phán đoán khẳng định riêng có giá trị đúng
+Câu 23. Hình thức của phán đoán: “Tri vô bất ngôn, ngôn vô bất tận” là:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Đúng. Đáp án đúng là :
+Câu 24. Biết phán đoán “Một số từ không phải là động từ” có giá trị chân thực. Phán đoán “Từ là động từ”, có giá trị
+✓ A. giả dối
+B. không xác định
+C. chân thực
+D. vừa chân thực vừa giả dối
+Giải thích: Sai. Đáp án đúng là : giả dối
+Câu 25. Phán đoán “Loài cá không sống dưới nước” có giá trị đối lập với giá trị của phán đoán:
+A. Không loài cá nào sống dưới nước
+✓ B. Có loài cá sống dưới nước
+C. Loài sống dưới nước là cá
+D. Một số loài cá không sống dưới nước
+Giải thích: Đúng. Đáp án đúng là : Có loài cá sống dưới nước
+Câu 26. Xác định tính chu diên của chủ từ và vị từ trong phán đoán “Mọi tam giác có ba cạnh bằng nhau là tam giác có ba góc bằng nhau”.
+A. Chủ từ và vị từ không cùng chu diên
+B. Chủ từ không chu diên, vị từ chu diên
+C. Chủ từ và vị từ không chu diên
+✓ D. Chủ từ chu diên, vị từ chu diên
+Giải thích: Sai. Đáp án đúng là : Chủ từ chu diên, vị từ chu diên
+Câu 27. Cho p và q là hai mệnh đề P: Anh đã nói sai q: Tôi đã nghe sai Phán đoán: “Hoặc là anh đã nói sai hoặc là tôi đã nghe sai” có công thức:
+A. 
+B. 
+C. 
+D. 
+Giải thích: Sai. Đáp án đúng là :
+Câu 28. Quan hệ đúng sai giữa hai phán đoán “Xã hội này tiên tiến” và “Xã hội này không tiên tiến” là
+A. Quan hệ đối lập riêng
+B. Quan hệ mâu thuẫn
+✓ C. Quan hệ đối lập chung
+D. Quan hệ phụ thuộc
+Giải thích: Sai. Đáp án đúng là : Quan hệ đối lập chung
+Câu 29. Vị từ trong phán đoán nào luôn chu diên?
+✓ A. phủ định riêng và phủ định chung
+B. khẳng định chung và phủ định chung
+C. khẳng định chung và khẳng định riêng
+D. khẳng định riêng và phủ định chung
+Giải thích: Sai. Đáp án đúng là : phủ định riêng và phủ định chung
+Câu 30. Hai phán đoán “Có những kỹ sư là người lao động trí óc” và “Một số kỹ sư không là người lao động trí óc” có quan hệ:
+A. mâu thuẫn
+B. đối lập chung
+✓ C. đối lập riêng
+D. phụ thuộc
+Giải thích: Sai. Đáp án đúng là : đối lập riêng
+Câu 31. Cho tiền đề: “Mọi số lẻ không là số chẵn”, kết luận nào sau đây là sai?
+✓ A. Không phải, số lẻ không là số chẵn
+B. Mọi số chẵn không là số lẻ
+C. Mọi số lẻ là không phải số chẵn
+D. Một số số lẻ không là số chẵn
+Giải thích: Sai. Đáp án đúng là : Không phải, số lẻ không là số chẵn
+Câu 32. Tam đoạn luận: “Kim loại dẫn điện, mà gỗ không phải là kim loại. Vậy gỗ không dẫn điện”, vi phạm quy tắc chung nào sau đây?
+A. Trong hai tiền đề, thuật ngữ giữa phải chu diên ít nhất một lần.
+B. Một trong hai tiền đề là phán đoán phủ định thì câu kết luận phải là phán đoán phủ định.
+C. Hai phán đoán tiền đề đều là phán đoán phủ định thì không rút ra được câu kết luận.
+✓ D. Nếu thuật ngữ S hay P không chu diên ở tiền đề thì không chu diên ở kết luận.
+Giải thích: Sai. Đáp án đúng là : Nếu thuật ngữ S hay P không chu diên ở tiền đề thì không chu diên ở kết luận.
+Câu 33. Phương thức sai của tam đoạn luận thuộc loại hình 2 là:
+A. AOO
+✓ B. AAA
+C. AEE
+D. EIO
+Giải thích: Sai. Đáp án đúng là : AAA
+Câu 34. Quy tắc riêng của tam đoạn luận thuộc loại hình 1 là:
+A. Tiền đề nhỏ phải là phán đoán chung, tiền đề nhỏ phải là phán đoán phủ định
+B. Tiền đề lớn phải là phán khẳng định, tiền đề nhỏ phải là phán đoán riêng
+C. Tiền đề lớn phải là phán đoán phủ định, tiền đề nhỏ phải là phán đoán khẳng định
+✓ D. Tiền đề lớn phải là phán đoán chung, tiền đề nhỏ phải là phán đoán khẳng định
+Giải thích: Sai. Đáp án đúng là : Tiền đề lớn phải là phán đoán chung, tiền đề nhỏ phải là phán đoán khẳng định
+Câu 35. Chọn phương án trả lời đúng nhất của suy luận: “Mọi loài cá đều là động vật sống dưới nước, do vậy mọi động vật sống dưới nước là cá”
+A. Suy luận diễn dịch trực tiếp kiểu đổi chất, suy luận sai.
+B. Suy luận diễn dịch trực tiếp kiểu hình vuông logic, suy luận sai.
+C. Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận đúng.
+✓ D. Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận sai.
+Giải thích: Sai. Đáp án đúng là : Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận sai.
+Câu 36. Đặc trưng của tam đoạn luận thuộc loại hình 1 là:
+✓ A. Thuật ngữ giữa làm chủ từ trong tiền đề lớn, vị từ trong tiền đề nhỏ.
+B. Thuật ngữ giữa làm vị từ trong tiền đề lớn, chủ từ trong tiền đề nhỏ.
+C. Thuật ngữ giữa làm chủ từ trong tiền đề nhỏ, vị từ trong tiền đề lớn.
+D. Thuật ngữ giữa làm chủ từ trong tiền đề lớn, chủ từ trong tiền đề nhỏ.
+Giải thích: Sai. Đáp án đúng là : Thuật ngữ giữa làm chủ từ trong tiền đề lớn, vị từ trong tiền đề nhỏ.
+Câu 37. Đặc trưng của tam đoạn luận thuộc loại hình 3 là:
+✓ A. Thuật ngữ giữa làm chủ từ trong cả hai phán đoán tiền đề.
+B. Thuật ngữ giữa làm vị từ trong cả hai phán đoán tiền đề.
+C. Thuật ngữ giữa làm chủ từ trong tiền đề lớn, vị từ trong tiền đề nhỏ.
+D. Thuật ngữ giữa làm vị từ trong tiền đề lớn, chủ từ trong tiền đề nhỏ.
+Giải thích: Đúng. Đáp án đúng là : Thuật ngữ giữa làm chủ từ trong cả hai phán đoán tiền đề.
+Câu 38. Xác định loại hình và phương thức của suy luận: “Mọi khái niệm đơn nhất đều là khái niệm, mà một số khái niệm là khái niệm khẳng định. Vì vậy có khái niệm khẳng định là khái niệm đơn nhất”.
+✓ A. Loại hình 4, phương thức AII
+B. Loại hình 3, phương thức AII
+C. Loại hình 1, phương thức IAI
+D. Loại hình 2, phương thức AII
+Giải thích: Sai. Đáp án đúng là : Loại hình 4, phương thức AII
+Câu 39. Suy luận: “Logic học là khoa học công cụ, logic học không phải là khoa học xã hội” là:
+A. Suy luận diễn dịch trực tiếp
+B. Tam đoạn luận rút gọn tiền đề nhỏ
+✓ C. Tam đoạn luận rút gọn kết luận
+D. Tam đoạn luận rút gọn tiền đề lớn
+Giải thích: Đúng. Đáp án đúng là : Tam đoạn luận rút gọn kết luận
+Câu 40. Tam đoạn luận: “Thủy ngân không phải là chất rắn, mà thủy ngân là kim loại. Vậy có kim loại là chất rắn” vi phạm quy tắc chung nào?
+A. Nếu thuật ngữ không chu diên ở tiền đề thì không chu diên ở kết luận
+B. Nếu phán đoán tiền đề đều là phán đoán phủ định thì không thể suy ra được kết luận.
+✓ C. Một trong hai tiền đề là phán đoán phủ định thì kết luận cũng phải là phán đoán phủ định.
+D. Trong hai tiền đề, thuật ngữ giữa phải chu diên ít nhất một lần.
+Giải thích: Sai. Đáp án đúng là : Một trong hai tiền đề là phán đoán phủ định thì kết luận cũng phải là phán đoán phủ định.
+Câu 41. AOO là phương thức đúng của:
+A. Loại hình 1
+B. Loại hình 3
+C. Loại hình 4
+✓ D. Loại hình 2
+Giải thích: Sai. Đáp án đúng là : Loại hình 2
+Câu 42. Quy tắc riêng của tam đoạn luận thuộc loại hình 2 là:
+A. Tiền đề lớn phải là phán đoán riêng và hai tiền đề phải là phán đoán phủ định
+✓ B. Tiền đề lớn phải là phán đoán chung và một trong hai tiền đề phải là phán đoán phủ định
+C. Tiền đề nhỏ phải là phán đoán khẳng định và kết luận là phán đoán phủ định
+D. Tiền đề lớn phải là phán khẳng định và tiền đề nhỏ phải là phán đoán phủ định
+Giải thích: Sai. Đáp án đúng là : Tiền đề lớn phải là phán đoán chung và một trong hai tiền đề phải là phán đoán phủ định
+Câu 43. Cho tiền đề: “Công đoàn là tổ chức chính trị của giai cấp công nhân”, kết luận nào sau đây là đúng?
+A. Tổ chức chính trị của giai cấp công nhân không là công đoàn
+B. Công đoàn không là tổ chức chính trị của giai cấp công nhân
+C. Không phải, công đoàn là tổ chức chính trị của giai cấp công nhân
+✓ D. Làm gì có chuyện, công đoàn không là tổ chức chính trị của giai cấp công nhân
+Giải thích: Sai. Đáp án đúng là : Làm gì có chuyện, công đoàn không là tổ chức chính trị của giai cấp công nhân
+Câu 44. Chọn câu đúng nhất về tam đoạn luận.
+A. Thuật ngữ chu diên trong kết luận cũng phải chu diên trong tiền đề
+B. Thuật ngữ chu diên trong tiền đề cũng chu diên trong kết luận
+C. Thuật ngữ chỉ cần chu diên trong tiền đề hoặc chu diên trong kết luận
+✓ D. Thuật ngữ không chu diên trong tiền đề thì không thể chu diên trong kết luận
+Giải thích: Sai. Đáp án đúng là : Thuật ngữ không chu diên trong tiền đề thì không thể chu diên trong kết luận
+Câu 45. AAA là phương thức đúng của:
+A. Loại hình 3
+B. Loại hình 4
+C. Loại hình 2
+✓ D. Loại hình 1
+Giải thích: Sai. Đáp án đúng là : Loại hình 1
+Câu 46. Đặc trưng của tam đoạn luận thuộc loại hình 2 là:
+A. Thuật ngữ giữa làm chủ từ trong tiền đề lớn, chủ từ trong tiền đề nhỏ.
+B. Thuật ngữ giữa làm chủ từ trong tiền đề nhỏ, vị từ trong tiền đề lớn.
+✓ C. Thuật ngữ giữa làm vị từ trong cả tiền đề lớn và tiền đề nhỏ.
+D. Thuật ngữ giữa làm chủ từ trong tiền đề lớn, vị từ trong tiền đề nhỏ.
+Giải thích: Đúng. Đáp án đúng là : Thuật ngữ giữa làm vị từ trong cả tiền đề lớn và tiền đề nhỏ.
+Câu 47. Theo quy tắc riêng của tam đoạn luận thuộc loại hình 4, nhận định nào sau đây là SAI?
+A. Nếu tiền đề nhỏ là phán đoán khẳng định thì kết luận là phán đoán riêng.
+B. Nếu tiền đề lớn là phán đoán khẳng định thì tiền đề nhỏ là phán đoán chung
+C. Nếu một tiền đề là phán đoán phủ định thì tiền đề lớn là phán đoán chung.
+✓ D. Nếu tiền đề là phán đoán phủ định thì tiền đề nhỏ là phán đoán chung.
+Giải thích: Sai. Đáp án đúng là : Nếu tiền đề là phán đoán phủ định thì tiền đề nhỏ là phán đoán chung.
+Câu 48. OAO là phương thức đúng của:
+✓ A. Loại hình 3
+B. Loại hình 2
+C. Loại hình 4
+D. Loại hình 1
+Giải thích: Sai. Đáp án đúng là : Loại hình 3
+Câu 49. Chọn phương án trả lời đúng nhất của suy luận: “Mọi câu nghi vấn đều không biểu đạt phán đoán, mọi phán đoán đều có giá trị đúng sai”
+A. Suy luận diễn dịch trực tiếp
+B. Tam đoạn luận rút gọn tiền đề lớn
+✓ C. Tam đoạn luận rút gọn kết luận
+D. Tam đoạn luận rút gọn tiền đề nhỏ.
+Giải thích: Sai. Đáp án đúng là : Tam đoạn luận rút gọn kết luận
+Câu 50. Tam đoạn luận có bao nhiêu thuật ngữ?
+A. Tam đoạn luận có không quá 3 thuật ngữ
+B. Tam đoạn luận có nhiều nhất 3 thuật ngữ
+✓ C. Tam đoạn luận có 3 thuật ngữ
+D. Tam đoạn luận có ít nhất 3 thuật ngữ
+Giải thích: Sai. Đáp án đúng là : Tam đoạn luận có 3 thuật ngữ
+Câu 51. Trong chứng minh, sai lầm “chứng minh vòng quanh” là do vi phạm:
+A. Quy tắc đối với luận đề và luận cứ
+✓ B. Quy tắc đối với luận cứ
+C. Quy tắc đối với luận đề
+D. Quy tắc đối với luận chứng
+Giải thích: Sai. Đáp án đúng là : Quy tắc đối với luận cứ
+Câu 52. Hãy chọn phương án trả lời đúng nhất.
+A. Ngụy biện là những sai lầm, có chủ định của tư tưởng trong lập luận.
+B. Ngụy biện là những sai lầm cố ý trong lập luận.
+✓ C. Ngụy biện là những sai lầm cố ý, có chủ định nhằm đánh tráo giá trị của tư tưởng trong lập luận.
+D. Ngụy biện là những sai lầm cố ý nhằm đánh tráo giá trị của tư tưởng.
+Giải thích: Đúng. Đáp án đúng là : Ngụy biện là những sai lầm cố ý, có chủ định nhằm đánh tráo giá trị của tư tưởng trong lập luận.
+Câu 53. Luận chứng của chứng minh trả cho câu hỏi?
+A. Chứng minh cái gì?
+B. Chứng minh dựa vào những căn cứ, cơ sở nào?
+✓ C. Chứng minh bằng cách nào?
+D. Tại sao phải chứng minh?
+Giải thích: Sai. Đáp án đúng là : Chứng minh bằng cách nào?
+Câu 54. Luận đề của bác bỏ trả cho câu hỏi:
+A. Bác bỏ dựa vào những căn cứ, cơ sở nào?
+B. Tại sao phải bác bỏ?
+C. Bác bỏ bằng cách nào?
+✓ D. Bác bỏ cái gì?
+Giải thích: Sai. Đáp án đúng là : Bác bỏ cái gì?
+Câu 55. Luận cứ của chứng minh trả cho câu hỏi:
+✓ A. Chứng minh dựa vào những căn cứ, cơ sở nào?
+B. Chứng minh cái gì?
+C. Chứng minh bằng cách nào?
+D. Tại sao phải chứng minh?
+Giải thích: Sai. Đáp án đúng là : Chứng minh dựa vào những căn cứ, cơ sở nào?
+Câu 56. Sai lầm do trái với quy luật đồng nhất là:
+A. Mơ hồ
+B. Tự mâu thuẩn
+✓ C. Đánh tráo khái niệm
+D. Mơ hồ không xác định
+Giải thích: Đúng. Đáp án đúng là : Đánh tráo khái niệm
+Câu 57. Khái niệm máy thu hình có thể thu hẹp thành:
+A. Khái niệm máy thu âm
+B. Khái niêm bóng hình
+✓ C. Khái niệm máy thu hình màu
+D. Khái niệm máy thu
+Giải thích: Đúng. Đáp án đúng là : Khái niệm máy thu hình màu Vì : Thu hẹp khái niệm là thao tác logic thu hẹp ngoại diên của khái niệm, bằng cách làm cho nội hàm trở nên phong phú.
+Câu 58. Khái niệm là hình thứ tư duy trừu tượng phản ánh:
+A. Nhận thức của con người về đối tượng
+B. Hình ảnh cụ thể và thuộc tính về đối tượng
+C. Toàn bộ thuộc tính về đối tượng
+✓ D. Thuộc tính bản chất về đối tượng
+Giải thích: Sai. Đáp án đúng là : Thuộc tính bản chất về đối tượng Vì : Khái niệm là một hình thức logic cơ bản đầu tiên của tư duy phản ánh những dấu hiệu bản chất, khác biệt của các sự vật hiện tượng trong thế giới khách quan để gọi tên sự vật hiện tượng đó. Mỗi sự vật hiện tượng đều bao gồm nhiều thuộc tính, khái niệm chỉ phản ánh những thuộc tính bản chất, bỏ qua những thuộc tính riêng biệt, đơn lẻ, không bản chất của sự vật, hiện tượng.
+Câu 59. Chủ từ trong phán đoán nào luôn chu diên?
+A. khẳng định chung và phủ định riêng
+B. phủ định chung và phủ định riêng
+C. khẳng định riêng và phủ định chung
+✓ D. phủ định chung và khẳng định chung
+Giải thích: Đúng. Đáp án đúng là : phủ định chung và khẳng định chung
+Câu 60. Xác định tính chu diên của chủ từ và vị từ trong phán đoán “Có người là luật sư”.
+✓ A. Chủ từ không chu diên, vị từ chu diên
+B. Chủ từ và vị từ không chu diên
+C. Chủ từ và vị từ cùng chu diên
+D. Chủ từ chu diên, vị từ không chu diên
+Giải thích: Sai. Đáp án đúng là : Chủ từ không chu diên, vị từ chu diên
+Câu 61. Phán đoán có chủ từ không chu diên và vị từ luôn chu diên là:
+✓ A. Phán đoán phủ định riêng
+B. Phán đoán khẳng định riêng
+C. Phán đoán phủ định chung
+D. Phán đoán khẳng định chung
+Giải thích: Sai. Đáp án đúng là : Phán đoán phủ định riêng
+Câu 62. Nếu phán đoán khẳng định riêng có giá trị sai thì giá trị phán đoán nào sau đây đúng?
+A. Phán đoán khẳng định chung có giá trị đúng
+B. Phán đoán phủ định chung có giá trị sai
+C. Phán đoán phủ định riêng có giá trị sai
+✓ D. Phán đoán phủ định chung có giá trị đúng
+Giải thích: Sai. Đáp án đúng là : Phán đoán phủ định chung có giá trị đúng
+Câu 63. “Phán đoán khẳng định chung” và “phán đoán khẳng định riêng” có cùng chủ từ, vị từ có quan hệ:
+A. đối lập riêng
+B. mâu thuẫn
+C. đối lập chung
+✓ D. phụ thuộc
+Giải thích: Sai. Đáp án đúng là : phụ thuộc
+Câu 64. Nếu phán đoán phủ định chung có giá trị đúng thì giá trị phán đoán nào sau đây đúng?
+A. Phán đoán khẳng định riêng có giá trị chân thực
+✓ B. Phán đoán phủ định riêng có giá trị chân thực
+C. Phán đoán khẳng định chung có giá trị chân thực
+D. Phán đoán phủ định riêng có giá trị giả dối
+Giải thích: Đúng. Đáp án đúng là : Phán đoán phủ định riêng có giá trị chân thực
+Câu 65. Xác định hình thức của suy luận: “Không người Việt Nam nào lại không muốn đất nước phát triển, vì vậy mọi người Việt Nam đều mong muốn đất nước phát triển”.
+✓ A. Suy luận diễn dịch trực tiếp kiểu đổi chất, suy luận đúng.
+B. Suy luận diễn dịch trực tiếp kiểu hình vuông logic, suy luận sai.
+C. Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận đúng.
+D. Suy luận diễn dịch trực tiếp kiểu đổi chổ, suy luận sai.
+Giải thích: Sai. Đáp án đúng là : Suy luận diễn dịch trực tiếp kiểu đổi chất, suy luận đúng.
+Câu 66. Cho tiền đề: “Tam giác đều cũng là tam giác cân”, kết luận nào sau đây là đúng
+A. Có tam giác đều không là tam giác cân
+✓ B. Có tam giác đều đồng thời là tam giác cân
+C. Làm gì có chuyện, có tam giác đều cũng là tam giác cân
+D. Có tam giác không là tam giác cân
+Giải thích: Đúng. Đáp án đúng là : Có tam giác đều đồng thời là tam giác cân
+Câu 67. Phương thức sai của tam đoạn luận thuộc loại hình 3 là:
+A. AII
+B. IAI
+✓ C. III
+D. AAI
+Giải thích: Sai. Đáp án đúng là : III
+Câu 68. Suy luận: “Một số giáo sư không là nhà sử học, mà mọi giáo sư là nhà khoa học. Cho nên, có nhà khoa học không là nhà sử học”, nhận định nào sau đây là đúng?
+✓ A. Suy luận hợp logic
+B. Suy luận không hợp logic
+C. Suy luận sai
+D. Loại hình 2, phương thức IAI
+Giải thích: Sai. Đáp án đúng là : Suy luận hợp logic
+Câu 69. Quy tắc riêng của tam đoạn luận loại hình 3 là:
+✓ A. Tiền đề nhỏ phải là phán đoán khẳng định và kết luận phải là phán đoán riêng.
+B. Tiền đề lớn phải là phán đoán riêng, tiền đề nhỏ là phán đoán phủ định.
+C. Tiền đề nhỏ phải là phán đoán chung, kết luận là phán đoán chung.
+D. Tiền đề lớn phải là phán khẳng định, tiền nhỏ là phán đoán riêng.
+Giải thích: Sai. Đáp án đúng là : Tiền đề nhỏ phải là phán đoán khẳng định và kết luận phải là phán đoán riêng.
+Câu 70. Ngoại diên giữa hai khái niệm “núi cao” và “núi thấp” có quan hệ:
+A. Giao nhau
+✓ B. Đối lập
+C. Bao hàm
+D. Mâu thuẫn
+Giải thích: Sai. Đáp án đúng là : Đối lập Vì : Quan hệ đối lập (đối chọi) là quan hệ giữa hai khái niệm mà trong đó nội hàm của chúng phủ định nhau, ngoại diên không có gì trùng nhau và tổng ngoại diên của chúng nhỏ hơn ngoại diên của khái niệm xác định.
+Câu 71. Khái niệm chung là:
+A. Khái niệm có nội hàm phong phú
+B. Khái niệm về chân lý phổ biến
+C. Khái niệm có ngoại diện chỉ gồm một đối tượng
+✓ D. Khái niệm có ngoại diên từ hai đối tượng trở lên
+Giải thích: Đúng. Đáp án đúng là : Khái niệm có ngoại diên từ hai đối tượng trở lên
+Câu 72. Biết phán đoán “Loài cá không sống trên cạn” có giá trị giả dối. Phán đoán “Có loài cá không sống trên cạn”, có giá trị:
+A. không xác định
+✓ B. giả dối
+C. vừa chân thực vừa giả dối
+D. chân thực
+Giải thích: Sai. Đáp án đúng là : giả dối
+Câu 73. Phương thức sai của tam đoạn luận loại hình 1 là:
+A. EIO
+✓ B. IAI
+C. AAA
+D. AII
+Giải thích: Sai. Đáp án đúng là : IAI
+Câu 74. Trong tam đoạn luận: “Tham nhũng là hành vi phạm tội, mà mọi hành vi phạm tội phải chịu chế tài của pháp luật, cho nên tham nhũng phải chịu chế tài pháp luật”, khẳng định nào SAI?
+A. Thuật ngữ lớn là: “chịu chế tài pháp luật”
+B. Thuật ngữ giữa: “hành vi phạm tội”
+✓ C. Thuật ngữ lớn: “tham nhũng”
+D. Thuật ngữ nhỏ: “tham nhũng”
+Giải thích: Sai. Đáp án đúng là : Thuật ngữ lớn: “tham nhũng”
+Câu 75. Phương pháp bác bỏ gồm:
+✓ A. bác bỏ trực tiếp và bác bỏ gián tiếp.
+B. bác bỏ trực tiếp luận đề và bác bỏ gián tiếp.
+C. bác bỏ trực tiếp và phản chứng.
+D. bác bỏ trực tiếp và bác bỏ gián tiếp luận đề.
+Giải thích: Sai. Đáp án đúng là : bác bỏ trực tiếp và bác bỏ gián tiếp.
+Câu 76. Quan hệ giữa “Phán đoán khẳng định chung” và “phán đoán phủ định riêng” có cùng chủ từ, vị từ là
+A. Quan hệ đối lập riêng
+✓ B. Quan hệ mâu thuẫn
+C. Quan hệ đối lập chung
+D. Quan hệ phụ thuộc
+Giải thích: Sai. Đáp án đúng là : Quan hệ mâu thuẫn

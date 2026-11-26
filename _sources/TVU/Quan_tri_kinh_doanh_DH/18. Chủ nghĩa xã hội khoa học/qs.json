@@ -1408,7 +1408,8 @@
     ],
     "tags": [
       "Cơ Cấu Xã Hội & Liên Minh"
-    ]
+    ],
+    "weight": "normal"
   },
   {
     "weight": "high",
@@ -1435,7 +1436,8 @@
     ],
     "tags": [
       "Dân Tộc & Tôn Giáo"
-    ]
+    ],
+    "weight": "normal"
   },
   {
     "weight": "high",
@@ -1462,7 +1464,8 @@
     ],
     "tags": [
       "Dân Tộc & Tôn Giáo"
-    ]
+    ],
+    "weight": "normal"
   },
   {
     "weight": "high",
@@ -1505,5 +1508,260 @@
     "tags": [
       "Dân Tộc & Tôn Giáo"
     ]
+  },
+  {
+    "tags": [
+      "CNXH & Thời Kỳ Quá Độ",
+      "Nền tảng"
+    ],
+    "question": "Một trong những yêu cầu khách quan về kinh tế của thời kỳ quá độ lên chủ <span class=\"keyword\">nghĩa xã hội</span> là:",
+    "options": [
+      "<span class=\"answer-keyword\">Phải gắn chặt</span> nông nghiệp với công nghiệp, dịch vụ, khoa học - công nghệ tạo thành cơ cấu kinh tế quốc dân thống nhất.",
+      "Phải ưu tiên thỏa mãn những nhu cầu và lợi ích kinh tế của giai cấp công nhân.",
+      "Phải thu hẹp khối liên minh giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp xã hội khác.",
+      "Phải ưu tiên phát triển nông nghiệp để xây dựng nền tảng vật chất - kỹ thuật cho chủ nghĩa xã hội."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phải gắn chặt</span> nông nghiệp với công nghiệp, dịch vụ, khoa học - công nghệ tạo thành cơ cấu kinh tế quốc dân thống nhất.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Cơ Cấu Xã Hội & Liên Minh",
+      "Hệ thống"
+    ],
+    "question": "Loại hình cơ cấu xã hội nào có vị trí quan trọng hàng đầu, chi phối các <span class=\"keyword\">loại hình khác</span>?",
+    "options": [
+      "Cơ cấu xã hội <span class=\"answer-keyword\">- giai cấp</span>",
+      "Cơ cấu xã hội - dân tộc",
+      "Cơ cấu xã hội - dân cư",
+      "Cơ cấu xã hội - tôn giáo"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Cơ cấu xã hội <span class=\"answer-keyword\">- giai cấp</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Tộc & Tôn Giáo",
+      "Cấu trúc"
+    ],
+    "question": "Theo chủ nghĩa Mác - Lênin, tôn giáo là một hình thái ý thức xã hội phản ánh như thế nào đối với hiện <span class=\"keyword\">thực khách quan</span>?",
+    "options": [
+      "<span class=\"answer-keyword\">Phản ánh hư ảo</span>",
+      "Phản ánh tích cực",
+      "Phản ánh tiêu cực",
+      "Phản ánh sáng tạo"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phản ánh hư ảo</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Tộc & Tôn Giáo",
+      "Cấu trúc"
+    ],
+    "question": "Theo chủ nghĩa Mác - Lênin, trong xã hội công xã nguyên thủy, tín ngưỡng, tôn giáo chỉ biểu hiện <span class=\"keyword\">thuần túy về</span>:",
+    "options": [
+      "Văn hóa",
+      "<span class=\"answer-keyword\">Tư tưởng</span>",
+      "Kinh tế",
+      "Chính trị"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tư tưởng</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Tộc & Tôn Giáo",
+      "Cấu trúc"
+    ],
+    "question": "Theo chủ nghĩa Mác - Lênin, khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải <span class=\"keyword\">gắn liền với</span>:",
+    "options": [
+      "Quá trình phát triển kinh tế.",
+      "Quá trình giải phóng dân tộc.",
+      "Quá trình nâng cao trình độ dân trí.",
+      "Quá <span class=\"answer-keyword\">trình cải tạo</span> xã hội cũ, xây dựng xã hội mới."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Quá <span class=\"answer-keyword\">trình cải tạo</span> xã hội cũ, xây dựng xã hội mới.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Vấn Đề Gia Đình",
+      "Nền tảng"
+    ],
+    "question": "Một trong những ưu điểm của quy mô gia đình Việt Nam hiện nay so với gia <span class=\"keyword\">đình truyền thống</span> là:",
+    "options": [
+      "Các thành viên trong gia đình gần gũi với nhau hơn.",
+      "Việc giữ gìn các giá trị văn hóa truyền thống của gia đình dễ dàng hơn.",
+      "Thời gian dành cho gia đình ngày càng nhiều hơn.",
+      "<span class=\"answer-keyword\">Cuộc sống</span> riêng tư của con người được tôn trọng hơn."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cuộc sống</span> riêng tư của con người được tôn trọng hơn.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Sứ Mệnh Giai Cấp Công Nhân",
+      "Nền tảng"
+    ],
+    "question": "Khái niệm dùng để chỉ công nhân theo xu hướng <span class=\"keyword\">“trí tuệ hóa”</span> là:",
+    "options": [
+      "Công nhân áo đen",
+      "Công nhân áo vàng",
+      "<span class=\"answer-keyword\">Công nhân áo trắng</span>",
+      "Công nhân áo xanh"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công nhân áo trắng</span>",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Hình Thành CNXHKH",
+      "Nền tảng"
+    ],
+    "question": "Theo chủ nghĩa Mác - Lênin, trong chủ nghĩa xã hội, yếu tố nào là nền tảng tinh thần <span class=\"keyword\">của xã hội</span>?",
+    "options": [
+      "Đạo đức",
+      "<span class=\"answer-keyword\">Văn hóa</span>",
+      "Triết học",
+      "Chính trị"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Văn hóa</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "CNXH & Thời Kỳ Quá Độ",
+      "Nền tảng"
+    ],
+    "question": "Đặc điểm quá độ lên chủ nghĩa xã hội <span class=\"keyword\">ở Việt Nam</span> là:",
+    "options": [
+      "Có lực lượng sản xuất phát triển đồng đều.",
+      "<span class=\"answer-keyword\">Bỏ qua chế</span> độ tư bản chủ nghĩa.",
+      "Quá độ trực tiếp từ chủ nghĩa tư bản phát triển lên chủ nghĩa xã hội.",
+      "Quá độ gián tiếp từ chủ nghĩa tư bản phát triển trung bình lên chủ nghĩa xã hội."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bỏ qua chế</span> độ tư bản chủ nghĩa.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Hình Thành CNXHKH",
+      "Nền tảng"
+    ],
+    "question": "Để đảm bảo vai trò lãnh đạo của mình, trước hết Đảng Cộng sản Việt <span class=\"keyword\">Nam phải làm</span> gì?",
+    "options": [
+      "Phải nâng cao trình độ trí tuệ.",
+      "Phải thực hiện tự phê bình và phê bình.",
+      "<span class=\"answer-keyword\">Phải vững mạnh</span> về chính trị, tư tưởng và tổ chức.",
+      "Phải dân chủ trong sinh hoạt."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phải vững mạnh</span> về chính trị, tư tưởng và tổ chức.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Chủ & Nhà Nước XHCN",
+      "Hệ thống"
+    ],
+    "question": "Bản chất dân chủ xã hội chủ nghĩa ở Việt Nam được thực hiện thông qua <span class=\"keyword\">các hình thức</span>:",
+    "options": [
+      "Dân chủ bên trong và dân chủ bên ngoài.",
+      "Dân chủ chủ yếu và dân chủ thứ yếu.",
+      "Dân <span class=\"answer-keyword\">chủ gián tiếp</span> và dân chủ trực tiếp.",
+      "Dân chủ cơ bản và dân chủ không cơ bản."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Dân <span class=\"answer-keyword\">chủ gián tiếp</span> và dân chủ trực tiếp.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Cơ Cấu Xã Hội & Liên Minh",
+      "Hệ thống"
+    ],
+    "question": "Ở nước ta hiện nay, cơ cấu xã hội muốn biến đổi theo hướng tích cực phải dựa <span class=\"keyword\">trên cơ sở</span>:",
+    "options": [
+      "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+      "Giữ vững lập trường chính trị - tư tưởng của giai cấp công nhân.",
+      "Thực hiện tốt an sinh xã hội.",
+      "<span class=\"answer-keyword\">Tăng trưởng</span> và phát triển kinh tế nhanh, bền vững."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng trưởng</span> và phát triển kinh tế nhanh, bền vững.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Tộc & Tôn Giáo",
+      "Cấu trúc"
+    ],
+    "question": "Theo chủ nghĩa Mác - Lênin, dân tộc ở phương <span class=\"keyword\">Tây xuất hiện</span> khi nào?",
+    "options": [
+      "Khi chế độ nguyên thủy tan rã.",
+      "Khi phương thức sản xuất phong kiến được xác lập.",
+      "Khi phương thức sản xuất <span class=\"answer-keyword\">tư bản chủ</span> nghĩa được xác lập.",
+      "Khi chế độ chiếm hữu nô lệ tan rã."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Khi phương thức sản xuất <span class=\"answer-keyword\">tư bản chủ</span> nghĩa được xác lập.",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Dân Tộc & Tôn Giáo",
+      "Cấu trúc"
+    ],
+    "question": "Người đã phát hiện ra hai xu hướng khách quan trong sự phát triển quan <span class=\"keyword\">hệ dân tộc</span> là:",
+    "options": [
+      "C.Mác",
+      "Ph.Ăngghen",
+      "<span class=\"answer-keyword\">V.I.Lênin</span>",
+      "S.Phuriê"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">V.I.Lênin</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Hình Thành CNXHKH",
+      "Nền tảng"
+    ],
+    "question": "Vào những năm 40 của thế kỷ XIX, cuộc cách mạng công nghiệp đã hoàn <span class=\"keyword\">thành ở nước</span> nào?",
+    "options": [
+      "<span class=\"answer-keyword\">Nước Anh</span>",
+      "Nước Pháp",
+      "Nước Ý",
+      "Nước Đức"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nước Anh</span>",
+    "weight": "normal"
+  },
+  {
+    "tags": [
+      "Sứ Mệnh Giai Cấp Công Nhân",
+      "Nền tảng"
+    ],
+    "question": "Để thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam trong bối cảnh hiện nay, phải đặc biệt <span class=\"keyword\">coi trọng điều</span> gì?",
+    "options": [
+      "Coi trọng <span class=\"answer-keyword\">công tác xây</span> dựng, chỉnh đốn Đảng.",
+      "Coi trọng việc thực hiện liên minh giai cấp công nhân với giai cấp nông dân.",
+      "Coi trọng việc tăng nhanh số lượng giai cấp công nhân.",
+      "Coi trọng việc hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Coi trọng <span class=\"answer-keyword\">công tác xây</span> dựng, chỉnh đốn Đảng.",
+    "weight": "high"
+  },
+  {
+    "tags": [
+      "Dân Chủ & Nhà Nước XHCN",
+      "Hệ thống"
+    ],
+    "question": "Nhà nước nào sau đây đã được V.I.Lênin gọi là <span class=\"keyword\">“nửa nhà nước”</span>?",
+    "options": [
+      "Nhà nước tư sản",
+      "Nhà nước <span class=\"answer-keyword\">xã hội chủ</span> nghĩa",
+      "Nhà nước chủ nô",
+      "Nhà nước phong kiến"
+    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Nhà nước <span class=\"answer-keyword\">xã hội chủ</span> nghĩa",
+    "weight": "high"
   }
 ]
