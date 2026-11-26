@@ -11,7 +11,8 @@
       "FIFA",
       "<span class=\"answer-keyword\">World Athletics</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">World Athletics</span>  <div class=\"note\">World Athletics (trước đây là IAAF) là cơ quan quản lý và cập nhật luật điền kinh trên toàn thế giới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">World Athletics</span>  <div class=\"note\">World Athletics (trước đây là IAAF) là cơ quan quản lý và cập nhật luật điền kinh trên toàn thế giới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -25,7 +26,8 @@
       "Dễ tổ chức",
       "Là <span class=\"answer-keyword\">môn nền tảng</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> Là <span class=\"answer-keyword\">môn nền tảng</span>  <div class=\"note\">Điền kinh là môn nền tảng (chạy, nhảy, ném) của thể thao, xuất hiện từ thời Hy Lạp cổ đại.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> Là <span class=\"answer-keyword\">môn nền tảng</span>  <div class=\"note\">Điền kinh là môn nền tảng (chạy, nhảy, ném) của thể thao, xuất hiện từ thời Hy Lạp cổ đại.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -54,7 +56,8 @@
       "Trước 1945",
       "1945–1954"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sau 1975</span>  <div class=\"note\">Sau 1975, điền kinh phong trào và chuyên nghiệp được phát triển mạnh và có hệ thống trên toàn quốc.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sau 1975</span>  <div class=\"note\">Sau 1975, điền kinh phong trào và chuyên nghiệp được phát triển mạnh và có hệ thống trên toàn quốc.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -68,7 +71,8 @@
       "Trọng tài",
       "Luật thi đấu"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tốc độ phục hồi</span>  <div class=\"note\">Khoa học sinh lý giúp vận động viên đo lường mức độ mệt mỏi và tối ưu thời gian phục hồi cơ bắp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tốc độ phục hồi</span>  <div class=\"note\">Khoa học sinh lý giúp vận động viên đo lường mức độ mệt mỏi và tối ưu thời gian phục hồi cơ bắp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -112,7 +116,8 @@
       "<span class=\"answer-keyword\">IAAF</span>",
       "IOC"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">IAAF</span>  <div class=\"note\">Liên đoàn Điền kinh Quốc tế (IAAF) đổi tên thành World Athletics vào năm 2019.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">IAAF</span>  <div class=\"note\">Liên đoàn Điền kinh Quốc tế (IAAF) đổi tên thành World Athletics vào năm 2019.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -126,7 +131,8 @@
       "<span class=\"answer-keyword\">đào tạo tập trung</span>",
       "Thời tiết"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">đào tạo tập trung</span>  <div class=\"note\">Liên Xô và Đông Âu áp dụng quy mô tuyển chọn, đào tạo tập trung từ bé.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">đào tạo tập trung</span>  <div class=\"note\">Liên Xô và Đông Âu áp dụng quy mô tuyển chọn, đào tạo tập trung từ bé.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -140,7 +146,8 @@
       "Huấn luyện",
       "Tổ chức thi đấu"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Huấn luyện, trọng tài và tổ chức</span>  <div class=\"note\">Luật đóng vai trò bao trùm lên mọi khâu của môn thể thao.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Huấn luyện, trọng tài và tổ chức</span>  <div class=\"note\">Luật đóng vai trò bao trùm lên mọi khâu của môn thể thao.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -154,7 +161,8 @@
       "Châu Á",
       "Châu Mỹ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Châu Phi</span>  <div class=\"note\">Vận động viên Kenya, Ethiopia (Đông Phi) thống trị tuyệt đối nhờ lợi thế địa lý (vùng cao) và thể tạng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Châu Phi</span>  <div class=\"note\">Vận động viên Kenya, Ethiopia (Đông Phi) thống trị tuyệt đối nhờ lợi thế địa lý (vùng cao) và thể tạng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -168,7 +176,8 @@
       "Ném đúng hướng",
       "Ném xa"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> rơi <span class=\"answer-keyword\">ngoài góc ném</span>  <div class=\"note\">Lao phải cắm mũi xuống trong phạm vi giới hạn ranh giới góc ném.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> rơi <span class=\"answer-keyword\">ngoài góc ném</span>  <div class=\"note\">Lao phải cắm mũi xuống trong phạm vi giới hạn ranh giới góc ném.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -212,7 +221,8 @@
       "29°",
       "28,5°"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">34,92°</span>  <div class=\"note\">Theo giáo trình, đây là góc giới hạn chính xác cho khu vực ném lao hợp lệ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">34,92°</span>  <div class=\"note\">Theo giáo trình, đây là góc giới hạn chính xác cho khu vực ném lao hợp lệ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -241,7 +251,8 @@
       "Có <span class=\"answer-keyword\">CN hỗ trợ quá mức</span>",
       "Đắt tiền"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> Có <span class=\"answer-keyword\">CN hỗ trợ quá mức</span>  <div class=\"note\">Cấm các đôi giày gắn carbon siêu nẩy tạo lợi thế không công bằng so với lực tự nhiên của người.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> Có <span class=\"answer-keyword\">CN hỗ trợ quá mức</span>  <div class=\"note\">Cấm các đôi giày gắn carbon siêu nẩy tạo lợi thế không công bằng so với lực tự nhiên của người.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -255,7 +266,8 @@
       "May mắn",
       "Tài trợ cá nhân"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khoa học huấn luyện</span>  <div class=\"note\">Kỷ nguyên khoa học ứng dụng và công nghệ y sinh bắt đầu được khai phá vào thể thao chuyên nghiệp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khoa học huấn luyện</span>  <div class=\"note\">Kỷ nguyên khoa học ứng dụng và công nghệ y sinh bắt đầu được khai phá vào thể thao chuyên nghiệp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -359,7 +371,8 @@
       "Beijing 2008",
       "London 2012"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens 2004</span>  <div class=\"note\">Vận động viên Trung Quốc tạo địa chấn khi vô địch và phá kỷ lục 110m rào nam.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens 2004</span>  <div class=\"note\">Vận động viên Trung Quốc tạo địa chấn khi vô địch và phá kỷ lục 110m rào nam.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -373,7 +386,8 @@
       "Florence Griffith-Joyner",
       "Shelly-Ann Fraser-Pryce"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Allyson Felix</span>  <div class=\"note\">Huyền thoại Mỹ nắm giữ tới 7 HCV điền kinh tại Olympic.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Allyson Felix</span>  <div class=\"note\">Huyền thoại Mỹ nắm giữ tới 7 HCV điền kinh tại Olympic.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -387,7 +401,8 @@
       "<span class=\"answer-keyword\">23 năm</span>",
       "30 năm"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">23 năm</span>  <div class=\"note\">Lập năm 1968, tồn tại tới 1991 mới bị Mike Powell phá.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">23 năm</span>  <div class=\"note\">Lập năm 1968, tồn tại tới 1991 mới bị Mike Powell phá.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -431,7 +446,8 @@
       "Carl Lewis",
       "<span class=\"answer-keyword\">Bob Beamon</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Bob Beamon</span>  <div class=\"note\">Cú nhảy thế kỷ 8,90m tại Mexico City.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Bob Beamon</span>  <div class=\"note\">Cú nhảy thế kỷ 8,90m tại Mexico City.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -475,7 +491,8 @@
       "<span class=\"answer-keyword\">Giải vô địch thế giới</span>",
       "SEA Games"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giải vô địch thế giới</span>  <div class=\"note\">Năm 1991 tại Tokyo, Powell nhảy 8,95m, phá vỡ kỷ lục tồn tại 23 năm của Beamon.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giải vô địch thế giới</span>  <div class=\"note\">Năm 1991 tại Tokyo, Powell nhảy 8,95m, phá vỡ kỷ lục tồn tại 23 năm của Beamon.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -534,7 +551,8 @@
       "Trường học",
       "Giải phong trào"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giải quốc tế</span>  <div class=\"note\">Luật mới được áp đặt từ trên (quốc tế) trước khi cập nhật xuống hệ thống giải trong nước.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giải quốc tế</span>  <div class=\"note\">Luật mới được áp đặt từ trên (quốc tế) trước khi cập nhật xuống hệ thống giải trong nước.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -563,7 +581,8 @@
       "Chính trị",
       "Kỹ thuật"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Văn hóa-sinh lý</span>  <div class=\"note\">Định kiến phụ nữ yếu đuối, không hợp vận động mạnh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Văn hóa-sinh lý</span>  <div class=\"note\">Định kiến phụ nữ yếu đuối, không hợp vận động mạnh.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -577,7 +596,8 @@
       "Khai sáng",
       "Cổ đại"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trung cổ</span>  <div class=\"note\">Thần quyền cấm đoán các môn thể thao tôn vinh vẻ đẹp hình thể trần trụi.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trung cổ</span>  <div class=\"note\">Thần quyền cấm đoán các môn thể thao tôn vinh vẻ đẹp hình thể trần trụi.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -606,7 +626,8 @@
       "1908",
       "1920"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1912</span>  <div class=\"note\">Thành lập tại Stockholm.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1912</span>  <div class=\"note\">Thành lập tại Stockholm.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -650,7 +671,8 @@
       "Giải thưởng lớn",
       "Nhiều môn"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">vận động viên ưu tú</span>  <div class=\"note\">Đấu trường khắc nghiệt và khao khát nhất của mọi VĐV điền kinh chuyên nghiệp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">vận động viên ưu tú</span>  <div class=\"note\">Đấu trường khắc nghiệt và khao khát nhất của mọi VĐV điền kinh chuyên nghiệp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -664,7 +686,8 @@
       "Không nhảy",
       "<span class=\"answer-keyword\">Một chân luôn tiếp đất</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Một chân luôn tiếp đất</span>  <div class=\"note\">Chân nhấc lên phải đặt xuống trước khi chân kia dỡ khỏi mặt đất.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Một chân luôn tiếp đất</span>  <div class=\"note\">Chân nhấc lên phải đặt xuống trước khi chân kia dỡ khỏi mặt đất.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -678,7 +701,8 @@
       "Mỹ",
       "Pháp"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Anh</span>  <div class=\"note\">Nước Anh thế kỷ 19 chuẩn hóa và hệ thống hóa môn thể thao này.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Anh</span>  <div class=\"note\">Nước Anh thế kỷ 19 chuẩn hóa và hệ thống hóa môn thể thao này.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -711,63 +735,63 @@
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Đặc trưng bắt buộc</span> làn chạy cự ly ngắn:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">100% trong làn của mình</span>  <div class=\"note\">Kỹ thuật cự ly ngắn đòi hỏi duy trì tốc độ tối đa, vận động viên bắt buộc phải chạy 100% trên làn đường của mình. Lấn làn đồng nghĩa với việc bị loại.</div>",
     "options": [
       "Được nhập làn sau khi chạy hết đoạn cong đầu tiên.",
       "<span class=\"answer-keyword\">100% trong làn của mình</span>",
       "Chỉ chạy trong làn ở 100m đầu, sau đó được tự do.",
       "Không quy định làn chạy, ai nhanh thì chiếm làn trong."
     ],
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Giới hạn & Rủi ro"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">100% trong làn của mình</span>  <div class=\"note\">Kỹ thuật cự ly ngắn đòi hỏi duy trì tốc độ tối đa, vận động viên bắt buộc phải chạy 100% trên làn đường của mình. Lấn làn đồng nghĩa với việc bị loại.</div>",
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Phân luồng"
+    ],
     "question": "800m, <span class=\"keyword\">phép nhập làn</span> khi nào:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">hết đoạn cong đầu tiên</span>  <div class=\"note\">Trái ngược với cự ly ngắn, cự ly trung bình 800m cho phép vận động viên cắt vào làn trong cùng sau khi chạy hết đoạn cong đầu tiên để tối ưu quãng đường.</div>",
     "options": [
       "<span class=\"answer-keyword\">hết đoạn cong đầu tiên</span>",
       "Ngay sau khi xuất phát rời khỏi bàn đạp.",
       "Phải chạy hết vòng đầu tiên (400m).",
       "Bắt buộc chạy 100% trên làn của mình từ đầu đến cuối."
     ],
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Phân luồng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">hết đoạn cong đầu tiên</span>  <div class=\"note\">Trái ngược với cự ly ngắn, cự ly trung bình 800m cho phép vận động viên cắt vào làn trong cùng sau khi chạy hết đoạn cong đầu tiên để tối ưu quãng đường.</div>",
     "weight": "high"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Phân luồng"
+    ],
     "question": "Xuất phát thấp, khẩu lệnh <span class=\"keyword\">Sẵn sàng</span>:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">nâng mông lên cao</span>  <div class=\"note\">Ở bước \"Sẵn sàng\", mông cần được nâng lên cao hơn vai để chuẩn bị trọng tâm tốt nhất cho pha lao về phía trước khi có lệnh \"Chạy\". Mắt nhìn về phía trước cách vạch tầm 20-25cm.</div>",
     "options": [
       "Hai tay chống vòm sát vạch xuất phát, đầu gối chạm đất.",
       "<span class=\"answer-keyword\">nâng mông lên cao</span>",
       "Đạp mạnh chân sau rời bàn đạp, hai tay đánh ngược chiều.",
       "Giữ nguyên tư thế quỳ, dồn trọng tâm vào hai gót chân."
     ],
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Phân luồng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">nâng mông lên cao</span>  <div class=\"note\">Ở bước \"Sẵn sàng\", mông cần được nâng lên cao hơn vai để chuẩn bị trọng tâm tốt nhất cho pha lao về phía trước khi có lệnh \"Chạy\". Mắt nhìn về phía trước cách vạch tầm 20-25cm.</div>",
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Phân luồng"
+    ],
     "question": "Xuất phát thấp, khẩu lệnh <span class=\"keyword\">Vào chỗ</span>:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Chân thuận bàn đạp trước</span>  <div class=\"note\">Ở khẩu lệnh \"Vào chỗ\", vận động viên phải hạ trọng tâm, chân thuận đặt ở bàn đạp trước để tạo lực đẩy mạnh nhất, chân kia đặt bàn đạp sau.</div>",
     "options": [
       "Hai chân đứng song song ngay sau vạch xuất phát.",
       "Hai chân chụm lại, kiễng gót chờ lệnh.",
       "<span class=\"answer-keyword\">Chân thuận bàn đạp trước</span>",
       "Chân không thuận đặt ở bàn đạp trước, chân thuận đặt ở bàn đạp sau."
     ],
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Phân luồng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Chân thuận bàn đạp trước</span>  <div class=\"note\">Ở khẩu lệnh \"Vào chỗ\", vận động viên phải hạ trọng tâm, chân thuận đặt ở bàn đạp trước để tạo lực đẩy mạnh nhất, chân kia đặt bàn đạp sau.</div>",
     "weight": "high"
   },
   {
@@ -782,7 +806,8 @@
       "<span class=\"answer-keyword\">1896</span>",
       "1912"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1896</span>  <div class=\"note\">Năm 1896, Olympic hiện đại đầu tiên được tổ chức tại Athens, Hy Lạp.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1896</span>  <div class=\"note\">Năm 1896, Olympic hiện đại đầu tiên được tổ chức tại Athens, Hy Lạp.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -826,7 +851,8 @@
       "Bài tập sức bền",
       "Động tác thể dục"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khởi động chuyên môn</span>  <div class=\"note\">Bật cóc tác động mạnh trực tiếp vào cơ đùi/chân phục vụ riêng cho việc chạy nên là Khởi động chuyên môn.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khởi động chuyên môn</span>  <div class=\"note\">Bật cóc tác động mạnh trực tiếp vào cơ đùi/chân phục vụ riêng cho việc chạy nên là Khởi động chuyên môn.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -840,7 +866,8 @@
       "Hít thở tự do",
       "Nín thở rút đích"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">2 bước hít - 2 bước thở</span>  <div class=\"note\">Đối với cự ly trung bình, nhịp thở 2 bước hít - 2 bước thở là phổ biến nhất để đảm bảo đủ oxy.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">2 bước hít - 2 bước thở</span>  <div class=\"note\">Đối với cự ly trung bình, nhịp thở 2 bước hít - 2 bước thở là phổ biến nhất để đảm bảo đủ oxy.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -869,7 +896,8 @@
       "Tay",
       "<span class=\"answer-keyword\">Ngực (Thân)</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Ngực (Thân)</span>  <div class=\"note\">Luật điền kinh quy định chỉ tính thành tích khi mặt phẳng ngực (thân) cắt ngang vạch đích.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Ngực (Thân)</span>  <div class=\"note\">Luật điền kinh quy định chỉ tính thành tích khi mặt phẳng ngực (thân) cắt ngang vạch đích.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -898,7 +926,8 @@
       "Nhảy đà",
       "<span class=\"answer-keyword\">Một chân</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Một chân</span>  <div class=\"note\">Chỉ được giậm bằng một chân.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Một chân</span>  <div class=\"note\">Chỉ được giậm bằng một chân.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -912,7 +941,8 @@
       "TK XXI",
       "Giữa TK XX"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Cuối TK XX</span>  <div class=\"note\">Chuyên nghiệp hóa mạnh cuối TK XX.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Cuối TK XX</span>  <div class=\"note\">Chuyên nghiệp hóa mạnh cuối TK XX.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -926,7 +956,8 @@
       "London",
       "Paris"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens</span>  <div class=\"note\">Olympic đầu tiên tại Athens.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens</span>  <div class=\"note\">Olympic đầu tiên tại Athens.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -940,7 +971,8 @@
       "<span class=\"answer-keyword\">Sức mạnh thể chất</span>",
       "Nghệ thuật"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sức mạnh thể chất</span>  <div class=\"note\">Thể hiện sức mạnh thể lực rõ nhất.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sức mạnh thể chất</span>  <div class=\"note\">Thể hiện sức mạnh thể lực rõ nhất.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -954,7 +986,8 @@
       "GPS",
       "Radar"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Camera photo-finish</span>  <div class=\"note\">Photo-finish cho kết quả chính xác.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Camera photo-finish</span>  <div class=\"note\">Photo-finish cho kết quả chính xác.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -968,7 +1001,8 @@
       "Thử nghiệm",
       "Phụ trợ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trung tâm</span>  <div class=\"note\">Là môn trung tâm của Olympic.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trung tâm</span>  <div class=\"note\">Là môn trung tâm của Olympic.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -982,7 +1016,8 @@
       "Cứng nhắc",
       "Linh hoạt"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khách quan</span>  <div class=\"note\">Trọng tài luôn phải khách quan.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khách quan</span>  <div class=\"note\">Trọng tài luôn phải khách quan.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1011,7 +1046,8 @@
       "Có truyền hình",
       "Có khán giả"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Đúng luật</span>  <div class=\"note\">Chỉ công nhận khi đúng luật.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Đúng luật</span>  <div class=\"note\">Chỉ công nhận khi đúng luật.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1025,7 +1061,8 @@
       "1904",
       "1896"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1908</span>  <div class=\"note\">Đi bộ thể thao có từ 1908.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1908</span>  <div class=\"note\">Đi bộ thể thao có từ 1908.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1039,7 +1076,8 @@
       "Ngay",
       "24 giờ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">30 phút</span>  <div class=\"note\">Phải gửi đơn trong 30 phút.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">30 phút</span>  <div class=\"note\">Phải gửi đơn trong 30 phút.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1053,7 +1091,8 @@
       "23 năm",
       "30 năm"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> 23 năm <div class=\"note\">23 năm kỷ lục không bị phá.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> 23 năm <div class=\"note\">23 năm kỷ lục không bị phá.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1067,7 +1106,8 @@
       "Bán kết",
       "<span class=\"answer-keyword\">Bất kỳ vòng nào</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Bất kỳ vòng nào</span>  <div class=\"note\">Bất cứ vòng nào đều có thể lập kỷ lục mới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Bất kỳ vòng nào</span>  <div class=\"note\">Bất cứ vòng nào đều có thể lập kỷ lục mới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1081,7 +1121,8 @@
       "Sân cỏ tự nhiên",
       "<span class=\"answer-keyword\">Độ cao ảnh hưởng thành tích</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Độ cao ảnh hưởng thành tích</span>  <div class=\"note\">Độ cao Mexico City ảnh hưởng mạnh thành tích.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Độ cao ảnh hưởng thành tích</span>  <div class=\"note\">Độ cao Mexico City ảnh hưởng mạnh thành tích.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1095,7 +1136,8 @@
       "Khu vực",
       "Thế giới"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Châu lục</span>  <div class=\"note\">Đánh giá mạnh/yếu cấp châu lục.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Châu lục</span>  <div class=\"note\">Đánh giá mạnh/yếu cấp châu lục.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1109,7 +1151,8 @@
       "Singapore",
       "Indonesia"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thái Lan</span>  <div class=\"note\">Thái Lan thống trị điền kinh SEA Games.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thái Lan</span>  <div class=\"note\">Thái Lan thống trị điền kinh SEA Games.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1123,7 +1166,8 @@
       "Không quan trọng",
       "Chỉ để đẹp"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giữ thăng bằng</span>  <div class=\"note\">Hỗ trợ lực chạy</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Giữ thăng bằng</span>  <div class=\"note\">Hỗ trợ lực chạy</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1137,7 +1181,8 @@
       "<span class=\"answer-keyword\">Athens</span>",
       "Paris"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens</span>  <div class=\"note\">Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens</span>  <div class=\"note\">Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1151,7 +1196,8 @@
       "Tích lũy kinh nghiệm",
       "<span class=\"answer-keyword\">Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý</span>  <div class=\"note\">Giúp học hỏi, rèn luyện, trưởng thành.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý</span>  <div class=\"note\">Giúp học hỏi, rèn luyện, trưởng thành.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1165,7 +1211,8 @@
       "Xã hội",
       "Thể thao"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thể thao, giáo dục và xã hội</span>  <div class=\"note\">Ý nghĩa toàn diện: thể thao, xã hội, giáo dụ</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thể thao, giáo dục và xã hội</span>  <div class=\"note\">Ý nghĩa toàn diện: thể thao, xã hội, giáo dụ</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1179,7 +1226,8 @@
       "<span class=\"answer-keyword\">Tăng nội dung hỗn hợp</span>",
       "Loại điền kinh"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tăng nội dung hỗn hợp</span>  <div class=\"note\">Tăng các nội dung hỗn hợp tính mới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tăng nội dung hỗn hợp</span>  <div class=\"note\">Tăng các nội dung hỗn hợp tính mới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1193,7 +1241,8 @@
       "Chuẩn Olympic",
       "Kỷ lục thế giới"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Huy Chương Bạc ASIAD</span>  <div class=\"note\">Đội nữ đạt Huy Chương Bạc ASIAD tiếp sức 4×400m.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Huy Chương Bạc ASIAD</span>  <div class=\"note\">Đội nữ đạt Huy Chương Bạc ASIAD tiếp sức 4×400m.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1237,7 +1286,8 @@
       "Quách Thị Lan",
       "Trương Thanh Hằng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan</span>  <div class=\"note\">Cả ba đều từng dự Olympic.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan</span>  <div class=\"note\">Cả ba đều từng dự Olympic.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1296,7 +1346,8 @@
       "Nhảy sào",
       "Chạy ngắn"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Chạy trung bình–dài</span>  <div class=\"note\">Việt Nam mạnh các nhóm chạy trung bình, dài.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Chạy trung bình–dài</span>  <div class=\"note\">Việt Nam mạnh các nhóm chạy trung bình, dài.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1310,9 +1361,14 @@
       "Tốc độ",
       "Linh hoạt"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sức bền</span>  <div class=\"note\">Sức bền là thế mạnh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Sức bền</span>  <div class=\"note\">Sức bền là thế mạnh.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "Liên đoàn Điền kinh Thế giới (World Athletics) <span class=\"keyword\">tiền thân là:</span>",
     "options": [
       "IOC",
@@ -1321,12 +1377,13 @@
       "FIFA"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">IAAF</span> <div class=\"note\">Vì: Tiền thân là IAAF.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Góc ném lao <span class=\"keyword\">hợp lệ là:</span>",
     "options": [
       "<span class=\"answer-keyword\">34,92°</span>",
@@ -1335,12 +1392,13 @@
       "29°"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">34,92°</span> <div class=\"note\">Vì: Góc hợp lệ chính xác là 34,92 độ.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "World Athletics hiện nay có <span class=\"keyword\">vai trò:</span>",
     "options": [
       "Ban hành, quản lý <span class=\"answer-keyword\">luật điền kinh</span>",
@@ -1349,12 +1407,13 @@
       "Tổ chức Olympic"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> Ban hành, quản lý <span class=\"answer-keyword\">luật điền kinh</span> <div class=\"note\">Vì: Ban hành, quản lý luật điền kinh.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Thành tích thi đấu <span class=\"keyword\">công nhận khi:</span>",
     "options": [
       "Có trọng tài",
@@ -1363,12 +1422,13 @@
       "Có truyền hình"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Đúng luật</span> <div class=\"note\">Vì: Chỉ công nhận khi đúng luật.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "Luật yêu cầu trọng tài <span class=\"keyword\">phải:</span>",
     "options": [
       "<span class=\"answer-keyword\">Khách quan</span>",
@@ -1377,12 +1437,13 @@
       "Linh hoạt"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Khách quan</span> <div class=\"note\">Vì: Trọng tài luôn phải khách quan.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Phân luồng"
+    ],
     "question": "Ứng dụng sinh lý học giúp <span class=\"keyword\">cải thiện yếu tố nào?</span>",
     "options": [
       "Luật thi đấu",
@@ -1391,13 +1452,13 @@
       "<span class=\"answer-keyword\">Tốc độ phục hồi</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Tốc độ phục hồi</span> <div class=\"note\">Vì: Giúp phục hồi nhanh hơn.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Phân luồng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Hệ thống"
+    ],
     "question": "Nhịp hô trong bài thể dục tay không <span class=\"keyword\">thường là gì?</span>",
     "options": [
       "<span class=\"answer-keyword\">1-2-3-4</span>",
@@ -1406,12 +1467,13 @@
       "1-2-2003"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">1-2-3-4</span> <div class=\"note\">Vì: Theo nhịp 4</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Phân luồng"
+    ],
     "question": "Emil Zátopek giành Huy Chương Vàng Olympic ở <span class=\"keyword\">các cự ly:</span>",
     "options": [
       "5000m - 10000m – <span class=\"answer-keyword\">marathon</span>",
@@ -1420,13 +1482,13 @@
       "1500m - marathon - 3000m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> 5000m - 10000m – <span class=\"answer-keyword\">marathon</span> <div class=\"note\">Vì: Xuất sắc ở 5000m, 10000m, marathon.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Phân luồng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Giải vô địch điền kinh thế giới</span> <span class=\"keyword\">đầu tiên</span> tổ chức năm:",
     "options": [
       "<span class=\"answer-keyword\">1983</span>",
@@ -1435,12 +1497,13 @@
       "1987"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">1983</span><div class=\"note\">Vì: Tổ chức lần đầu năm 1983.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Điền kinh giúp</span> quốc gia <span class=\"keyword\">khẳng định</span>:",
     "options": [
       "Sức mạnh thể thao",
@@ -1449,12 +1512,13 @@
       "Vị thế quốc tế"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sức mạnh</span> thể thao, <span class=\"answer-keyword\">trình độ</span> huấn luyện và <span class=\"answer-keyword\">vị thế</span> quốc tế<div class=\"note\">Vì: Vai trò về sức mạnh, danh dự quốc gia.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Thành tích</span> giải Vô địch Thế giới có giá trị <span class=\"keyword\">so Olympic</span>:",
     "options": [
       "<span class=\"answer-keyword\">Ngang bằng</span> chuyên môn",
@@ -1463,12 +1527,13 @@
       "Không đáng kể"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ngang bằng</span> chuyên môn<div class=\"note\">Vì: Chuyên môn gần ngang Olympic.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Giải vô địch điền kinh thế giới</span> do tổ chức nào <span class=\"keyword\">quản lý</span>?",
     "options": [
       "<span class=\"answer-keyword\">World Athletics</span>",
@@ -1477,12 +1542,13 @@
       "WADA"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">World Athletics</span><div class=\"note\">Vì: Quản lý bởi World Athletics (IAAF cũ).</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Cấu trúc"
+    ],
     "question": "Pentathlon cổ đại <span class=\"keyword\">KHÔNG bao gồm</span> nội dung nào?",
     "options": [
       "Ném lao",
@@ -1491,13 +1557,13 @@
       "Nhảy xa"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chạy tiếp sức</span><div class=\"note\">Vì: Không gồm chạy tiếp sức.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Cấu trúc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Đường tartan</span> lần đầu <span class=\"keyword\">xuất hiện</span> Olympic:",
     "options": [
       "<span class=\"answer-keyword\">Mexico 1968</span>",
@@ -1506,12 +1572,13 @@
       "Munich 1972"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mexico 1968</span><div class=\"note\">Vì: Xuất hiện ở Olympic Mexico 1968.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Vi phạm luật</span> có thể dẫn tới:",
     "options": [
       "Cảnh cáo",
@@ -1520,12 +1587,13 @@
       "<span class=\"answer-keyword\">Cảnh cáo, truất quyền thi đấu và hủy thành tích</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cảnh cáo, truất quyền thi đấu và hủy thành tích</span><div class=\"note\">Vì: Có thể bị cảnh cáo, truất quyền, hủy thành tích.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Giới hạn & Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Thành tích điền kinh</span> phản ánh trực tiếp <span class=\"keyword\">yếu tố nào</span>?",
     "options": [
       "<span class=\"answer-keyword\">Sức mạnh thể chất</span>",
@@ -1534,12 +1602,13 @@
       "Kỹ năng xã hội"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sức mạnh thể chất</span><div class=\"note\">Vì: Thể hiện sức mạnh thể lực rõ nhất.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "Quốc gia được xem là <span class=\"keyword\">cái nôi</span> của <span class=\"keyword\">điền kinh hiện đại</span>?",
     "options": [
       "Đức",
@@ -1548,12 +1617,13 @@
       "Pháp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Anh</span><div class=\"note\">Vì: Anh là cái nôi điền kinh hiện đại.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Xu hướng phát triển</span> điền kinh ngày nay là:",
     "options": [
       "Thu hẹp nội dung",
@@ -1562,12 +1632,13 @@
       "Chỉ thành tích"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thành tích cao+cộng đồng</span><div class=\"note\">Vì: Thành tích cao và phong trào cộng đồng.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Điền kinh hiện đại</span> hình thành mạnh mẽ vào <span class=\"keyword\">thế kỷ nào</span>?",
     "options": [
       "<span class=\"answer-keyword\">19</span>",
@@ -1576,12 +1647,13 @@
       "16"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">19</span><div class=\"note\">Vì: Phát triển mạnh thế kỷ 19.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Vai trò</span> của <span class=\"keyword\">HLV điền kinh hiện đại</span> là:",
     "options": [
       "<span class=\"answer-keyword\">Huấn luyện kỹ thuật, quản lý tâm lý - khoa học và lập kế hoạch dài hạn</span>",
@@ -1590,12 +1662,13 @@
       "Lập kế hoạch dài hạn"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Huấn luyện kỹ thuật, quản lý tâm lý - khoa học và lập kế hoạch dài hạn</span><div class=\"note\">Vì: HLV đóng vai trò toàn diện.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Gió vượt mức</span>, thành tích:",
     "options": [
       "Thi lại",
@@ -1604,12 +1677,13 @@
       "Trừ điểm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Không công nhận kỷ lục</span><div class=\"note\">Vì: Vượt gió cho phép không công nhận kỷ lục.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Điền kinh</span> được xem là <span class=\"keyword\">nền tảng đánh giá</span>:",
     "options": [
       "Phong trào thể thao quốc gia",
@@ -1618,12 +1692,13 @@
       "<span class=\"answer-keyword\">Sức khỏe cộng đồng, phong trào thể thao quốc gia và thành tích Olympic.</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sức khỏe cộng đồng, phong trào thể thao quốc gia và thành tích Olympic.</span><div class=\"note\">Vì: Đánh giá sức khỏe, phong trào, thành tích.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Đi bộ thể thao</span>, <span class=\"keyword\">yêu cầu nhất</span> là:",
     "options": [
       "Không nhảy",
@@ -1632,12 +1707,13 @@
       "Tốc độ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Một chân luôn tiếp đất</span><div class=\"note\">Vì: Một chân luôn phải tiếp đất.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Liu Xiang <span class=\"keyword\">Huy Chương Vàng</span> Olympic <span class=\"keyword\">năm nào</span>?",
     "options": [
       "<span class=\"answer-keyword\">Athens 2004</span>",
@@ -1646,12 +1722,13 @@
       "London 2012"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Athens 2004</span><div class=\"note\">Vì: Huy Chương Vàng Olympic Athens 2004.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Nữ vận động viên nhiều</span> Huy Chương Vàng điền kinh Olympic <span class=\"keyword\">nhất</span>:",
     "options": [
       "<span class=\"answer-keyword\">Allyson Felix</span>",
@@ -1660,12 +1737,13 @@
       "Shelly-Ann Fraser-Pryce"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Allyson Felix</span><div class=\"note\">Vì: Allyson Felix nhiều Huy Chương Vàng Olympic nữ nhất.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Hệ thống"
+    ],
     "question": "Khi <span class=\"keyword\">tập thể dục tay không</span> cần chú ý <span class=\"keyword\">điều gì</span>?",
     "options": [
       "<span class=\"answer-keyword\">Đúng nhịp và kỹ thuật</span>",
@@ -1674,12 +1752,13 @@
       "Tập nhanh"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đúng nhịp và kỹ thuật</span><div class=\"note\">Vì: Phải đúng nhịp</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Usain Bolt giành <span class=\"keyword\">Huy Chương Vàng</span> Olympic 100m ở <span class=\"keyword\">bao nhiêu kỳ liên tiếp</span>?",
     "options": [
       "4",
@@ -1688,13 +1767,13 @@
       "2"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3</span><div class=\"note\">Vì: Usain Bolt ba kỳ Olympic liên tiếp vô địch 100m.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Góc nhìn Đa chiều"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Kỷ lục Olympic</span> có thể bị phá tại:",
     "options": [
       "Vòng loại",
@@ -1703,12 +1782,13 @@
       "<span class=\"answer-keyword\">Bất kỳ</span> vòng nào"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Bất kỳ</span> vòng nào <div class=\"note\">Vì: Bất cứ vòng nào đều có thể lập kỷ lục mới.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Tần số bước chạy</span> phụ thuộc vào yếu tố nào?",
     "options": [
       "<span class=\"answer-keyword\">Kỹ thuật và sức mạnh</span>",
@@ -1717,12 +1797,13 @@
       "Trang phục"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Kỹ thuật và sức mạnh</span> <div class=\"note\">Vì: Liên quan sức mạnh tốc độ</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Olympic 1968 tại Mexico City</span> nổi bật vì:",
     "options": [
       "<span class=\"answer-keyword\">Độ cao</span> ảnh hưởng thành tích",
@@ -1731,12 +1812,13 @@
       "Sân cỏ tự nhiên"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Độ cao</span> ảnh hưởng thành tích <div class=\"note\">Vì: Độ cao Mexico City ảnh hưởng mạnh thành tích.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "Điền kinh xuất hiện ngay từ <span class=\"keyword\">Olympic hiện đại</span> <span class=\"keyword\">đầu tiên năm 1896</span> tại:",
     "options": [
       "Rome",
@@ -1745,12 +1827,13 @@
       "London"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Athens</span> <div class=\"note\">Vì: Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Điền kinh Olympic hiện đại</span> hướng tới giá trị:",
     "options": [
       "Nhân văn",
@@ -1759,12 +1842,13 @@
       "Công bằng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Thành tích cao, công bằng và nhân văn</span> <div class=\"note\">Vì: Hướng tới thành tích, công bằng, nhân văn.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Thành tích đại hội</span> giúp định hướng:",
     "options": [
       "Đầu tư trọng điểm",
@@ -1773,12 +1857,13 @@
       "Chiến lược quốc gia"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Đào tạo trẻ, đầu tư trọng điểm và chiến lược quốc gia</span> <div class=\"note\">Vì: Định hướng phát triển nhiều mặt cho điền kinh.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Lê Tú Chinh</span> là vận động viên Việt Nam hiếm hoi đạt chuẩn:",
     "options": [
       "<span class=\"answer-keyword\">Olympic</span>",
@@ -1787,12 +1872,13 @@
       "ASIAD"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Olympic</span> <div class=\"note\">Vì: Đạt chuẩn Olympic ở nội dung 100m nữ.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Hoàng Nguyên Thanh</span> giành Huy Chương Vàng SEA Games ở:",
     "options": [
       "3000m",
@@ -1801,13 +1887,13 @@
       "10000m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Marathon</span> <div class=\"note\">Vì: Huy Chương Vàng ở marathon nam.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Góc nhìn Đa chiều"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Nội dung</span> giúp Việt Nam đạt <span class=\"keyword\">thành tích tốt</span> tại SEA Games là:",
     "options": [
       "Chạy ngắn",
@@ -1816,12 +1902,13 @@
       "Nhảy sào"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div> <span class=\"answer-keyword\">Chạy trung bình–dài</span> <div class=\"note\">Vì: Việt Nam mạnh các nhóm chạy trung bình, dài.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Hệ thống"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">IAAF thành lập</span> với <span class=\"keyword\">mục đích chính</span> nào?",
     "options": [
       "Quản lý bóng đá",
@@ -1830,13 +1917,13 @@
       "Đào tạo huấn luyện viên"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thống nhất luật</span> điền kinh<div class=\"note\">Vì: Thống nhất luật các nội dung điền kinh.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Mũi lao cắm đất trước</span> mới được <span class=\"keyword\">tính thành tích</span>:",
     "options": [
       "Sai",
@@ -1845,12 +1932,13 @@
       "<span class=\"answer-keyword\">Đúng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đúng</span><div class=\"note\">Vì: Thành tích chỉ công nhận khi mũi lao cắm trước.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Mục đích</span> <span class=\"keyword\">luật điền kinh</span> là:",
     "options": [
       "Phân loại",
@@ -1859,13 +1947,13 @@
       "Hạn chế vận động viên"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đảm bảo công bằng</span><div class=\"note\">Vì: Luật chủ yếu để tạo công bằng cho thi đấu.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Logic & Nguyên tắc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Làm rơi gậy</span> <span class=\"keyword\">tiếp sức</span>, vận động viên:",
     "options": [
       "Bị loại",
@@ -1874,12 +1962,13 @@
       "Được <span class=\"answer-keyword\">nhặt và tiếp tục</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Được <span class=\"answer-keyword\">nhặt và tiếp tục</span><div class=\"note\">Vì: Có thể nhặt và tiếp tục đường chạy.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Thành tích ném</span> được <span class=\"keyword\">đo từ</span>:",
     "options": [
       "<span class=\"answer-keyword\">Điểm rơi gần nhất</span>",
@@ -1888,12 +1977,13 @@
       "Điểm ném"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Điểm rơi gần nhất</span><div class=\"note\">Vì: Lấy từ vạch đến điểm rơi gần nhất.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "Môn <span class=\"keyword\">điền kinh cổ đại</span> chủ yếu nhằm <span class=\"keyword\">mục đích</span> gì?",
     "options": [
       "<span class=\"answer-keyword\">Huấn luyện quân sự</span>",
@@ -1902,13 +1992,13 @@
       "Thương mại"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Huấn luyện quân sự</span><div class=\"note\">Vì: Chủ yếu nhằm huấn luyện quân sự.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Lệnh xuất phát</span> trong <span class=\"keyword\">chạy ngắn</span>:",
     "options": [
       "Chuẩn bị – chạy",
@@ -1917,13 +2007,13 @@
       "Sẵn sàng – chạy"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Vào chỗ – sẵn sàng – chạy</span><div class=\"note\">Vì: Lệnh đủ 3 bước: vào chỗ – sẵn sàng – chạy.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Phân luồng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "Sự <span class=\"keyword\">chuyên nghiệp hóa</span> vận động viên điền kinh <span class=\"keyword\">diễn ra mạnh từ</span>:",
     "options": [
       "Đầu TK XX",
@@ -1932,12 +2022,13 @@
       "TK XXI"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cuối TK XX</span><div class=\"note\">Vì: Chuyên nghiệp hóa mạnh cuối TK XX.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Khu vực trao – nhận gậy</span> tiếp sức <span class=\"keyword\">dài</span>:",
     "options": [
       "<span class=\"answer-keyword\">30m</span>",
@@ -1946,13 +2037,13 @@
       "10m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">30m</span><div class=\"note\">Vì: Khu vực trao – nhận dài 30 mét.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Đi bộ thể thao</span> xuất hiện tại <span class=\"keyword\">Olympic</span> từ năm:",
     "options": [
       "1920",
@@ -1961,12 +2052,13 @@
       "1896"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">1908</span><div class=\"note\">Vì: Đi bộ thể thao có từ 1908.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "Nước <span class=\"keyword\">đăng cai Olympic 1908</span> chuẩn hóa marathon là:",
     "options": [
       "Mỹ",
@@ -1975,12 +2067,13 @@
       "<span class=\"answer-keyword\">Anh</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Anh</span><div class=\"note\">Vì: Olympic 1908 tổ chức tại Anh.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "Môn thi <span class=\"keyword\">điền kinh đầu tiên</span> được ghi nhận tại <span class=\"keyword\">Olympic cổ đại</span> là?",
     "options": [
       "<span class=\"answer-keyword\">Chạy stadion</span> (192 m)",
@@ -1989,12 +2082,13 @@
       "Nhảy xa"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chạy stadion</span> (192 m)<div class=\"note\">Vì: Chạy stadion là nội dung đầu tiên.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Sân vận động Olympia</span> xây dựng chủ yếu để <span class=\"keyword\">phục vụ</span>:",
     "options": [
       "Các môn <span class=\"answer-keyword\">điền kinh</span>",
@@ -2003,12 +2097,13 @@
       "Đấu vật"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Các môn <span class=\"answer-keyword\">điền kinh</span><div class=\"note\">Vì: Sân chủ yếu phục vụ điền kinh.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Luật áp dụng GDTC</span> <span class=\"keyword\">nhằm</span>:",
     "options": [
       "Giải trí",
@@ -2017,12 +2112,13 @@
       "Thi đấu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảng dạy đúng</span><div class=\"note\">Vì: Giúp dạy kỹ thuật, động tác chuẩn xác.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Khối xã hội chủ nghĩa</span> nổi bật điền kinh nhờ:",
     "options": [
       "Thời tiết",
@@ -2031,12 +2127,13 @@
       "Công nghệ giày"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hệ thống đào tạo tập trung</span><div class=\"note\">Vì: Nổi bật với đào tạo tập trung.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Động tác đầu tiên</span> trong bài <span class=\"keyword\">thể dục tay không</span> là gì?",
     "options": [
       "Tay",
@@ -2045,12 +2142,13 @@
       "<span class=\"answer-keyword\">Vươn thở</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Vươn thở</span><div class=\"note\">Vì: Bắt đầu bằng vươn thở</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Nhảy xa 8,90m</span> của Bob Beamon được lập tại:",
     "options": [
       "Montreal 1976",
@@ -2059,12 +2157,13 @@
       "<span class=\"answer-keyword\">Mexico 1968</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mexico 1968</span><div class=\"note\">Vì: Kỷ lục nhảy xa Olympic Mexico 1968.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+    ],
     "question": "Vận động viên giành <span class=\"keyword\">4 Huy Chương Vàng</span> điền kinh <span class=\"keyword\">Olympic 1936</span> là:",
     "options": [
       "Carl Lewis",
@@ -2073,12 +2172,13 @@
       "Paavo Nurmi"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Jesse Owens</span><div class=\"note\">Vì: Jesse Owens giành 4 Huy Chương Vàng Berlin 1936.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Olympic 1968</span> kỷ lục nhảy xa nổi tiếng của:",
     "options": [
       "Ivana Vuleta",
@@ -2087,12 +2187,13 @@
       "<span class=\"answer-keyword\">Bob Beamon</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bob Beamon</span><div class=\"note\">Vì: Bob Beamon lập kỷ lục nhảy xa tại đây.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Mike Powell phá kỷ lục</span> nhảy xa Bob Beamon tại:",
     "options": [
       "Olympic",
@@ -2101,12 +2202,13 @@
       "<span class=\"answer-keyword\">Giải vô địch thế giới</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giải vô địch thế giới</span><div class=\"note\">Vì: Powell phá kỷ lục tại giải vô địch thế giới.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Cấu trúc"
+    ],
     "question": "Tay trong <span class=\"keyword\">chạy cự ly ngắn</span> có vai trò gì?",
     "options": [
       "<span class=\"answer-keyword\">Giữ thăng bằng</span>",
@@ -2115,12 +2217,13 @@
       "Chỉ để đẹp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giữ thăng bằng</span><div class=\"note\">Hỗ trợ lực chạy</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">ASIAD</span> giúp đánh giá trình độ điền kinh của:",
     "options": [
       "<span class=\"answer-keyword\">Châu lục</span>",
@@ -2129,12 +2232,13 @@
       "Thế giới"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Châu lục</span><div class=\"note\">Đánh giá mạnh/yếu cấp châu lục.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Thành tích đại hội</span> là căn cứ để:",
     "options": [
       "Tuyển chọn vận động viên",
@@ -2143,12 +2247,13 @@
       "Đánh giá phong trào"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tuyển chọn Vận động viên, đầu tư huấn luyện và đánh giá phong trào</span><div class=\"note\">Dùng cho tuyển chọn, đánh giá, đầu tư.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Xu hướng các đại hội hiện nay</span> là:",
     "options": [
       "Thi đấu cá nhân",
@@ -2157,12 +2262,13 @@
       "Giảm thi đấu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng nội dung hỗn hợp</span><div class=\"note\">Tăng các nội dung hỗn hợp tính mới.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "Điền kinh chiếm <span class=\"keyword\">huy chương lớn SEA Games</span> vì:",
     "options": [
       "Truyền thống",
@@ -2171,12 +2277,13 @@
       "Ít tốn kinh phí"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhiều nội dung thi đấu</span><div class=\"note\">Có nhiều nội dung thi đấu được tổ chức.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Hệ thống"
-    ]
-  },
-  {
+    ],
     "question": "Điền kinh Việt Nam thường giành <span class=\"keyword\">thành tích tốt nhất</span> tại:",
     "options": [
       "<span class=\"answer-keyword\">SEA Games</span>",
@@ -2185,12 +2292,13 @@
       "ASIAD"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">SEA Games</span><div class=\"note\">Thành tích tốt nhất ở SEA Games.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<span class=\"keyword\">Olympic</span> tổ chức chu kỳ:",
     "options": [
       "<span class=\"answer-keyword\">4 năm</span>",
@@ -2199,12 +2307,13 @@
       "5 năm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">4 năm</span><div class=\"note\">Cứ 4 năm tổ chức một lần.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Phân luồng"
-    ]
-  },
-  {
+    ],
     "question": "Vận động viên <span class=\"keyword\">đạt chuẩn Olympic</span> phải:",
     "options": [
       "Đạt chuẩn thành tích",
@@ -2213,12 +2322,13 @@
       "Quốc tịch"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quốc tịch, đạt chuẩn thành tích và tuân thủ luật doping</span><div class=\"note\">Đủ quốc tịch, thành tích và chống doping.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "Quốc gia <span class=\"keyword\">thống trị điền kinh SEA Games</span> là:",
     "options": [
       "Việt Nam",
@@ -2227,12 +2337,13 @@
       "Indonesia"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thái Lan</span><div class=\"note\">Thái Lan thống trị điền kinh SEA Games.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "Điền kinh <span class=\"keyword\">quyết định vị trí toàn đoàn</span> vì:",
     "options": [
       "Ít quốc gia mạnh",
@@ -2241,12 +2352,13 @@
       "<span class=\"answer-keyword\">Nhiều huy chương</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhiều huy chương</span><div class=\"note\">Vì có nhiều bộ huy chương nhất.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Hệ thống"
+    ],
     "question": "Khi <span class=\"keyword\">chạy trung bình</span>, nhịp thở nên như thế nào?",
     "options": [
       "Nín thở",
@@ -2255,13 +2367,13 @@
       "<span class=\"answer-keyword\">Đều và nhịp nhàng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đều và nhịp nhàng</span><div class=\"note\">Giữ nhịp thở ổn định</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "Điền kinh Việt Nam <span class=\"keyword\">phát triển mạnh</span> nhóm vận động viên:",
     "options": [
       "Nam",
@@ -2270,12 +2382,13 @@
       "Trẻ em"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nữ</span><div class=\"note\">Đội nữ phát triển mạnh hơn nam.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Phân luồng"
+    ],
     "question": "Trong <span class=\"keyword\">chạy 1500m</span>, số vòng sân chuẩn là bao nhiêu?",
     "options": [
       "<span class=\"answer-keyword\">3.75 vòng</span>",
@@ -2284,13 +2397,13 @@
       "5 vòng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3.75 vòng</span><div class=\"note\">1500m ≈ 3.75 vòng sân 400m</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Phân luồng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Tiếp sức 4×400m nữ</span> Việt Nam từng đạt:",
     "options": [
       "Huy Chương Vàng SEA Games",
@@ -2299,12 +2412,13 @@
       "Kỷ lục thế giới"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Huy Chương Bạc ASIAD</span><div class=\"note\">Đội nữ đạt Huy Chương Bạc ASIAD tiếp sức 4×400m.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Nguyễn Văn Lai nhiều lần vô địch <span class=\"keyword\">SEA Games</span> nội dung:",
     "options": [
       "Marathon",
@@ -2313,13 +2427,13 @@
       "800m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">5000m</span><div class=\"note\">Vì: Vô địch nhiều lần ở 5000m.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Góc nhìn Đa chiều"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Nam đầu tiên</span> của Việt Nam giành Huy Chương Vàng <span class=\"keyword\">marathon</span> SEA Games:",
     "options": [
       "Nguyễn Văn Lai",
@@ -2328,12 +2442,13 @@
       "Trịnh Quốc Lượng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hoàng Nguyên Thanh</span><div class=\"note\">Vì: Hoàng Nguyên Thanh là nam đầu tiên vô địch marathon.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Điều kiện</span> giúp nữ Việt Nam <span class=\"keyword\">đạt thành tích</span>:",
     "options": [
       "Tâm lý",
@@ -2342,12 +2457,13 @@
       "<span class=\"answer-keyword\">Thể hình, tâm lý và phù hợp sinh lý</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thể hình, tâm lý và phù hợp sinh lý</span><div class=\"note\">Vì: Đầy đủ cả thể hình, tâm lý, sinh lý.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Thành tích cao nhất</span> của Việt Nam tại <span class=\"keyword\">ASIAD điền kinh</span> là:",
     "options": [
       "<span class=\"answer-keyword\">Huy Chương Bạc</span>",
@@ -2356,12 +2472,13 @@
       "Huy Chương Vàng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Huy Chương Bạc</span><div class=\"note\">Vì: Cao nhất tại ASIAD là Huy Chương Bạc</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Hệ thống"
-    ]
-  },
-  {
+    ],
     "question": "Điền kinh là môn mang về <span class=\"keyword\">nhiều Huy Chương Vàng nhất</span> cho Việt Nam tại SEA Games vì:",
     "options": [
       "<span class=\"answer-keyword\">Nhiều nội dung</span>",
@@ -2370,12 +2487,13 @@
       "Ít đối thủ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhiều nội dung</span><div class=\"note\">Vì: Có nhiều nội dung thi đấu, tăng cơ hội Huy Chương Vàng.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Nguyễn Thị Oanh giành <span class=\"keyword\">4 Huy Chương Vàng</span> SEA Games 32 ở các nội dung:",
     "options": [
       "<span class=\"answer-keyword\">800–1500–3000–5000m</span>",
@@ -2384,13 +2502,13 @@
       "400–800–1500–5000m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">800–1500–3000–5000m</span><div class=\"note\">Vì: 800m, 1500m, 3000m, 5000m là thế mạnh của Oanh.</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
       "Góc nhìn Đa chiều"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Nguyễn Thị Oanh <span class=\"keyword\">nổi bật</span> ở các cự ly:",
     "options": [
       "Marathon",
@@ -2399,12 +2517,13 @@
       "<span class=\"answer-keyword\">800m–1500m–3000m</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">800m–1500m–3000m</span><div class=\"note\">Vì: 800m, 1500m, 3000m là sở trường của Oanh.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Lê Tú Chinh <span class=\"keyword\">nổi nhất</span> ở nội dung nào?",
     "options": [
       "<span class=\"answer-keyword\">100m</span>",
@@ -2413,13 +2532,13 @@
       "800m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">100m</span><div class=\"note\">Vì: Lê Tú Chinh nhanh nhất 100m nữ.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Góc nhìn Đa chiều"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Cấu trúc"
+    ],
     "question": "Điền kinh Việt Nam bắt đầu <span class=\"keyword\">phát triển có hệ thống</span> mạnh mẽ từ giai đoạn:",
     "options": [
       "1945–1954",
@@ -2428,12 +2547,13 @@
       "1954–1975"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sau năm 1975</span><div class=\"note\">Vì: Sau 1975 điền kinh phát triển mạnh.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "Vận động viên điền kinh Việt Nam <span class=\"keyword\">đầu tiên</span> giành Huy Chương Vàng SEA Games là:",
     "options": [
       "Nguyễn Thị Oanh",
@@ -2442,12 +2562,13 @@
       "<span class=\"answer-keyword\">Nguyễn Tiến Cường</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nguyễn Tiến Cường</span><div class=\"note\">Vì: Nguyễn Tiến Cường giành Huy Chương Vàng đầu tiên.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Thế mạnh truyền thống</span> điền kinh Việt Nam:",
     "options": [
       "Sức mạnh",
@@ -2456,12 +2577,13 @@
       "Linh hoạt"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sức bền</span><div class=\"note\">Vì: Sức bền là thế mạnh.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "Thành tích điền kinh Việt Nam <span class=\"keyword\">phản ánh rõ nhất</span>:",
     "options": [
       "Phong trào cơ sở",
@@ -2470,12 +2592,13 @@
       "Đầu tư thể thao"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trình độ huấn luyện, đầu tư thể thao và phong trào cơ sở</span><div class=\"note\">Vì: Đánh giá toàn diện phong trào, huấn luyện, đầu tư.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Nam vận động viên <span class=\"keyword\">nổi bật cự ly trung bình</span> của Việt Nam là:",
     "options": [
       "Lê Tiến Long",
@@ -2484,12 +2607,13 @@
       "<span class=\"answer-keyword\">Nguyễn Văn Lai</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nguyễn Văn Lai</span><div class=\"note\">Vì: Nguyễn Văn Lai nổi bật trung bình.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "NHẬP MÔN ĐIỀN KINH",
       "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+    ],
     "question": "Nam vận động viên <span class=\"keyword\">marathon nổi bật</span> của Việt Nam là:",
     "options": [
       "<span class=\"answer-keyword\">Hoàng Nguyên Thanh</span>",
@@ -2498,12 +2622,13 @@
       "Bùi Văn Hiếu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hoàng Nguyên Thanh</span><div class=\"note\">Vì: Hoàng Nguyên Thanh nổi bật marathon.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Yếu tố</span> nào ảnh hưởng lớn đến thành tích chạy trung bình?",
     "options": [
       "Khán giả",
@@ -2512,13 +2637,13 @@
       "Thời tiết nhẹ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sức bền và VO2max</span><div class=\"note\">Vì: Sức bền quyết định</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Hệ thống"
+    ],
     "question": "Nội dung đưa Việt Nam <span class=\"keyword\">lần đầu vào chung kết</span> ASIAD:",
     "options": [
       "<span class=\"answer-keyword\">400m rào</span>",
@@ -2527,13 +2652,13 @@
       "100m"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">400m rào</span><div class=\"note\">Vì: 400m rào là lần đầu vào chung kết.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Xuất phát</span> trong chạy trung bình thường là gì?",
     "options": [
       "Xuất phát ngồi",
@@ -2542,12 +2667,13 @@
       "Xuất phát thấp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xuất phát cao</span><div class=\"note\">Vì: Dùng xuất phát cao</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY TRUNG BÌNH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Vận động viên Việt Nam nào <span class=\"keyword\">đã dự Olympic</span> điền kinh:",
     "options": [
       "Trương Thanh Hằng",
@@ -2556,12 +2682,13 @@
       "<span class=\"answer-keyword\">Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan</span><div class=\"note\">Vì: Cả ba đều từng dự Olympic.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Nền tảng"
+    ],
     "question": "Nội dung điền kinh Việt Nam <span class=\"keyword\">gặp khó nhất</span>:",
     "options": [
       "Đi bộ",
@@ -2570,13 +2697,13 @@
       "Nhảy"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chạy ngắn</span><div class=\"note\">Vì: Yếu ở các nội dung chạy tốc độ.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Vũ Bích Hường <span class=\"keyword\">nổi bật</span> ở nội dung nào?",
     "options": [
       "<span class=\"answer-keyword\">Nhảy sào</span>",
@@ -2585,12 +2712,13 @@
       "Nhảy xa"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhảy sào</span><div class=\"note\">Vì: Hường mạnh ở nhảy sào.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<p>Luật yêu cầu <span class=\"keyword\">vận động viên</span> thi với tinh thần:</p>",
     "options": [
       "<span class=\"answer-keyword\">Trung thực và fair-play</span>",
@@ -2599,12 +2727,13 @@
       "Quyết liệt"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trung thực và fair-play</span><div class=\"note\">Trung thực, fair‑play là nguyên tắc thi đấu.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
+      "Hệ thống"
+    ],
     "question": "<p><p><span class=\"keyword\">Châu lục thống trị</span> cự ly <span class=\"keyword\">trung bình, dài</span> từ TK XX?</p></p>",
     "options": [
       "Châu Âu",
@@ -2613,12 +2742,13 @@
       "Châu Mỹ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Châu Phi</span><div class=\"note\">Châu Phi với thế mạnh đường trường.</div>",
-    "tags": [
-      "ĐỘI HÌNH ĐỘI NGŨ VÀ BÀI THỂ DỤC PHÁT TRIỂN CHUNG",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<p><span class=\"keyword\">Quyết định cuối</span> trong <span class=\"keyword\">điền kinh</span> thuộc về:</p>",
     "options": [
       "HLV",
@@ -2627,13 +2757,13 @@
       "<span class=\"answer-keyword\">Trọng tài trưởng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trọng tài trưởng</span><div class=\"note\">Trọng tài trưởng quyết định cuối cùng.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p><span class=\"keyword\">Sau Thế chiến II</span>, điền kinh phát triển mạnh nhờ:</p>",
     "options": [
       "May mắn",
@@ -2642,12 +2772,13 @@
       "Tài trợ cá nhân"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Khoa học huấn luyện</span><div class=\"note\">Phát triển mạnh nhờ khoa học huấn luyện.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<p><span class=\"keyword\">Ở Việt Nam</span>, điền kinh du nhập mạnh mẽ từ:</p>",
     "options": [
       "1954–1975",
@@ -2656,12 +2787,13 @@
       "Trước 1945"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sau 1975</span><div class=\"note\">Phát triển mạnh từ sau 1975.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p><span class=\"keyword\">Trong chạy 800m</span>, vận động viên nhập làn sau đoạn quy định:</p>",
     "options": [
       "Theo bốc thăm",
@@ -2670,12 +2802,13 @@
       "<span class=\"answer-keyword\">Nhập làn sau đoạn quy định</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhập làn sau đoạn quy định</span><div class=\"note\">Sau một đoạn, vận động viên được nhập làn.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "KỸ THUẬT CHẠY CỰ LY NGẮN",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "<p>Vận động viên <span class=\"keyword\">xuất phát sớm</span> sẽ bị:</p>",
     "options": [
       "Trừ điểm",
@@ -2684,13 +2817,13 @@
       "Nhắc nhở"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Loại trực tiếp</span><div class=\"note\">Phạm quy xuất phát sẽ bị loại ngay.</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "KỸ THUẬT CHẠY CỰ LY NGẮN",
       "Giới hạn & Rủi ro"
     ],
-    "weight": "high"
-  },
-  {
     "question": "<p><span class=\"keyword\">Xuất phát sớm</span> xác định khi vận động viên <span class=\"keyword\">phản ứng dưới</span>:</p>",
     "options": [
       "0,20 giây",
@@ -2699,13 +2832,13 @@
       "0,05 giây"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">0,10 giây</span><div class=\"note\">Dưới 0,10 giây là phạm quy.</div>",
-    "tags": [
-      "KỸ THUẬT CHẠY CỰ LY NGẮN",
-      "Giới hạn & Rủi ro"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<p><span class=\"keyword\">Tên gọi mới</span> của <span class=\"keyword\">IAAF</span> từ năm 2019 là:</p>",
     "options": [
       "International Athletics",
@@ -2714,12 +2847,13 @@
       "<span class=\"answer-keyword\">World Athletics</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">World Athletics</span><div class=\"note\">Đổi tên thành World Athletics.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p><span class=\"keyword\">Bolt</span> giành Huy Chương Vàng <span class=\"keyword\">100m Olympic</span> các năm:</p>",
     "options": [
       "2012–2016–2021",
@@ -2728,12 +2862,13 @@
       "2000–2004–2008"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">2008–2012–2016</span><div class=\"note\">Huy Chương Vàng Olympic 2008, 2012, 2016.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<p>Giải Vô địch Thế giới điền kinh tổ chức <span class=\"keyword\">chu kỳ</span>:</p>",
     "options": [
       "4 năm",
@@ -2742,12 +2877,13 @@
       "3 năm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">2 năm</span><div class=\"note\">Mỗi 2 năm tổ chức 1 lần.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p>Olympic 1968 tại Mexico City nổi bật vì <span class=\"keyword\">độ cao</span>:</p>",
     "options": [
       "Sân cỏ tự nhiên",
@@ -2756,12 +2892,13 @@
       "<span class=\"answer-keyword\">Độ cao ảnh hưởng thành tích</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Độ cao ảnh hưởng thành tích</span><div class=\"note\">Độ cao Mexico City ảnh hưởng mạnh thành tích.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Hệ thống"
+    ],
     "question": "<p>Điền kinh chiếm huy chương lớn SEA Games vì <span class=\"keyword\">nội dung</span>:</p>",
     "options": [
       "Dễ tổ chức",
@@ -2770,12 +2907,13 @@
       "<span class=\"answer-keyword\">Nhiều nội dung thi đấu</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhiều nội dung thi đấu</span><div class=\"note\">Có nhiều nội dung thi đấu được tổ chức.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p>Thành tích tại Olympic chịu ảnh hưởng lớn của <span class=\"keyword\">các yếu tố</span>:</p>",
     "options": [
       "Tâm lý",
@@ -2784,12 +2922,13 @@
       "Thời tiết"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tâm lý, thời tiết và điều kiện sân bãi</span><div class=\"note\">Ảnh hưởng nhiều yếu tố: tâm lý, thời tiết, sân bãi.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Nền tảng"
+    ],
     "question": "<p><span class=\"keyword\">Thành tích</span> điền kinh đại hội có <span class=\"keyword\">ý nghĩa</span>:</p>",
     "options": [
       "Xã hội",
@@ -2798,12 +2937,13 @@
       "Giáo dục"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thể thao, giáo dục và xã hội</span><div class=\"note\">Ý nghĩa toàn diện: thể thao, xã hội, giáo dục.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "NHẬP MÔN ĐIỀN KINH",
+      "Phân luồng"
+    ],
     "question": "<p>Thành tích giải <span class=\"keyword\">Vô địch Thế giới</span> có <span class=\"keyword\">giá trị</span> so Olympic là:</p>",
     "options": [
       "Thử nghiệm",
@@ -2812,10 +2952,7 @@
       "<span class=\"answer-keyword\">Ngang bằng chuyên môn</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ngang bằng chuyên môn</span><div class=\"note\">Chuyên môn gần ngang Olympic.</div>",
-    "tags": [
-      "NHẬP MÔN ĐIỀN KINH",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2829,7 +2966,8 @@
       "<span class=\"answer-keyword\">Nền tảng và nhiều nội dung</span>",
       "Nhiều nội dung"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nền tảng và nhiều nội dung</span><div class=\"note\">Là môn nền tảng, nhiều nội dung.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nền tảng và nhiều nội dung</span><div class=\"note\">Là môn nền tảng, nhiều nội dung.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2843,7 +2981,8 @@
       "Xuất phát cao",
       "<span class=\"answer-keyword\">Xuất phát thấp</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xuất phát thấp</span><div class=\"note\">Xuất phát thấp giúp tăng tốc nhanh</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xuất phát thấp</span><div class=\"note\">Xuất phát thấp giúp tăng tốc nhanh</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2857,7 +2996,8 @@
       "Giao lưu",
       "Giải thử nghiệm"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đỉnh cao cấp châu lục</span><div class=\"note\">ASIAD là đỉnh cao châu lục điền kinh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đỉnh cao cấp châu lục</span><div class=\"note\">ASIAD là đỉnh cao châu lục điền kinh.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2871,7 +3011,8 @@
       "Đi bộ",
       "Nhảy"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chạy</span><div class=\"note\">Các nội dung chạy chiếm nhiều Huy Chương Vàng nhất.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chạy</span><div class=\"note\">Các nội dung chạy chiếm nhiều Huy Chương Vàng nhất.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2885,7 +3026,8 @@
       "<span class=\"answer-keyword\">ASIAD, Olympic và giải thế giới</span>",
       "Giải thế giới"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ASIAD, Olympic và giải thế giới</span><div class=\"note\">Có thể tiến lên ASIAD, Olympic, thế giới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">ASIAD, Olympic và giải thế giới</span><div class=\"note\">Có thể tiến lên ASIAD, Olympic, thế giới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2899,7 +3041,8 @@
       "Giữa quãng",
       "<span class=\"answer-keyword\">Xuất phát và tăng tốc</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xuất phát và tăng tốc</span><div class=\"note\">Quyết định thành tích</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Xuất phát và tăng tốc</span><div class=\"note\">Quyết định thành tích</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2913,7 +3056,8 @@
       "Phát triển tâm lý",
       "Cọ xát"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý</span><div class=\"note\">Giúp học hỏi, rèn luyện, trưởng thành.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý</span><div class=\"note\">Giúp học hỏi, rèn luyện, trưởng thành.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2927,7 +3071,8 @@
       "Danh hiệu",
       "<span class=\"answer-keyword\">Danh hiệu, mức cạnh tranh cao và ghi dấu lịch sử</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Danh hiệu, mức cạnh tranh cao và ghi dấu lịch sử</span><div class=\"note\">Đỉnh cao mơ ước, danh giá, khó đạt.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Danh hiệu, mức cạnh tranh cao và ghi dấu lịch sử</span><div class=\"note\">Đỉnh cao mơ ước, danh giá, khó đạt.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -2941,6 +3086,7 @@
       "London",
       "Rome"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Athens</span><div class=\"note\">Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Athens</span><div class=\"note\">Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.</div>",
+    "weight": "normal"
   }
 ]

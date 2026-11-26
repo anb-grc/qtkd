@@ -1,33 +1,39 @@
 [
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Cấu trúc"
+    ],
     "question": "Việc <span class=\"keyword\">thị giá cổ phiếu</span> <span class=\"keyword\">thay đổi</span> trên thị trường chứng khoán thể hiện <span class=\"keyword\">chức năng nào</span> của thị trường tài chính?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đánh giá giá trị doanh nghiệp</span><div class=\"note\">Thị trường <span class=\"answer-keyword\">tài chính</span> có chức năng đánh giá giá trị doanh nghiệp, được thể hiện thông qua tổng giá trị thực tế của các cổ phiếu đang lưu hành.</div>",
     "options": [
       "<span class=\"answer-keyword\">Đánh giá giá trị doanh nghiệp</span>",
       "Dẫn <span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>",
       "Tạo tính thanh khoản",
       "Kiểm soát lạm phát"
     ],
-    "tags": [
-      "Thị trường Tài chính",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đánh giá giá trị doanh nghiệp</span><div class=\"note\">Thị trường <span class=\"answer-keyword\">tài chính</span> có chức năng đánh giá giá trị doanh nghiệp, được thể hiện thông qua tổng giá trị thực tế của các cổ phiếu đang lưu hành.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "Loại hình doanh nghiệp nào <span class=\"keyword\">duy nhất</span> được phép <span class=\"keyword\">phát hành cổ phiếu</span> để huy động vốn?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công ty cổ phần</span><div class=\"note\">Theo luật, chỉ có công ty cổ phần mới có quyền phát hành cổ phiếu để huy động vốn.</div>",
     "options": [
       "<span class=\"answer-keyword\">Công ty cổ phần</span>",
       "Công ty trách nhiệm hữu hạn",
       "Doanh nghiệp tư nhân",
       "Hợp tác xã"
     ],
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công ty cổ phần</span><div class=\"note\">Theo luật, chỉ có công ty cổ phần mới có quyền phát hành cổ phiếu để huy động vốn.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Hình thái tiền tệ nào thực chất là <span class=\"keyword\">ghi trên tài khoản</span> tại ngân hàng và <span class=\"keyword\"><span class=\"keyword\">sử dụng</span> séc</span> để thanh toán?",
     "options": [
       "Hóa tệ kim loại",
@@ -36,12 +42,13 @@
       "Tiền điện tử"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tiền tín dụng</span><div class=\"note\">Tiền tín dụng là đồng tiền phi vật chất, nằm trong tài khoản mở ở các ngân hàng, người sở hữu dùng séc hoặc lệnh thanh toán để giao dịch.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Tiền tệ",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "Khi thực hiện chức năng <span class=\"keyword\">thước đo giá trị</span>, tiền tệ có <span class=\"keyword\">đặc điểm</span> <span class=\"keyword\">bắt buộc</span> nào sau đây?",
     "options": [
       "Phải có tiền mặt thực sự tham gia",
@@ -50,13 +57,13 @@
       "Phải có <span class=\"answer-keyword\">tài sản thế chấp</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chỉ cần tiền trong ý niệm</span><div class=\"note\">Để đo lường giá trị hàng hóa, việc đo lường chỉ cần thực hiện trong tư duy, ý niệm mà không nhất thiết phải có tiền mặt thực sự ngay lúc đó.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Trong quy luật lưu thông tiền tệ, nếu <span class=\"keyword\">tốc độ vòng quay</span> (V) của tiền <span class=\"keyword\">tăng lên</span>, <span class=\"keyword\">khối lượng tiền</span> cần thiết (M) sẽ <span class=\"keyword\">thay đổi</span> thế nào?",
     "options": [
       "Tăng tương ứng",
@@ -65,12 +72,13 @@
       "Chuyển sang cất trữ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm xuống</span><div class=\"note\">Theo công thức M = PQ/V, khối lượng tiền cần thiết (M) tỷ lệ nghịch với tốc độ luân chuyển (V). V tăng thì M giảm.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Khối tiền tệ M2</span> <span class=\"keyword\">bao gồm Khối M1</span> và bộ phận nào?",
     "options": [
       "Tiền mặt đang lưu hành",
@@ -79,13 +87,13 @@
       "Chứng từ có giá"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tiền gửi tiết kiệm</span><div class=\"note\">Theo cấu trúc độ lỏng, Khối M2 bao gồm Khối M1 và các khoản Tiền gửi tiết kiệm ở ngân hàng thương mại.</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Tiền tệ",
       "Cấu trúc"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Theo chế độ lưu thông hiện hành, việc <span class=\"keyword\">phát hành giấy bạc</span> của Ngân hàng Nhà nước phải <span class=\"keyword\">căn cứ vào đâu</span>?",
     "options": [
       "<span class=\"answer-keyword\">Nhu cầu luân chuyển</span> hàng hóa",
@@ -94,12 +102,13 @@
       "Mức độ thâm hụt ngân sách"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhu cầu luân chuyển</span> hàng hóa<div class=\"note\">Nguyên tắc phát hành giấy bạc vào lưu thông phải căn cứ vào nhu cầu luân chuyển hàng hóa và dịch vụ thực tế trong nền kinh tế.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Khi <span class=\"keyword\">lãi suất</span> ngân hàng <span class=\"keyword\">tăng lên</span>, cầu tiền tệ cho <span class=\"keyword\">tiêu dùng</span> sẽ <span class=\"keyword\">thay đổi</span> ra sao?",
     "options": [
       "Tăng mạnh",
@@ -108,12 +117,13 @@
       "Chuyển thành vàng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm bớt</span><div class=\"note\">Lãi suất tăng sẽ khuyến khích người dân gửi tiền vào ngân hàng để sinh lợi (tích lũy), do đó làm giảm mức cầu tiền tệ dành cho chi dùng, tiêu dùng.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Nền tảng"
+    ],
     "question": "Nguyên tắc cốt lõi nào <span class=\"keyword\">phân biệt</span> quan hệ <span class=\"keyword\">tín dụng</span> với các hình thức <span class=\"keyword\">cấp phát vốn</span> khác của Ngân sách Nhà nước?",
     "options": [
       "Dựa trên sự tự nguyện và không cần đảm bảo",
@@ -122,12 +132,13 @@
       "Chỉ chuyển nhượng quyền sử dụng vốn <span class=\"answer-keyword\">có tính hoàn trả</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chỉ chuyển nhượng quyền sử dụng vốn <span class=\"answer-keyword\">có tính hoàn trả</span><div class=\"note\">Trong tín dụng, người đi vay không có quyền sở hữu vốn mà chỉ được quyền sử dụng trong một thời gian nhất định, sau đó phải hoàn trả gốc và lãi (tính hoàn trả). Cấp phát ngân sách là không hoàn lại.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Cấu trúc"
+    ],
     "question": "Công cụ lưu thông <span class=\"keyword\">đặc trưng chỉ có</span> trong hình thức <span class=\"keyword\"><span class=\"keyword\">tín dụng</span> thương mại</span> là gì?",
     "options": [
       "Tiền mặt và chuyển khoản",
@@ -136,12 +147,13 @@
       "Hợp đồng vay vốn ngân hàng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hối phiếu</span> và <span class=\"answer-keyword\">lệnh phiếu</span><div class=\"note\">Tín dụng thương mại là quan hệ mua bán chịu hàng hóa giữa các doanh nghiệp, công cụ chứng nhận nợ là thương phiếu, bao gồm hối phiếu và lệnh phiếu.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Nhược điểm</span> lớn nhất của <span class=\"keyword\"><span class=\"keyword\">tín dụng</span> Nhà nước</span> khi phát hành quá mức là dễ dẫn đến hiện tượng gì trên thị trường vĩ mô?",
     "options": [
       "Làm lạm phát tăng phi mã ngay lập tức",
@@ -150,12 +162,13 @@
       "Gây mất giá đồng nội tệ trên thị trường quốc tế"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Gây <span class=\"answer-keyword\">chèn lấn đầu tư</span> của khu vực tư nhân<div class=\"note\">Khi Nhà nước phát hành trái phiếu nhiều, sẽ hút bớt vốn nhàn rỗi trong nền kinh tế, đẩy <span class=\"answer-keyword\">lãi suất</span> thị trường lên cao, khiến doanh nghiệp tư nhân khó tiếp cận vốn vay (hiệu ứng chèn lấn đầu tư).</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Ưu thế vượt trội</span> của <span class=\"keyword\"><span class=\"keyword\">tín dụng</span> thuê mua</span> so với tín dụng ngân hàng đối với các doanh nghiệp thiếu vốn là gì?",
     "options": [
       "Lãi suất cho thuê luôn thấp hơn lãi suất ngân hàng",
@@ -164,12 +177,13 @@
       "Được Nhà nước trợ cấp vô điều kiện"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Không nhất thiết</span> phải có <span class=\"answer-keyword\">tài sản thế chấp</span><div class=\"note\">Tín dụng thuê mua bản chất là công ty <span class=\"answer-keyword\">tài chính</span> cho thuê tài sản, quyền sở hữu vẫn thuộc công ty cho thuê, do đó doanh nghiệp đi thuê không nhất thiết phải dùng tài sản khác để thế chấp.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Mối quan hệ giữa <span class=\"keyword\"><span class=\"keyword\">lãi suất</span> danh nghĩa</span> và <span class=\"keyword\">lãi suất thực</span> được liên kết với nhau qua biến số vĩ mô nào?",
     "options": [
       "Tỷ lệ thất nghiệp",
@@ -178,13 +192,13 @@
       "Tỷ giá hối đoái"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tỷ lệ lạm phát</span><div class=\"note\">Lãi suất thực là <span class=\"answer-keyword\">lãi suất</span> đã được điều chỉnh theo lạm phát. Công thức Fisher: Lãi suất thực = Lãi suất danh nghĩa - Tỷ lệ lạm phát.</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Tín dụng và Lãi suất",
       "Logic & Nguyên tắc"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Trong nền kinh tế, nếu <span class=\"keyword\">rủi ro</span> của một khoản vay <span class=\"keyword\">càng cao</span> và kỳ hạn càng dài thì mức <span class=\"keyword\">lãi suất</span> mà người cho vay yêu cầu sẽ thế nào?",
     "options": [
       "<span class=\"answer-keyword\">Lãi suất càng cao</span> để bù đắp rủi ro",
@@ -193,265 +207,277 @@
       "Chuyển sang cơ chế <span class=\"answer-keyword\">lãi suất</span> thả nổi bằng 0"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lãi suất càng cao</span> để bù đắp rủi ro<div class=\"note\">Rủi ro và kỳ hạn là hai yếu tố tỷ lệ thuận với <span class=\"answer-keyword\">lãi suất</span>. Rủi ro mất vốn cao hoặc kỳ hạn dài (chi phí cơ hội lớn) bắt buộc ngân hàng phải thu phần bù rủi ro cao hơn.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Nền tảng"
+    ],
     "question": "Đâu là <span class=\"keyword\">chức năng quan trọng nhất</span> của <span class=\"keyword\">Ngân hàng thương mại</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trung gian tín dụng</span>",
     "options": [
       "<span class=\"answer-keyword\">Trung gian tín dụng</span>",
       "Trung gian thanh toán",
       "Nguồn tạo tiền",
       "Cung ứng tiền cho Kho bạc"
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Nền tảng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trung gian tín dụng</span>",
     "weight": "high"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Phân luồng"
+    ],
     "question": "Ngân hàng Trung ương thực hiện chức năng <span class=\"keyword\">phát hành tiền</span> qua <span class=\"keyword\">con đường nào</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Qua Chính phủ</span> và <span class=\"answer-keyword\">Thị trường mở</span>",
     "options": [
       "<span class=\"answer-keyword\">Qua Chính phủ</span> và <span class=\"answer-keyword\">Thị trường mở</span>",
       "Phát tiền mặt trực tiếp cho doanh nghiệp",
       "Cấp vốn thẳng cho các dự án địa phương",
       "Chuyển khoản trực tiếp cho người dân"
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Phân luồng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Qua Chính phủ</span> và <span class=\"answer-keyword\">Thị trường mở</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Để <span class=\"keyword\">giảm lượng tiền cung ứng</span>, NHTW sẽ làm gì với <span class=\"keyword\">dự trữ <span class=\"keyword\">bắt buộc</span></span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span>",
     "options": [
       "<span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span>",
       "Giảm tỷ lệ dự trữ",
       "Hủy bỏ dự trữ bắt buộc",
       "Giữ nguyên ở mức 0%"
     ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Hệ thống ngân hàng",
       "Logic & Nguyên tắc"
-    ]
-  },
-  {
+    ],
     "question": "Khi NHTW <span class=\"keyword\">bán trái phiếu</span> trên <span class=\"keyword\">thị trường mở</span> sẽ dẫn đến kết quả gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thu hẹp khối tiền tệ</span>",
     "options": [
       "<span class=\"answer-keyword\">Thu hẹp khối tiền tệ</span>",
       "Mở rộng khối tiền tệ",
       "Tăng lượng tiền cung ứng",
       "Khuyến khích mở rộng tín dụng"
     ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thu hẹp khối tiền tệ</span>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Hệ thống ngân hàng",
       "Logic & Nguyên tắc"
-    ]
-  },
-  {
+    ],
     "question": "Chính sách <span class=\"keyword\">thắt chặt tiền tệ</span> được áp dụng khi nền kinh tế có dấu hiệu gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phát triển thái quá</span>, <span class=\"answer-keyword\">lạm phát</span> gia tăng",
     "options": [
       "<span class=\"answer-keyword\">Phát triển thái quá</span>, <span class=\"answer-keyword\">lạm phát</span> gia tăng",
       "Suy thoái nặng, thất nghiệp tăng",
       "Đóng băng thị trường bất động sản",
       "Mất cân đối cán cân thanh toán"
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Logic & Nguyên tắc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phát triển thái quá</span>, <span class=\"answer-keyword\">lạm phát</span> gia tăng",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Nền tảng"
+    ],
     "question": "Đâu là <span class=\"keyword\">mục tiêu cao nhất</span> của <span class=\"keyword\">chính sách tiền tệ</span> quốc gia?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ổn định</span> và <span class=\"answer-keyword\">tăng trưởng kinh tế</span>",
     "options": [
       "<span class=\"answer-keyword\">Ổn định</span> và <span class=\"answer-keyword\">tăng trưởng kinh tế</span>",
       "Đảm bảo việc làm tuyệt đối",
       "Cân bằng ngân sách chính phủ",
       "<span class=\"answer-keyword\">Ổn định</span> tỷ giá hối đoái"
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ổn định</span> và <span class=\"answer-keyword\">tăng trưởng kinh tế</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Cấu trúc"
+    ],
     "question": "Điểm <span class=\"keyword\">khác biệt cốt lõi</span> giữa mô hình Ngân hàng Trung ương <span class=\"keyword\">độc lập</span> và <span class=\"keyword\">trực <span class=\"keyword\">thuộc</span> Chính phủ</span> là gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mức độ can thiệp</span> của Chính phủ vào chính sách tiền tệ.<div class=\"note\">Ngân hàng Trung ương độc lập không chịu sự can thiệp của Chính phủ, giúp tránh bị lợi dụng in tiền bù đắp bội chi. Mô hình trực thuộc cho phép Chính phủ can thiệp để quản lý vĩ mô đồng bộ.</div>",
     "options": [
       "<span class=\"answer-keyword\">Mức độ can thiệp</span> của Chính phủ vào chính sách tiền tệ.",
       "Quyền phát hành các loại chứng khoán trên thị trường.",
       "Chức năng nhận tiền gửi của các tổ chức tín dụng.",
       "Khả năng kinh doanh đa ngành nghề trên thị trường quốc tế."
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mức độ can thiệp</span> của Chính phủ vào chính sách tiền tệ.<div class=\"note\">Ngân hàng Trung ương độc lập không chịu sự can thiệp của Chính phủ, giúp tránh bị lợi dụng in tiền bù đắp bội chi. Mô hình trực thuộc cho phép Chính phủ can thiệp để quản lý vĩ mô đồng bộ.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Khi nền kinh tế <span class=\"keyword\">phát triển thái quá</span> và <span class=\"keyword\">lạm phát tăng cao</span>, Nhà nước nên áp dụng <span class=\"keyword\">chính sách tiền tệ</span> nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chính sách <span class=\"answer-keyword\">tiền tệ thắt chặt</span>.<div class=\"note\">Để kiềm chế lạm phát, Nhà nước dùng chính sách thắt chặt (như tăng <span class=\"answer-keyword\">lãi suất</span>) nhằm rút bớt tiền khỏi lưu thông, giảm chi tiêu và đầu tư quá mức.</div>",
     "options": [
       "Chính sách <span class=\"answer-keyword\">tiền tệ thắt chặt</span>.",
       "Chính sách tiền tệ mở rộng.",
       "Chính sách tăng bội chi ngân sách nhà nước.",
       "Chính sách giảm <span class=\"answer-keyword\">lãi suất</span> tín dụng."
     ],
-    "tags": [
-      "Lạm phát",
-      "Logic & Nguyên tắc"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chính sách <span class=\"answer-keyword\">tiền tệ thắt chặt</span>.<div class=\"note\">Để kiềm chế lạm phát, Nhà nước dùng chính sách thắt chặt (như tăng <span class=\"answer-keyword\">lãi suất</span>) nhằm rút bớt tiền khỏi lưu thông, giảm chi tiêu và đầu tư quá mức.</div>",
     "weight": "high"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Nền tảng"
+    ],
     "question": "Đâu là <span class=\"keyword\">mục tiêu cao nhất</span>, <span class=\"keyword\">xuyên suốt</span> của <span class=\"keyword\">chính sách tiền tệ</span> quốc gia?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">Ổn định</span> và thúc đẩy tăng trưởng</span> kinh tế.<div class=\"note\">Ổn định (làm nền tảng) và <span class=\"answer-keyword\">phát triển</span> kinh tế là mục tiêu cơ bản cao nhất, xuyên suốt của mọi chính sách tiền tệ.</div>",
     "options": [
       "<span class=\"answer-keyword\"><span class=\"answer-keyword\">Ổn định</span> và thúc đẩy tăng trưởng</span> kinh tế.",
       "Phát hành tiền bù đắp thâm hụt ngân sách.",
       "Giảm thiểu <span class=\"answer-keyword\">thuế</span> thu nhập doanh nghiệp.",
       "Tăng cường cạnh tranh giữa các ngân hàng."
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">Ổn định</span> và thúc đẩy tăng trưởng</span> kinh tế.<div class=\"note\">Ổn định (làm nền tảng) và <span class=\"answer-keyword\">phát triển</span> kinh tế là mục tiêu cơ bản cao nhất, xuyên suốt của mọi chính sách tiền tệ.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Nền tảng"
+    ],
     "question": "Theo tiêu chí <span class=\"keyword\">định lượng</span>, <span class=\"keyword\">lạm phát phi mã</span> được xác định khi tỷ lệ lạm phát ở mức nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Từ <span class=\"answer-keyword\">2 đến 3 con số</span> một năm.<div class=\"note\">Dưới 10% là lạm phát vừa phải. Từ 2 đến 3 con số (ví dụ: 10% - 999%) là lạm phát phi mã. Trên mức này là siêu lạm phát.</div>",
     "options": [
       "Từ <span class=\"answer-keyword\">2 đến 3 con số</span> một năm.",
       "Mức dưới 10% một năm.",
       "Vượt xa mức phi mã (siêu lạm phát).",
       "Tăng tương ứng với thu nhập người lao động."
     ],
-    "tags": [
-      "Lạm phát",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Từ <span class=\"answer-keyword\">2 đến 3 con số</span> một năm.<div class=\"note\">Dưới 10% là lạm phát vừa phải. Từ 2 đến 3 con số (ví dụ: 10% - 999%) là lạm phát phi mã. Trên mức này là siêu lạm phát.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Cấu trúc"
+    ],
     "question": "Hiện tượng lạm phát do <span class=\"keyword\">cầu kéo</span> xảy ra chủ yếu vì nguyên nhân cốt lõi nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng cầu tăng nhanh</span> hơn <span class=\"answer-keyword\">tổng cung</span>.<div class=\"note\">Cầu kéo là sự mất cân đối khi tổng cầu tăng quá nhanh, tổng cung không đáp ứng kịp, buộc giá cả phải tăng lên.</div>",
     "options": [
       "<span class=\"answer-keyword\">Tổng cầu tăng nhanh</span> hơn <span class=\"answer-keyword\">tổng cung</span>.",
       "Chi phí sản xuất doanh nghiệp tăng cao.",
       "Chính phủ thắt chặt chi tiêu ngân sách.",
       "Đồng nội tệ tăng giá mạnh so với ngoại tệ."
     ],
-    "tags": [
-      "Lạm phát",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng cầu tăng nhanh</span> hơn <span class=\"answer-keyword\">tổng cung</span>.<div class=\"note\">Cầu kéo là sự mất cân đối khi tổng cầu tăng quá nhanh, tổng cung không đáp ứng kịp, buộc giá cả phải tăng lên.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Đâu là biện pháp <span class=\"keyword\">cấp bách</span> về <span class=\"keyword\">tín dụng</span> nhằm <span class=\"keyword\">kiểm soát lượng tiền</span> cung ứng, <span class=\"keyword\">kiềm chế lạm phát</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span> bắt buộc và <span class=\"answer-keyword\">lãi suất</span>.<div class=\"note\">Tăng tỷ lệ dự trữ bắt buộc và tăng lãi suất là giải pháp tín dụng để siết tiền tệ. Bán vàng là giải pháp can thiệp giá, giảm bội chi là giải pháp tài chính.</div>",
     "options": [
       "<span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span> bắt buộc và <span class=\"answer-keyword\">lãi suất</span>.",
       "Giảm mạnh lãi suất tín dụng ưu đãi.",
       "Bán vàng và ngoại tệ ra thị trường.",
       "Giảm dần bội chi ngân sách nhà nước."
     ],
-    "tags": [
-      "Lạm phát",
-      "Logic & Nguyên tắc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tỷ lệ dự trữ</span> bắt buộc và <span class=\"answer-keyword\">lãi suất</span>.<div class=\"note\">Tăng tỷ lệ dự trữ bắt buộc và tăng lãi suất là giải pháp tín dụng để siết tiền tệ. Bán vàng là giải pháp can thiệp giá, giảm bội chi là giải pháp tài chính.</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "Điều kiện cần để tạo cơ sở hình thành và phát triển của <span class=\"keyword\">tài chính quốc tế</span> là gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quan hệ quốc tế</span> giữa các quốc gia về kinh tế, chính trị",
     "options": [
       "Sự xuất hiện của tiền tệ như một vật trao đổi trung gian",
       "<span class=\"answer-keyword\">Quan hệ quốc tế</span> giữa các quốc gia về kinh tế, chính trị",
       "Sự <span class=\"answer-keyword\">phát triển</span> mạnh mẽ của hoạt động xuất nhập khẩu",
       "Sự ra đời của các tổ chức <span class=\"answer-keyword\">tài chính</span> toàn cầu"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quan hệ quốc tế</span> giữa các quốc gia về kinh tế, chính trị",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Cấu trúc"
+    ],
     "question": "Trong phương pháp niêm yết tỷ giá <span class=\"keyword\">trực tiếp</span>, đồng tiền nào đóng vai trò có <span class=\"keyword\">số đơn vị cố định</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ngoại tệ</span>",
     "options": [
       "<span class=\"answer-keyword\">Ngoại tệ</span>",
       "Nội tệ",
       "Đồng USD",
       "Đồng tiền định giá"
     ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ngoại tệ</span>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Tài chính quốc tế",
       "Cấu trúc"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Trong cán cân thanh toán quốc tế, <span class=\"keyword\">viện trợ <span class=\"keyword\">không hoàn lại</span></span> được ghi chép vào khoản mục nào của tài khoản vãng lai?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chuyển tiền đơn phương</span>",
     "options": [
       "Cán cân thương mại",
       "Cán cân dịch vụ",
       "Cán cân thu nhập",
       "<span class=\"answer-keyword\">Chuyển tiền đơn phương</span>"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chuyển tiền đơn phương</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "Tỷ giá hình thành <span class=\"keyword\">tự phát</span> ngoài hệ thống ngân hàng, diễn biến theo <span class=\"keyword\">cung cầu ngoại tệ</span> là loại tỷ giá nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tỷ giá thả nổi</span>",
     "options": [
       "Tỷ giá cố định",
       "Tỷ giá chính thức",
       "<span class=\"answer-keyword\">Tỷ giá thả nổi</span>",
       "Tỷ giá giao nhận ngay"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tỷ giá thả nổi</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Cấu trúc"
+    ],
     "question": "Để một khoản tài trợ được công nhận là <span class=\"keyword\">ODA</span>, yếu tố <span class=\"keyword\">không hoàn lại</span> phải đạt mức tối thiểu là bao nhiêu?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">25%</span>",
     "options": [
       "10%",
       "15%",
       "<span class=\"answer-keyword\">25%</span>",
       "50%"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">25%</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Hệ thống"
+    ],
     "question": "Mục đích trung tâm của nhóm <span class=\"keyword\">Ngân hàng Thế giới</span> (WB) đối với các nước đang phát triển là gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thúc đẩy <span class=\"answer-keyword\">phát triển</span> kinh tế</span> và xã hội",
     "options": [
       "<span class=\"answer-keyword\">Thúc đẩy <span class=\"answer-keyword\">phát triển</span> kinh tế</span> và xã hội",
       "Giám sát và ổn định tỷ giá hối đoái toàn cầu",
       "Cung cấp tín dụng ngắn hạn bù đắp thâm hụt",
       "Xóa bỏ hoàn toàn hàng rào <span class=\"answer-keyword\">thuế</span> quan"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Hệ thống"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thúc đẩy <span class=\"answer-keyword\">phát triển</span> kinh tế</span> và xã hội",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -480,7 +506,8 @@
       "<span class=\"answer-keyword\">tài chính</span>.",
       "tiền tệ."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tài chính</span>. <div class=\"note\">Sự ra đời của nền sản xuất hàng hóa - tiền tệ và sự xuất hiện của Nhà nước là 2 tiền đề khách quan quyết định sự ra đời, tồn tại và <span class=\"answer-keyword\">phát triển</span> của tài chính.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tài chính</span>. <div class=\"note\">Sự ra đời của nền sản xuất hàng hóa - tiền tệ và sự xuất hiện của Nhà nước là 2 tiền đề khách quan quyết định sự ra đời, tồn tại và <span class=\"answer-keyword\">phát triển</span> của tài chính.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -494,7 +521,8 @@
       "Điều tiết kinh tế.",
       "<span class=\"answer-keyword\">Tăng cường tiềm lực</span> tài chính <span class=\"answer-keyword\">của đất nước</span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng cường tiềm lực</span> tài chính <span class=\"answer-keyword\">của đất nước</span>. <div class=\"note\">\"Tăng cường tiềm lực tài chính của đất nước\" là mục tiêu và vai trò mang tầm vĩ mô (của toàn nền kinh tế quốc gia), không phải vi mô.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng cường tiềm lực</span> tài chính <span class=\"answer-keyword\">của đất nước</span>. <div class=\"note\">\"Tăng cường tiềm lực tài chính của đất nước\" là mục tiêu và vai trò mang tầm vĩ mô (của toàn nền kinh tế quốc gia), không phải vi mô.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -508,7 +536,8 @@
       "các chủ thể <span class=\"answer-keyword\">phân phối</span>.",
       "<span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>. <div class=\"note\">Nguồn tài chính là tiềm năng tài chính (các nguồn tiền) mà các chủ thể trong xã hội có thể huy động, khai thác và sử dụng để lập nên các quỹ tiền tệ phục vụ mục đích của mình.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>. <div class=\"note\">Nguồn tài chính là tiềm năng tài chính (các nguồn tiền) mà các chủ thể trong xã hội có thể huy động, khai thác và sử dụng để lập nên các quỹ tiền tệ phục vụ mục đích của mình.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -522,7 +551,8 @@
       "Tài chính là các luồng tiền.",
       "Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>. <div class=\"note\">Bản chất của <span class=\"answer-keyword\">tài chính</span> là các <span class=\"answer-keyword\">quan hệ kinh tế</span> dưới hình thái giá trị phát sinh trong quá trình hình thành và sử dụng các quỹ tiền tệ (sự vận động độc lập tương đối của vốn tiền tệ).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>. <div class=\"note\">Bản chất của <span class=\"answer-keyword\">tài chính</span> là các <span class=\"answer-keyword\">quan hệ kinh tế</span> dưới hình thái giá trị phát sinh trong quá trình hình thành và sử dụng các quỹ tiền tệ (sự vận động độc lập tương đối của vốn tiền tệ).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -536,7 +566,8 @@
       "sở hữu tài sản.",
       "lệ phí."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">thuế</span>. <div class=\"note\">Thuế là <span class=\"answer-keyword\">nguồn thu chủ yếu</span>, mang tính bắt buộc và chiếm tỷ trọng lớn nhất trong tổng thu Ngân sách Nhà nước.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">thuế</span>. <div class=\"note\">Thuế là <span class=\"answer-keyword\">nguồn thu chủ yếu</span>, mang tính bắt buộc và chiếm tỷ trọng lớn nhất trong tổng thu Ngân sách Nhà nước.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -565,7 +596,8 @@
       "không tính tới chi phí đã bỏ ra.",
       "<span class=\"answer-keyword\">không đủ bù đắp</span> chi phí đã bỏ ra."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">không đủ bù đắp</span> chi phí đã bỏ ra. <div class=\"note\">Phí mang tính chất phục vụ lợi ích công cộng do cơ quan nhà nước cung cấp nên khoản thu này thường không nhằm mục đích kinh doanh sinh lời và không đủ bù đắp chi phí thực tế bỏ ra.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">không đủ bù đắp</span> chi phí đã bỏ ra. <div class=\"note\">Phí mang tính chất phục vụ lợi ích công cộng do cơ quan nhà nước cung cấp nên khoản thu này thường không nhằm mục đích kinh doanh sinh lời và không đủ bù đắp chi phí thực tế bỏ ra.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -579,7 +611,8 @@
       "<span class=\"answer-keyword\"><span class=\"answer-keyword\">thuế</span>, sở hữu tài sản</span>, <span class=\"answer-keyword\">phí và lệ phí</span>, lợi tức cổ phần của Nhà nước.",
       "<span class=\"answer-keyword\">thuế</span>, <span class=\"answer-keyword\">phí và lệ phí</span>, từ các khoản viện trợ có hoàn lại."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">thuế</span>, sở hữu tài sản</span>, <span class=\"answer-keyword\">phí và lệ phí</span>. <div class=\"note\">Các khoản thu thường xuyên chính của Ngân sách Nhà nước chủ yếu là Thuế, Phí, Lệ phí và Thu từ sở hữu tài sản.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">thuế</span>, sở hữu tài sản</span>, <span class=\"answer-keyword\">phí và lệ phí</span>. <div class=\"note\">Các khoản thu thường xuyên chính của Ngân sách Nhà nước chủ yếu là Thuế, Phí, Lệ phí và Thu từ sở hữu tài sản.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -593,7 +626,8 @@
       "Chi <span class=\"answer-keyword\">dân số kế hoạch hóa gia đình</span>.",
       "Chi trợ cấp ngân sách cho phường, xã."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chi <span class=\"answer-keyword\">dân số kế hoạch hóa gia đình</span>. <div class=\"note\">Chi dân số kế hoạch hóa gia đình thuộc nhóm chi sự nghiệp y tế, xã hội - một bộ phận của chi thường xuyên nhằm duy trì hoạt động xã hội.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chi <span class=\"answer-keyword\">dân số kế hoạch hóa gia đình</span>. <div class=\"note\">Chi dân số kế hoạch hóa gia đình thuộc nhóm chi sự nghiệp y tế, xã hội - một bộ phận của chi thường xuyên nhằm duy trì hoạt động xã hội.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -607,7 +641,8 @@
       "<span class=\"answer-keyword\"><span class=\"answer-keyword\">phân phối</span> lần đầu</span> ra phạm vi toàn xã hội.",
       "hệ thống <span class=\"answer-keyword\">tài chính</span> ra phạm vi toàn xã hội."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">phân phối</span> lần đầu</span> ra phạm vi toàn xã hội. <div class=\"note\">Phân phối lại là quá trình tiếp tục phân phối những phần thu nhập (quỹ tiền tệ) đã được hình thành ở khâu phân phối lần đầu, nhằm điều hòa và phục vụ các mục tiêu chung của xã hội.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">phân phối</span> lần đầu</span> ra phạm vi toàn xã hội. <div class=\"note\">Phân phối lại là quá trình tiếp tục phân phối những phần thu nhập (quỹ tiền tệ) đã được hình thành ở khâu phân phối lần đầu, nhằm điều hòa và phục vụ các mục tiêu chung của xã hội.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -636,7 +671,8 @@
       "<span class=\"answer-keyword\">Lập ngân sách</span>",
       "Phê chuẩn ngân sách"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lập ngân sách</span> <div class=\"note\">Quy trình quản lý NSNN có 3 khâu: Lập ngân sách (dự toán) ➔ Chấp hành ngân sách ➔ <span class=\"answer-keyword\">Quyết toán ngân sách</span>. Bước \"Lập ngân sách\" là bước khởi đầu quyết định mọi hoạt động sau này.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lập ngân sách</span> <div class=\"note\">Quy trình quản lý NSNN có 3 khâu: Lập ngân sách (dự toán) ➔ Chấp hành ngân sách ➔ <span class=\"answer-keyword\">Quyết toán ngân sách</span>. Bước \"Lập ngân sách\" là bước khởi đầu quyết định mọi hoạt động sau này.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -650,7 +686,8 @@
       "Khuyến khích và điều tiết hoạt động kinh doanh của doanh nghiệp.",
       "Kiểm tra, giám sát hoạt động của doanh nghiệp."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công cụ khai thác</span> <span class=\"answer-keyword\">thu hút</span> các <span class=\"answer-keyword\">nguồn tài chính</span> nhằm đáp ứng nhu cầu của doanh nghiệp. <div class=\"note\">Việc huy động đủ vốn là điều kiện tiên quyết (sống còn) để doanh nghiệp có thể thành lập, tồn tại và tiến hành kinh doanh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công cụ khai thác</span> <span class=\"answer-keyword\">thu hút</span> các <span class=\"answer-keyword\">nguồn tài chính</span> nhằm đáp ứng nhu cầu của doanh nghiệp. <div class=\"note\">Việc huy động đủ vốn là điều kiện tiên quyết (sống còn) để doanh nghiệp có thể thành lập, tồn tại và tiến hành kinh doanh.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -664,7 +701,8 @@
       "Từ 2 năm trở lên",
       "Từ 5 tháng trở lên"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Từ <span class=\"answer-keyword\">1 năm trở lên</span> <div class=\"note\">Theo quy chuẩn kế toán và <span class=\"answer-keyword\">tài chính</span>, một trong những điều kiện tiên quyết để ghi nhận Tài sản cố định là có <span class=\"answer-keyword\">thời gian sử dụng</span> từ 1 năm (12 tháng) trở lên.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Từ <span class=\"answer-keyword\">1 năm trở lên</span> <div class=\"note\">Theo quy chuẩn kế toán và <span class=\"answer-keyword\">tài chính</span>, một trong những điều kiện tiên quyết để ghi nhận Tài sản cố định là có <span class=\"answer-keyword\">thời gian sử dụng</span> từ 1 năm (12 tháng) trở lên.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -678,7 +716,8 @@
       "Phải là một điểm hội tụ của các nguồn tài chính...",
       "Có <span class=\"answer-keyword\">cùng bản chất</span>, chức năng; các khâu tài chính có mối <span class=\"answer-keyword\">liên hệ hữu cơ</span> trong việc tạo lập, sử dụng các quỹ tiền tệ..."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Có <span class=\"answer-keyword\">cùng bản chất</span>, chức năng; các khâu tài chính có mối <span class=\"answer-keyword\">liên hệ hữu cơ</span> trong việc tạo lập, sử dụng các quỹ tiền tệ... <div class=\"note\">Hệ thống tài chính là một thể thống nhất vì các khâu cấu thành nó đều có chung bản chất (quan hệ kinh tế dưới hình thái giá trị), chức năng và có mối liên hệ hữu cơ khăng khít với nhau.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Có <span class=\"answer-keyword\">cùng bản chất</span>, chức năng; các khâu tài chính có mối <span class=\"answer-keyword\">liên hệ hữu cơ</span> trong việc tạo lập, sử dụng các quỹ tiền tệ... <div class=\"note\">Hệ thống tài chính là một thể thống nhất vì các khâu cấu thành nó đều có chung bản chất (quan hệ kinh tế dưới hình thái giá trị), chức năng và có mối liên hệ hữu cơ khăng khít với nhau.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -707,7 +746,8 @@
       "FDI",
       "GNP"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GDP</span> <div class=\"note\">GDP (Tổng sản phẩm quốc nội) là thước đo quy mô nền kinh tế. Nền kinh tế càng lớn (GDP càng cao) thì mức động viên (khả năng thu) của NSNN càng dồi dào. Đây là yếu tố khách quan cơ bản nhất.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GDP</span> <div class=\"note\">GDP (Tổng sản phẩm quốc nội) là thước đo quy mô nền kinh tế. Nền kinh tế càng lớn (GDP càng cao) thì mức động viên (khả năng thu) của NSNN càng dồi dào. Đây là yếu tố khách quan cơ bản nhất.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -721,7 +761,8 @@
       "Mức <span class=\"answer-keyword\">nhập khẩu tài nguyên</span> thiên nhiên.",
       "<span class=\"answer-keyword\">GDP</span> bình quân đầu người."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Mức <span class=\"answer-keyword\">nhập khẩu tài nguyên</span> thiên nhiên. <div class=\"note\">Xuất khẩu tài nguyên (ví dụ xuất khẩu dầu thô) mới đóng góp trực tiếp vào thu NSNN. Việc nhập khẩu tài nguyên thiên nhiên không phải là nhân tố cơ bản ảnh hưởng trực tiếp đến sự gia tăng thu NSNN.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Mức <span class=\"answer-keyword\">nhập khẩu tài nguyên</span> thiên nhiên. <div class=\"note\">Xuất khẩu tài nguyên (ví dụ xuất khẩu dầu thô) mới đóng góp trực tiếp vào thu NSNN. Việc nhập khẩu tài nguyên thiên nhiên không phải là nhân tố cơ bản ảnh hưởng trực tiếp đến sự gia tăng thu NSNN.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -735,7 +776,8 @@
       "Quan hệ tiền tệ",
       "<span class=\"answer-keyword\">Quan hệ kinh tế</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quan hệ kinh tế</span> <div class=\"note\">Bản chất của <span class=\"answer-keyword\">tài chính</span> nói chung và TCDN nói riêng luôn là các <span class=\"answer-keyword\">quan hệ kinh tế</span> dưới hình thái giá trị, ẩn sau <span class=\"answer-keyword\">sự vận động</span> của đồng tiền.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quan hệ kinh tế</span> <div class=\"note\">Bản chất của <span class=\"answer-keyword\">tài chính</span> nói chung và TCDN nói riêng luôn là các <span class=\"answer-keyword\">quan hệ kinh tế</span> dưới hình thái giá trị, ẩn sau <span class=\"answer-keyword\">sự vận động</span> của đồng tiền.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -749,7 +791,8 @@
       "<span class=\"answer-keyword\">Tư liệu lao động</span>, sức lao động và vốn.",
       "Đối tượng lao động, sức lao động và vốn."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tư liệu lao động</span>, <span class=\"answer-keyword\">sức lao động</span> và <span class=\"answer-keyword\">đối tượng lao động</span>. <div class=\"note\">Theo kinh tế học Mác-Lênin, 3 yếu tố cơ bản của mọi quá trình sản xuất kinh doanh là: Sức lao động, Đối tượng lao động và Tư liệu lao động. (Vốn chỉ là biểu hiện bằng tiền của 3 yếu tố này).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tư liệu lao động</span>, <span class=\"answer-keyword\">sức lao động</span> và <span class=\"answer-keyword\">đối tượng lao động</span>. <div class=\"note\">Theo kinh tế học Mác-Lênin, 3 yếu tố cơ bản của mọi quá trình sản xuất kinh doanh là: Sức lao động, Đối tượng lao động và Tư liệu lao động. (Vốn chỉ là biểu hiện bằng tiền của 3 yếu tố này).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -778,7 +821,8 @@
       "điều kiện để đầu tư và phát triển.",
       "<span class=\"answer-keyword\">điều kiện tiền đề</span>, đảm bảo sự <span class=\"answer-keyword\">tồn tại ổn định</span> và <span class=\"answer-keyword\">phát triển</span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">điều kiện tiền đề</span>, đảm bảo sự <span class=\"answer-keyword\">tồn tại ổn định</span> và <span class=\"answer-keyword\">phát triển</span>. <div class=\"note\">Vốn là bệ phóng đầu tiên (tiền đề) để thành lập doanh nghiệp, là huyết mạch duy trì sự ổn định trong kinh doanh và là sức bật để mở rộng phát triển. Đây là vai trò tổng quát nhất.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">điều kiện tiền đề</span>, đảm bảo sự <span class=\"answer-keyword\">tồn tại ổn định</span> và <span class=\"answer-keyword\">phát triển</span>. <div class=\"note\">Vốn là bệ phóng đầu tiên (tiền đề) để thành lập doanh nghiệp, là huyết mạch duy trì sự ổn định trong kinh doanh và là sức bật để mở rộng phát triển. Đây là vai trò tổng quát nhất.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -792,7 +836,8 @@
       "<span class=\"answer-keyword\">tài chính</span> công.",
       "<span class=\"answer-keyword\">tài chính</span> trung gian."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">tài chính</span> hộ gia đình</span>. <div class=\"note\">Lưu ý bẫy đề: Dù về mặt lý thuyết quỹ đoàn thể thường xếp vào tài chính công/phi <span class=\"answer-keyword\">lợi nhuận</span>, nhưng theo ngân hàng đáp án của trường thì nó được xếp vào nhóm Tài chính hộ gia đình (hoặc tổ chức xã hội dân sự). Mình học theo để lấy điểm nha!</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">tài chính</span> hộ gia đình</span>. <div class=\"note\">Lưu ý bẫy đề: Dù về mặt lý thuyết quỹ đoàn thể thường xếp vào tài chính công/phi <span class=\"answer-keyword\">lợi nhuận</span>, nhưng theo ngân hàng đáp án của trường thì nó được xếp vào nhóm Tài chính hộ gia đình (hoặc tổ chức xã hội dân sự). Mình học theo để lấy điểm nha!</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -806,7 +851,8 @@
       "chỉ cần phát hành thêm tiền mặt vào lưu thông.",
       "chỉ cần tăng <span class=\"answer-keyword\">thuế</span>, đặc biệt là thuế xuất – nhập khẩu."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">vay tiền của dân cư</span>. <div class=\"note\">Vay nợ trong nước (phát hành trái phiếu) là giải pháp an toàn nhất, ít gây sốc lạm phát (như in tiền) và ít làm suy kiệt sản xuất (như tăng <span class=\"answer-keyword\">thuế</span>).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">vay tiền của dân cư</span>. <div class=\"note\">Vay nợ trong nước (phát hành trái phiếu) là giải pháp an toàn nhất, ít gây sốc lạm phát (như in tiền) và ít làm suy kiệt sản xuất (như tăng <span class=\"answer-keyword\">thuế</span>).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -820,7 +866,8 @@
       "tìm ra các biện pháp <span class=\"answer-keyword\">quản lý sử dụng hiệu quả</span> nhất đối với mỗi loại.",
       "tìm ra các biện pháp để quản lý và tăng nhanh vòng quay của vốn lưu động."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>tìm ra các biện pháp <span class=\"answer-keyword\">quản lý sử dụng hiệu quả</span> nhất đối với mỗi loại. <div class=\"note\">Vì đặc điểm luân chuyển của VCĐ (dần dần) và VLĐ (toàn bộ 1 lần) hoàn toàn khác nhau, việc phân biệt chúng giúp nhà quản trị áp dụng biện pháp quản lý chuyên biệt và tối ưu hóa hiệu quả cho từng loại.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>tìm ra các biện pháp <span class=\"answer-keyword\">quản lý sử dụng hiệu quả</span> nhất đối với mỗi loại. <div class=\"note\">Vì đặc điểm luân chuyển của VCĐ (dần dần) và VLĐ (toàn bộ 1 lần) hoàn toàn khác nhau, việc phân biệt chúng giúp nhà quản trị áp dụng biện pháp quản lý chuyên biệt và tối ưu hóa hiệu quả cho từng loại.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -849,7 +896,8 @@
       "<span class=\"answer-keyword\">tài chính</span>.",
       "tiền tệ."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tài chính</span>. <div class=\"note\">Tài chính ra đời và <span class=\"answer-keyword\">phát triển</span> dựa trên 2 tiền đề khách quan là nền sản xuất hàng hóa - tiền tệ và <span class=\"answer-keyword\">sự ra đời của Nhà nước</span>.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tài chính</span>. <div class=\"note\">Tài chính ra đời và <span class=\"answer-keyword\">phát triển</span> dựa trên 2 tiền đề khách quan là nền sản xuất hàng hóa - tiền tệ và <span class=\"answer-keyword\">sự ra đời của Nhà nước</span>.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -863,7 +911,8 @@
       "các chủ thể <span class=\"answer-keyword\">phân phối</span>.",
       "<span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>. <div class=\"note\">Nguồn tài chính là những tiềm năng tài chính (của cải xã hội) mà các chủ thể có thể khai thác, sử dụng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">nguồn <span class=\"answer-keyword\">tài chính</span></span>. <div class=\"note\">Nguồn tài chính là những tiềm năng tài chính (của cải xã hội) mà các chủ thể có thể khai thác, sử dụng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -877,7 +926,8 @@
       "Tài chính là các luồng tiền.",
       "Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>. <div class=\"note\">Về mặt hiện tượng, <span class=\"answer-keyword\">tài chính</span> biểu hiện thông qua sự vận động của vốn tiền tệ (thu vào, chi ra) để tạo lập và sử dụng các quỹ tiền tệ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tài chính là <span class=\"answer-keyword\">sự vận động</span> của <span class=\"answer-keyword\">vốn tiền tệ</span>. <div class=\"note\">Về mặt hiện tượng, <span class=\"answer-keyword\">tài chính</span> biểu hiện thông qua sự vận động của vốn tiền tệ (thu vào, chi ra) để tạo lập và sử dụng các quỹ tiền tệ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -891,7 +941,8 @@
       "sở hữu tài sản.",
       "lệ phí."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">thuế</span>. <div class=\"note\">Thuế là nguồn thu mang tính bắt buộc và đóng vai trò <span class=\"answer-keyword\">chủ đạo</span>, chiếm tỷ trọng lớn nhất trong tổng thu ngân sách nhà nước.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">thuế</span>. <div class=\"note\">Thuế là nguồn thu mang tính bắt buộc và đóng vai trò <span class=\"answer-keyword\">chủ đạo</span>, chiếm tỷ trọng lớn nhất trong tổng thu ngân sách nhà nước.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -909,6 +960,10 @@
     "weight": "high"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Nền tảng"
+    ],
     "question": "Những khoản mục <span class=\"keyword\">thu thường xuyên</span> trong cân đối ngân sách nhà nước bao gồm:",
     "options": [
       "<span class=\"answer-keyword\"><span class=\"answer-keyword\">thuế</span>, sở hữu tài sản</span>, <span class=\"answer-keyword\">phí và lệ phí</span>.",
@@ -917,12 +972,13 @@
       "<span class=\"answer-keyword\">thuế</span>, <span class=\"answer-keyword\">phí và lệ phí</span>, từ các khoản viện trợ có hoàn lại."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\"><span class=\"answer-keyword\">thuế</span>, sở hữu tài sản</span>, <span class=\"answer-keyword\">phí và lệ phí</span>.<div class=\"note\">Thu thường xuyên là các khoản thu mang tính ổn định, lặp lại như thuế, phí, lệ phí và thu từ sở hữu tài sản. Trái phiếu, viện trợ không phải thu thường xuyên.</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Cấu trúc"
+    ],
     "question": "Cấu thành đầy đủ của <span class=\"keyword\">vốn lưu động</span> là",
     "options": [
       "<span class=\"answer-keyword\">vốn bằng tiền</span>, <span class=\"answer-keyword\">đầu tư tài chính</span> ngắn hạn, <span class=\"answer-keyword\">hàng tồn kho</span>, <span class=\"answer-keyword\">tài sản ngắn hạn</span> khác.",
@@ -931,12 +987,13 @@
       "vốn bằng tiền, đầu tư tài chính ngắn hạn, các khoản thu ngắn hạn, giá trị tài sản cố định."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">vốn bằng tiền</span>, <span class=\"answer-keyword\">đầu tư tài chính</span> ngắn hạn, <span class=\"answer-keyword\">hàng tồn kho</span>, <span class=\"answer-keyword\">tài sản ngắn hạn</span> khác.<div class=\"note\">Vốn lưu động biểu hiện bằng tiền của toàn bộ tài sản ngắn hạn, bao gồm: tiền, đầu tư ngắn hạn, các khoản phải thu, hàng tồn kho và TS ngắn hạn khác.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Chi phí sản xuất</span> kinh doanh của doanh nghiệp là",
     "options": [
       "<span class=\"answer-keyword\">biểu hiện bằng tiền</span> của hao phí về các yếu tố có liên quan và <span class=\"answer-keyword\">phục vụ cho hoạt động</span> kinh doanh trong 1 khoảng thời gian nhất định.",
@@ -945,12 +1002,13 @@
       "biểu hiện bằng tiền của hao phí về các yếu tố có liên quan và không phục vụ cho hoạt động kinh doanh trong 1 khoảng thời gian nhất định."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">biểu hiện bằng tiền</span> của hao phí về các yếu tố có liên quan và <span class=\"answer-keyword\">phục vụ cho hoạt động</span> kinh doanh trong 1 khoảng thời gian nhất định.<div class=\"note\">Chi phí luôn được đo lường dưới hình thái tiền tệ (biểu hiện bằng tiền) phản ánh những hao phí nguồn lực để phục vụ sản xuất kinh doanh.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Phân luồng"
+    ],
     "question": "Để lập <span class=\"keyword\">quỹ dự phòng bắt buộc</span>, doanh nghiệp phải lấy từ nguồn nào sau đây?",
     "options": [
       "<span class=\"answer-keyword\">Lợi nhuận ròng</span>",
@@ -959,12 +1017,13 @@
       "Vốn chủ sở hữu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lợi nhuận ròng</span><div class=\"note\">Các quỹ của doanh nghiệp (như quỹ dự phòng, quỹ khen thưởng...) đều được trích lập từ phần <span class=\"answer-keyword\">lợi nhuận</span> ròng (lợi nhuận sau <span class=\"answer-keyword\">thuế</span>).</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Một <span class=\"keyword\">đặc điểm</span> của vốn cố định",
     "options": [
       "Vốn cố định bị tiêu dùng hoàn toàn trong việc chế tạo ra sản phẩm.",
@@ -973,12 +1032,13 @@
       "Vốn cố định được thu hồi một lần toàn bộ sau khi bán hàng đi thu tiền về và lúc đó kết thúc vòng tuần hoàn của vốn."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Vốn cố định được <span class=\"answer-keyword\">thu hồi dần</span> từng phần tương ứng với phần <span class=\"answer-keyword\">hao mòn</span> của tài sản cố định, đến khi TSCĐ hết <span class=\"answer-keyword\">thời gian sử dụng</span>, giá trị của nó được thu hồi về đủ thì vốn cố định mới hoàn thành một vòng luân chuyển.<div class=\"note\">Vốn cố định luân chuyển giá trị của nó dần dần từng phần vào giá trị sản phẩm tương ứng với phần khấu hao của TSCĐ.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Cấu trúc"
+    ],
     "question": "Nhân tố <span class=\"keyword\">cấu thành vốn cố định</span> là",
     "options": [
       "Tài sản ngằn hạn.",
@@ -987,13 +1047,13 @@
       "<span class=\"answer-keyword\">Đầu tư <span class=\"answer-keyword\">tài chính</span> dài hạn</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đầu tư <span class=\"answer-keyword\">tài chính</span> dài hạn</span>.<div class=\"note\">Vốn cố định bao gồm giá trị còn lại của TSCĐ, chi phí xây dựng cơ bản dở dang, <span class=\"answer-keyword\">tài sản thế chấp</span> dài hạn và đầu tư tài chính dài hạn.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Cấu trúc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Vốn lưu động</span> của doanh nghiệp theo nguyên lý chung có thể được hiểu là",
     "options": [
       "giá trị của tài sản lưu động, bằng phát minh sáng chế và các loại chứng khoán Nhà nước khác.",
@@ -1002,12 +1062,13 @@
       "giá trị của <span class=\"answer-keyword\">toàn bộ</span> tài sản lưu động của doanh nghiệp đó."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>giá trị của <span class=\"answer-keyword\">toàn bộ</span> tài sản lưu động của doanh nghiệp đó.<div class=\"note\">Theo nguyên lý chung, vốn lưu động là số tiền ứng trước về tài sản lưu động và tài sản lưu thông, biểu hiện giá trị của toàn bộ TS ngắn hạn.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Phân luồng"
+    ],
     "question": "Trong các chủ thể sau thì chủ thế nào là chủ thể có <span class=\"keyword\">quyền sử dụng</span> các nguồn lực tài chính?",
     "options": [
       "Ngân hàng cho vay vốn",
@@ -1016,12 +1077,13 @@
       "Cá nhân đầu tư vào doanh nghiệp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bố cho con tiền</span> đóng học phí<div class=\"note\">Theo đáp án chuẩn của trường, hành vi chi tiền đóng học phí cho con cái được coi là việc trực tiếp thực hiện quyền sử dụng nguồn lực tài chính cá nhân.</div>",
-    "tags": [
-      "Nhập môn tài chính",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Bản chất</span> của <span class=\"keyword\">tài chính doanh nghiệp</span> là hệ thống những mối quan hệ nào dưới hình thái giá trị phát sinh trong quá trình hình thành, phân phối và <span class=\"keyword\">sử dụng</span> các quỹ tiền tệ của doanh nghiệp nhằm phục vụ cho các hoạt động của doanh nghiệp và góp phần đạt được mục tiêu của doanh nghiệp?",
     "options": [
       "Quan hệ xã hội",
@@ -1030,12 +1092,13 @@
       "Quan hệ mật thiết"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quan hệ kinh tế</span><div class=\"note\">Bản chất của <span class=\"answer-keyword\">tài chính</span> nói chung và tài chính doanh nghiệp nói riêng đều là hệ thống các <span class=\"answer-keyword\">quan hệ kinh tế</span> phát sinh trong <span class=\"answer-keyword\">phân phối</span> các quỹ tiền tệ.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Nguồn vốn quan trọng nhất</span> đáp ứng nhu cầu đầu tư phát triển và hiện đại hóa các <span class=\"keyword\">doanh nghiệp Việt Nam</span> là",
     "options": [
       "Nguồn vốn sẵn có trong các tầng lớp dân cư.",
@@ -1044,12 +1107,13 @@
       "Chủ doanh nghiệp bỏ thêm vốn vào sản xuất kinh doanh."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nguồn vốn sẵn có</span> trong các tầng lớp dân cư.<div class=\"note\">Theo giáo trình, nguồn vốn nhàn rỗi trong dân cư mới là nền tảng cốt lõi, ổn định và dồi dào nhất để đáp ứng nhu cầu đầu tư phát triển và hiện đại hóa doanh nghiệp tại Việt Nam.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Sự khác nhau căn bản</span> của <span class=\"keyword\">vốn lưu động</span> và vốn cố định là",
     "options": [
       "quy mô và hình thức tồn tại.",
@@ -1058,12 +1122,13 @@
       "<span class=\"answer-keyword\">đặc điểm luân chuyển</span>, <span class=\"answer-keyword\">hình thức tồn tại</span>, <span class=\"answer-keyword\">thời gian sử dụng</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">đặc điểm luân chuyển</span>, <span class=\"answer-keyword\">vai trò</span> và <span class=\"answer-keyword\">hình thức tồn tại</span>.<div class=\"note\">Ngoài đặc điểm luân chuyển và hình thức tồn tại, vai trò của vốn lưu động (tham gia 1 chu kỳ) và vốn cố định (tham gia nhiều chu kỳ) là điểm khác biệt căn bản nhất.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Nền tảng"
+    ],
     "question": "Sự ra đời và phát triển của tài chính bắt nguồn từ hai <span class=\"keyword\">điều kiện tiên quyết</span> nào?",
     "options": [
       "Nền kinh tế tự nhiên và sự ra đời của Nhà nước",
@@ -1072,13 +1137,13 @@
       "Nền kinh tế kế hoạch hóa và pháp luật kinh tế"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nền kinh tế hàng hóa</span> - tiền tệ và <span class=\"answer-keyword\">sự ra đời của Nhà nước</span>.<div class=\"note\">Theo nội dung bài học, nền kinh tế hàng hóa - tiền tệ tạo cơ sở trao đổi giá trị (tiền đề), kết hợp quyền lực của Nhà nước để hình thành quỹ tiền tệ tập trung (ngân sách).</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Nhập môn tài chính",
       "Nền tảng"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Xét về nội dung <span class=\"keyword\">bên trong</span>, <span class=\"keyword\">bản chất</span> của tài chính là gì?",
     "options": [
       "Là hiện tượng thu vào và chi ra bằng tiền của các chủ thể",
@@ -1087,12 +1152,13 @@
       "Là <span class=\"answer-keyword\">công cụ quản lý</span> ngân sách của bộ máy nhà nước"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Là các <span class=\"answer-keyword\">quan hệ kinh tế</span> nảy sinh trong <span class=\"answer-keyword\">phân phối</span> của cải xã hội dưới hình thức giá trị.<div class=\"note\">Hình thức biểu hiện bên ngoài là sự thu chi tiền tệ, nhưng đi sâu vào bản chất (nội dung bên trong) chính là các quan hệ kinh tế diễn ra trong quá trình phân phối của cải.</div>",
-    "tags": [
-      "Nhập môn tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nét <span class=\"keyword\">đặc trưng cơ bản nhất</span> để nhận diện <span class=\"keyword\">chức năng phân phối</span> của tài chính là gì?",
     "options": [
       "Diễn ra chủ yếu dưới hình thức hiện vật",
@@ -1101,12 +1167,13 @@
       "Chỉ thực hiện sự điều tiết đối với ngân sách nhà nước"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Sự <span class=\"answer-keyword\"><span class=\"answer-keyword\">phân phối</span> lại</span> một cách <span class=\"answer-keyword\">thường xuyên, liên tục</span>.<div class=\"note\">Chức năng phân phối của <span class=\"answer-keyword\">tài chính</span> chỉ diễn ra dưới hình thức giá trị. Đặc trưng nổi bật của nó là quá trình phân phối diễn ra thường xuyên, liên tục và bao gồm cả phân phối lại.</div>",
-    "tags": [
-      "Nhập môn tài chính",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Mục tiêu tài chính cốt lõi</span> của khâu Tài chính doanh nghiệp là gì?",
     "options": [
       "Thỏa mãn tối đa nhu cầu tiêu dùng hiện tại",
@@ -1115,12 +1182,13 @@
       "<span class=\"answer-keyword\">Tối đa hóa</span> khả năng <span class=\"answer-keyword\">sinh lợi</span> (tạo ra <span class=\"answer-keyword\">lợi nhuận</span>)"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tối đa hóa</span> khả năng <span class=\"answer-keyword\">sinh lợi</span> (tạo ra <span class=\"answer-keyword\">lợi nhuận</span>).<div class=\"note\">Mọi hoạt động tài chính doanh nghiệp từ huy động đến sử dụng vốn đều hướng tới mục đích cuối cùng là lợi nhuận. Hộ gia đình thì nhắm vào tiêu dùng, còn Nhà nước nhắm vào vĩ mô.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Trong <span class=\"keyword\">kênh dẫn vốn gián tiếp</span>, sự luân chuyển vốn diễn ra với <span class=\"keyword\">đặc điểm</span> nổi bật nào?",
     "options": [
       "Thông qua <span class=\"answer-keyword\">trung gian</span> tài chính và các bên <span class=\"answer-keyword\">không liên hệ trực tiếp</span> với nhau",
@@ -1129,12 +1197,13 @@
       "Người cho vay và người đi vay trực tiếp đàm phán lãi suất"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Thông qua <span class=\"answer-keyword\">trung gian</span> tài chính và các bên <span class=\"answer-keyword\">không liên hệ trực tiếp</span> với nhau.<div class=\"note\">Trái với kênh trực tiếp, kênh gián tiếp huy động vốn nhàn rỗi tập trung qua các trung gian (ngân hàng, quỹ bảo hiểm) để cho vay lại, nên người thừa vốn và thiếu vốn không trực tiếp gặp nhau.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Theo quan điểm chính sách đối với ngân sách nhà nước, <span class=\"keyword\">biện pháp xử lý</span> khi <span class=\"keyword\">thiếu hụt ngân sách</span> là gì?",
     "options": [
       "Vay trực tiếp từ ngân hàng trung ương vô thời hạn",
@@ -1143,13 +1212,13 @@
       "Tăng cường vay nợ nước ngoài để duy trì chi tiêu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tiến tới <span class=\"answer-keyword\">cân bằng thu chi</span> và <span class=\"answer-keyword\">chấm dứt vay</span> trực tiếp từ ngân hàng trung ương.<div class=\"note\">Để kiểm soát lạm phát, chính sách tài chính quốc gia bắt buộc phải chấm dứt việc nhà nước bù đắp thâm hụt bằng cách vay trực tiếp từ ngân hàng trung ương dưới mọi hình thức.</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Logic & Nguyên tắc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Nền tảng"
+    ],
     "question": "Hoạt động <span class=\"keyword\">thu chi</span> của Ngân sách Nhà nước được thực hiện chủ yếu theo <span class=\"keyword\">nguyên tắc nào</span> sau đây?",
     "options": [
       "Hoàn trả trực tiếp cho người nộp <span class=\"answer-keyword\">thuế</span>",
@@ -1158,12 +1227,13 @@
       "Hoàn trả gián tiếp thông qua <span class=\"answer-keyword\">lãi suất</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Không hoàn trả trực tiếp</span> là chủ yếu<div class=\"note\">Ngân sách Nhà nước là quỹ tiền tệ tập trung, thực hiện thu chi vì mục đích chung của xã hội, nguyên tắc đặc trưng là không hoàn trả trực tiếp (ví dụ thu <span class=\"answer-keyword\">thuế</span> dùng để xây điện, đường, trường, trạm).</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Cấu trúc"
+    ],
     "question": "Trong các khoản thu Ngân sách Nhà nước, nhóm nào mang tính chất <span class=\"keyword\">bắt buộc</span> và chiếm <span class=\"keyword\">tỷ trọng lớn nhất</span> (hơn 80%)?",
     "options": [
       "Thu từ hoạt động kinh tế của Nhà nước",
@@ -1172,12 +1242,13 @@
       "Thu từ hoạt động sự nghiệp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thu <span class=\"answer-keyword\">thuế</span>, phí, lệ phí</span><div class=\"note\">Nhóm thu thường xuyên (thuế, phí, lệ phí) mang tính chất bắt buộc và là nguồn thu chủ lực, chiếm trên 80% tổng thu Ngân sách Nhà nước.</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Phân luồng"
+    ],
     "question": "Việc phân loại chi Ngân sách Nhà nước thành chi <span class=\"keyword\">tích lũy và chi <span class=\"keyword\">tiêu dùng</span></span> được căn cứ dựa trên yếu tố nào?",
     "options": [
       "<span class=\"answer-keyword\">Mục đích chi tiêu</span>",
@@ -1186,12 +1257,13 @@
       "Chủ thể thực hiện chi"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mục đích chi tiêu</span><div class=\"note\">Căn cứ vào mục đích chi tiêu, chi NSNN được chia thành hai nhóm chính là chi tích lũy (đầu tư <span class=\"answer-keyword\">phát triển</span>) và chi tiêu dùng (chi thường xuyên).</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Về mặt xã hội</span>, Ngân sách Nhà nước thể hiện <span class=\"keyword\">vai trò điều tiết</span> vấn đề nào sau đây?",
     "options": [
       "Điều tiết <span class=\"answer-keyword\">thu nhập</span> giữa các tầng lớp <span class=\"answer-keyword\">dân cư</span>",
@@ -1200,12 +1272,13 @@
       "Định hướng cơ cấu kinh tế vĩ mô"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Điều tiết <span class=\"answer-keyword\">thu nhập</span> giữa các tầng lớp <span class=\"answer-keyword\">dân cư</span><div class=\"note\">Vai trò về mặt xã hội của NSNN là điều tiết thu nhập giữa các tầng lớp dân cư, trong khi bình ổn giá cả thuộc vai trò thị trường, kích thích sản xuất thuộc vai trò kinh tế.</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Tình trạng <span class=\"keyword\">bội chi cơ cấu</span> của Ngân sách Nhà nước xuất phát từ nguyên nhân cốt lõi nào?",
     "options": [
       "Sự thay đổi chu kỳ kinh tế",
@@ -1214,12 +1287,13 @@
       "Khủng hoảng <span class=\"answer-keyword\">tài chính</span> toàn cầu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Sự <span class=\"answer-keyword\">thay đổi chính sách</span> thu - chi của Nhà nước<div class=\"note\">Bội chi NSNN chia làm hai loại: Bội chi chu kỳ (do thay đổi chu kỳ nền kinh tế) và bội chi cơ cấu (do thay đổi chủ quan trong chính sách thu - chi của Nhà nước).</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Ngân sách Nhà nước",
+      "Hệ thống"
+    ],
     "question": "Trong hệ thống Ngân sách Nhà nước Việt Nam, ngân sách <span class=\"keyword\">Trung ương đóng vai trò</span> gì đối với ngân sách địa phương?",
     "options": [
       "Giữ vai trò <span class=\"answer-keyword\">chủ đạo</span>, <span class=\"answer-keyword\">chi phối</span> và <span class=\"answer-keyword\">trợ cấp</span> cho cấp dưới",
@@ -1228,13 +1302,13 @@
       "Chịu sự <span class=\"answer-keyword\">chi phối</span> ngược từ ngân sách địa phương"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Giữ vai trò <span class=\"answer-keyword\">chủ đạo</span>, <span class=\"answer-keyword\">chi phối</span> và <span class=\"answer-keyword\">trợ cấp</span> cho cấp dưới<div class=\"note\">Theo nguyên tắc tập trung, Ngân sách Trung ương giữ vai trò chủ đạo, nắm nguồn thu lớn, chi phối cấp dưới và trợ cấp để đảm bảo cân đối cho ngân sách cấp dưới.</div>",
-    "tags": [
-      "Ngân sách Nhà nước",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Đặc điểm nổi bật nhất <span class=\"keyword\">phân biệt</span> <span class=\"keyword\">vốn cố định và <span class=\"keyword\">vốn lưu động</span></span> về <span class=\"keyword\">phương thức chuyển giá trị</span> vào sản phẩm là gì?",
     "options": [
       "<span class=\"answer-keyword\">Dần từng phần</span> (vốn cố định) và <span class=\"answer-keyword\">một lần toàn bộ</span> (vốn lưu động)",
@@ -1243,12 +1317,13 @@
       "Chuyển qua doanh thu (vốn cố định) và chuyển qua lợi nhuận (vốn lưu động)"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dần từng phần</span> (vốn cố định) và <span class=\"answer-keyword\">một lần toàn bộ</span> (vốn lưu động) <div class=\"note\">Vốn cố định chuyển giá trị dần từng phần qua khấu hao sau nhiều chu kỳ, còn vốn lưu động chuyển toàn bộ 1 lần vào giá thành sản phẩm mới tạo ra.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Rủi ro"
+    ],
     "question": "Đâu là <span class=\"keyword\">hạn chế lớn nhất</span> của nguồn <span class=\"keyword\">vốn chủ sở hữu</span> khi doanh nghiệp muốn thực hiện các dự án quy mô lớn?",
     "options": [
       "Tốn kém nhiều thời gian và chi phí phát hành",
@@ -1257,12 +1332,13 @@
       "Bị kiểm soát gắt gao bởi ngân hàng và tổ chức tín dụng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giới hạn quy mô</span>, <span class=\"answer-keyword\">khó đáp ứng</span> đủ nhu cầu vốn <div class=\"note\">Vốn chủ sở hữu ban đầu thường bị hạn chế về quy mô, khó đáp ứng tức thời cho các dự án đầu tư rộng lớn, nên mới cần huy động thêm nợ phải trả.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Việc <span class=\"keyword\">duy trì sức mua</span> của vốn ở thời điểm hiện tại so với lúc mới đầu tư là mục đích của biện pháp nào?",
     "options": [
       "Bảo toàn vốn cố định về mặt hiện vật",
@@ -1271,12 +1347,13 @@
       "Hạ giá thành sản phẩm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Bảo toàn vốn cố định về <span class=\"answer-keyword\">mặt giá trị</span> <div class=\"note\">Bảo toàn giá trị là phải duy trì được sức mua của vốn. Ngược lại, bảo toàn hiện vật là duy trì năng lực sản xuất ban đầu của tài sản.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Phân luồng"
+    ],
     "question": "Khoản tiền thu được từ việc <span class=\"keyword\">nhượng bán vật tư ứ đọng</span> được xếp vào nhóm doanh thu nào?",
     "options": [
       "Doanh thu từ hoạt động kinh doanh",
@@ -1285,12 +1362,13 @@
       "Doanh thu liên doanh liên kết"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Doanh thu bất thường</span> <div class=\"note\">Những khoản thu không mang tính chất thường xuyên như nhượng bán tài sản cố định, vật tư ứ đọng, nợ vắng chủ... thuộc nhóm doanh thu bất thường.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Yếu tố nào từ các khoản <span class=\"keyword\">nợ phải trả</span> tạo thành <span class=\"keyword\">đòn bẩy</span> buộc doanh nghiệp <span class=\"keyword\">sử dụng</span> vốn tiết kiệm và hiệu quả nhất?",
     "options": [
       "Sự can thiệp quản lý từ các chủ nợ",
@@ -1299,13 +1377,13 @@
       "Nguy cơ bị thu hồi vốn bất cứ lúc nào"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Áp lực trả lãi định kỳ</span> <div class=\"note\">Chính vì nợ phải trả luôn kèm theo chi phí lãi vay, người sử dụng vốn chịu áp lực phải tính toán tối ưu, đầu tư hiệu quả để có lãi bù đắp.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Logic & Nguyên tắc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Biểu hiện bằng tiền</span> của toàn bộ tài sản hữu hình và vô hình được đầu tư vào kinh doanh nhằm mục đích <span class=\"keyword\">sinh lời</span> được gọi là gì?",
     "options": [
       "Doanh thu",
@@ -1314,12 +1392,13 @@
       "<span class=\"answer-keyword\">Vốn kinh doanh</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Vốn kinh doanh</span> <div class=\"note\">Theo khái niệm, vốn kinh doanh là <span class=\"answer-keyword\">biểu hiện bằng tiền</span> của toàn bộ tài sản hữu hình và vô hình được đầu tư vào quá trình kinh doanh để sinh lời.</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Nền tảng"
+    ],
     "question": "Công cụ giao dịch trên <span class=\"keyword\">thị trường tiền tệ</span> thường có <span class=\"keyword\">kỳ hạn tối đa</span> là bao lâu?",
     "options": [
       "<span class=\"answer-keyword\">Dưới 1 năm</span>",
@@ -1328,12 +1407,13 @@
       "Vô thời hạn"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dưới 1 năm</span><div class=\"note\">Thị trường tiền tệ là nơi giao dịch các công cụ <span class=\"answer-keyword\">tài chính</span> ngắn hạn (thông thường là dưới 1 năm) có tính thanh khoản cao.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Cấu trúc"
+    ],
     "question": "Đâu là <span class=\"keyword\">công cụ chủ yếu</span> được <span class=\"keyword\">sử dụng</span> trên <span class=\"keyword\">thị trường vốn</span>?",
     "options": [
       "<span class=\"answer-keyword\">Cổ phiếu và trái phiếu</span>",
@@ -1342,12 +1422,13 @@
       "Chứng chỉ tiền gửi"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cổ phiếu và trái phiếu</span><div class=\"note\">Thị trường vốn chủ yếu sử dụng các công cụ trung và dài hạn như cổ phiếu và trái phiếu để huy động vốn.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Quyền nào sau đây <span class=\"keyword\">KHÔNG <span class=\"keyword\">thuộc</span> về</span> cổ đông nắm giữ <span class=\"keyword\">cổ phiếu thường</span>?",
     "options": [
       "<span class=\"answer-keyword\">Nhận lợi tức cố định</span>",
@@ -1356,12 +1437,13 @@
       "Nhận tài sản còn lại sau khi giải thể"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhận lợi tức cố định</span><div class=\"note\">Cổ phiếu thường nhận cổ tức phụ thuộc vào kết quả kinh doanh, chỉ có cổ phiếu ưu đãi hoặc trái phiếu mới nhận lợi tức cố định.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Thị trường Tài chính",
       "Logic & Nguyên tắc"
-    ]
-  },
-  {
+    ],
     "question": "Hoạt động chủ yếu của <span class=\"keyword\">thị trường chứng khoán thứ cấp</span> là gì?",
     "options": [
       "<span class=\"answer-keyword\">Mua đi bán lại</span> chứng khoán đã phát hành",
@@ -1370,12 +1452,13 @@
       "Đấu giá cổ phần hóa doanh nghiệp nhà nước"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mua đi bán lại</span> chứng khoán đã phát hành<div class=\"note\">Thị trường thứ cấp là nơi lưu thông, mua đi bán lại các chứng khoán đã được phát hành ở thị trường sơ cấp, làm thay đổi quyền sở hữu.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Đối tượng</span> phân phối của <span class=\"keyword\">tài chính</span> là",
     "options": [
       "chứng khoán.",
@@ -1384,13 +1467,13 @@
       "<span class=\"answer-keyword\">của cải xã hội</span> dưới hình thức <span class=\"answer-keyword\">giá trị</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">của cải xã hội</span> dưới hình thức <span class=\"answer-keyword\">giá trị</span>.",
-    "tags": [
-      "Nhập môn tài chính",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Công cụ</span> tài chính nào dưới đây có thể <span class=\"keyword\">đem chiết khấu</span>?",
     "options": [
       "<span class=\"answer-keyword\">Thương phiếu</span>",
@@ -1399,12 +1482,13 @@
       "Tín phiếu kho bạc"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thương phiếu</span>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Thị trường vốn</span> trên thực tế được hiểu là",
     "options": [
       "thị trường chứng khoán.",
@@ -1413,12 +1497,13 @@
       "thị trường tín dụng trung, dài hạn và thị trường chứng khoán."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>nơi mua và bán các giấy tờ có giá với <span class=\"answer-keyword\">thời hạn trên một năm</span>.",
-    "tags": [
-      "Thị trường Tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Sức mua</span> của <span class=\"keyword\">tiền</span> là",
     "options": [
       "giá trị của một hàng hóa nào đó mà nó có thể trao đổi.",
@@ -1427,12 +1512,13 @@
       "khả năng <span class=\"answer-keyword\">đổi được</span> nhiều hay ít <span class=\"answer-keyword\">hàng hóa khác</span> trong trao đổi."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>khả năng <span class=\"answer-keyword\">đổi được</span> nhiều hay ít <span class=\"answer-keyword\">hàng hóa khác</span> trong trao đổi.",
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Cấu trúc"
+    ],
     "question": "Tiền tệ thực hiện <span class=\"keyword\">chức năng</span> gì khi đóng vai trò <span class=\"keyword\">môi giới</span> trong <span class=\"keyword\">trao đổi hàng hóa</span> và tiến hành thanh toán?",
     "options": [
       "Chức năng phương tiện tích lũy giá trị",
@@ -1441,12 +1527,13 @@
       "Chức năng thước đo giá trị"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chức năng <span class=\"answer-keyword\">phương tiện trao đổi</span> và thanh toán",
-    "tags": [
-      "Tiền tệ",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic"
+    ],
     "question": "Khi nhiều người <span class=\"keyword\">muốn cho vay</span> vốn trong khi chỉ có ít người <span class=\"keyword\">muốn đi vay</span> thì <span class=\"keyword\">lãi suất</span> sẽ",
     "options": [
       "<span class=\"answer-keyword\">Giảm</span>.",
@@ -1455,13 +1542,13 @@
       "Không bị ảnh hưởng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>.",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Lãi suất</span> <span class=\"keyword\">tiền gửi</span> ngân hàng là",
     "options": [
       "lãi suất áp dụng khi ngân hàng cho khách hàng vay dưới hình thức chiết khấu thương phiếu hoặc giấy tờ có giá khác chưa đến hạn thanh toán của khách hàng.",
@@ -1470,12 +1557,13 @@
       "lãi suất áp dụng khi ngân hàng trung ương cho các ngân hàng trung gian vay dưới hình thức chiết khấu lại thương phiếu hoặc giấy tờ có giá ngắn hạn chưa đến hạn thanh toán."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">lãi suất ngân hàng trả</span> cho các khoản tiền gửi vào ngân hàng.",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Rủi ro"
+    ],
     "question": "Để <span class=\"keyword\">hạn chế nợ xấu</span>, các ngân hàng thương mại cần phải",
     "options": [
       "cho vay càng nhiều càng tốt.",
@@ -1484,12 +1572,13 @@
       "không ngừng đổi mới công nghệ và đa dạng hóa sản phẩm dịch vụ nhằm tăng cường khả năng tiếp cận, gần gũi và hỗ trợ khách hàng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tuân thủ</span> các nguyên tắc và quy trình tín dụng, ngoài ra phải đặc biệt chú trọng vào <span class=\"answer-keyword\">tài sản thế chấp</span>.",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Tài khoản tiền gửi</span> thanh toán của khách hàng mở tại ngân hàng thương mại thuộc",
     "options": [
       "<span class=\"answer-keyword\">nguồn vốn</span> của ngân hàng thương mại.",
@@ -1498,12 +1587,13 @@
       "không thuộc đối tượng theo dõi của ngân hàng thương mại."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">nguồn vốn</span> của ngân hàng thương mại.",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Chỉ tiêu</span> nào thường được dùng nhất để phản ánh <span class=\"keyword\">mức độ lạm phát</span> của nền kinh tế?",
     "options": [
       "Tốc độ tăng của chỉ số PPI",
@@ -1512,12 +1602,13 @@
       "Tốc độ tăng của <span class=\"answer-keyword\">chỉ số CPI</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tốc độ tăng của <span class=\"answer-keyword\">chỉ số CPI</span>",
-    "tags": [
-      "Lạm phát",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Lạm phát</span> sẽ tác động <span class=\"keyword\">xấu</span> đến",
     "options": [
       "<span class=\"answer-keyword\">thu nhập cố định</span> của những người làm công.",
@@ -1526,12 +1617,13 @@
       "thu nhập của các ngân hàng thương mại và các tổ chức tín dụng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">thu nhập cố định</span> của những người làm công.",
-    "tags": [
-      "Lạm phát",
-      "Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Cán cân thanh toán</span> quốc tế của một nước có thực sự là <span class=\"keyword\">cân bằng</span> hay không?",
     "options": [
       "<span class=\"answer-keyword\">Có</span>",
@@ -1540,13 +1632,13 @@
       "Cân bằng chỉ là ngẫu nhiên tạm thời"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Có</span>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Logic"
+    ],
     "question": "<span class=\"keyword\">Phá giá tiền tệ</span> có tác động",
     "options": [
       "<span class=\"answer-keyword\">đẩy mạnh xuất khẩu</span> hànghóa.",
@@ -1555,12 +1647,13 @@
       "tỷ giá hối đoái trở nên ổn định hơn."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">đẩy mạnh xuất khẩu</span> hànghóa.",
-    "tags": [
-      "Tài chính quốc tế",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Logic"
+    ],
     "question": "Căn cứ được sử dụng để <span class=\"keyword\">phân biệt</span> <span class=\"keyword\">thị trường vốn</span> và <span class=\"keyword\">thị trường tiền tệ</span> là",
     "options": [
       "Công cụ tài chính được sử dụng và lãi suất.",
@@ -1569,12 +1662,13 @@
       "Thời hạn chuyển giao vốn và mức độ rủi ro."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thời hạn</span> chuyển giao vốn.",
-    "tags": [
-      "Thị trường Tài chính",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Nền tảng"
+    ],
     "question": "Ở Việt Nam, thị trường <span class=\"keyword\">OTC</span> là",
     "options": [
       "sở giao dịch thứ hai trong các nước có thị trường chứng khoán phát triển.",
@@ -1583,12 +1677,13 @@
       "thị trường giao dịch các loại cổ phiếu của các doanh nghiệp vừa và nhỏ."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>thị trường <span class=\"answer-keyword\">tự doanh</span> của các <span class=\"answer-keyword\">công ty chứng khoán</span> thành viên.",
-    "tags": [
-      "Thị trường Tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Logic"
+    ],
     "question": "Sự phát triển của <span class=\"keyword\">thẻ thanh toán</span> có <span class=\"keyword\">tác dụng</span> gì?",
     "options": [
       "Giảm tỷ lệ nắm giữ tiền mặt xuống; giảm tốc độ lưu thông tiền tệ xuống.",
@@ -1597,12 +1692,13 @@
       "<span class=\"answer-keyword\">Giảm</span> tỷ lệ nắm giữ <span class=\"answer-keyword\">tiền mặt</span> xuống; <span class=\"answer-keyword\">tăng</span> tốc độ <span class=\"answer-keyword\">lưu thông</span> tiền tệ lên."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span> tỷ lệ nắm giữ <span class=\"answer-keyword\">tiền mặt</span> xuống; <span class=\"answer-keyword\">tăng</span> tốc độ <span class=\"answer-keyword\">lưu thông</span> tiền tệ lên.",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Theo <span class=\"keyword\">J. M. Keynes</span>, <span class=\"keyword\">cầu tiền tệ</span> phụ thuộc vào những nhân tố nào?",
     "options": [
       "Sự thay đổi trong chính sách kinh tế vĩ mô của chính phủ và thu nhập của công chúng.",
@@ -1611,12 +1707,13 @@
       "Thu nhập, lãi suất, sự ưa chuộng hàng ngoại nhập và mức độ an toàn xã hội."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thu nhập</span>, <span class=\"answer-keyword\">mức giá</span>, <span class=\"answer-keyword\">lãi suất</span> và các yếu tố xã hội của nền kinh tế.",
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Logic"
+    ],
     "question": "Tại sao ngày nay người ta <span class=\"keyword\">không dùng</span> <span class=\"keyword\">hàng hóa phi kim loại</span> để làm tiền?",
     "options": [
       "Khó vận chuyển, <span class=\"answer-keyword\">khó cất trữ</span>, <span class=\"answer-keyword\">khó chia nhỏ</span>",
@@ -1625,13 +1722,13 @@
       "Dễ bị hư hỏng trong quá trình vận chuyển"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Khó vận chuyển, <span class=\"answer-keyword\">khó cất trữ</span>, <span class=\"answer-keyword\">khó chia nhỏ</span>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Tiền tệ",
       "Logic"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Thông thường sự <span class=\"keyword\">tăng</span> lên trong <span class=\"keyword\">cầu tiền tệ</span> dẫn đến sự <span class=\"keyword\">tăng</span> lên <span class=\"keyword\">cùng tốc độ</span> của <span class=\"keyword\">cung tiền tệ</span> bởi vì",
     "options": [
       "Cung và cầu tiền tệ luôn biến động cùng chiều với nhau và ngược chiều với lãi suất.",
@@ -1640,12 +1737,13 @@
       "Cung và cầu tiền tệ luôn biến động ngược chiều với nhau và ngược chiều với lãi suất."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lãi suất</span> <span class=\"answer-keyword\">phụ thuộc</span> vào cung và cầu tiền tệ.",
-    "tags": [
-      "Tiền tệ",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Nền tảng"
+    ],
     "question": "Trong <span class=\"keyword\">hoạt động kinh doanh</span> tiền tệ của <span class=\"keyword\">ngân hàng thương mại</span>, người ta ấn định các loại <span class=\"keyword\">lãi suất</span> sau:",
     "options": [
       "Lãi suất huy động, lãi suất cơ bản, lãi suất cho vay.",
@@ -1654,12 +1752,13 @@
       "Lãi suất cơ bản, lãi suất chiết khấu, lãi suất cho vay."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Lãi suất <span class=\"answer-keyword\">huy động</span>, lãi suất <span class=\"answer-keyword\">chiết khấu</span>, lãi suất <span class=\"answer-keyword\">cho vay</span>.",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic"
+    ],
     "question": "Trong các nhóm nguyên nhân dẫn đến <span class=\"keyword\">rủi ro tín dụng</span> thì nhóm nguyên nhân nào được coi là <span class=\"keyword\">quan trọng nhất</span>?",
     "options": [
       "Nhóm nguyên nhân thuộc về khách hàng",
@@ -1668,12 +1767,13 @@
       "Nhóm nguyên nhân thuộc về chính phủ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Nhóm nguyên nhân <span class=\"answer-keyword\">chủ quan</span> thuộc về <span class=\"answer-keyword\">bản thân ngân hàng</span>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Logic"
+    ],
     "question": "Phí tổn và lợi ích của chính sách <span class=\"keyword\">quá lớn không để vỡ nợ</span> là gì?",
     "options": [
       "Bộ máy cồng kềnh kém hiệu quả nhưng tiềm lực tài chính mạnh.",
@@ -1682,12 +1782,13 @@
       "<span class=\"answer-keyword\">Chi phí đầu vào</span> lớn nhưng hoạt động <span class=\"answer-keyword\">kinh doanh ổn định</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chi phí đầu vào</span> lớn nhưng hoạt động <span class=\"answer-keyword\">kinh doanh ổn định</span>.",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic"
+    ],
     "question": "Nếu <span class=\"keyword\">mức giá</span> <span class=\"keyword\">tăng gấp đôi</span>",
     "options": [
       "Lượng cầu tiền giảm một nửa",
@@ -1696,13 +1797,13 @@
       "Cung tiền bị cắt giảm một nửa"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giá trị</span> của tiền bị <span class=\"answer-keyword\">cắt giảm một nửa</span>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Lạm phát",
       "Logic"
     ],
-    "weight": "high"
-  },
-  {
     "question": "Trong <span class=\"keyword\">dài hạn</span>, <span class=\"keyword\">lạm phát</span> có nguyên nhân ở việc",
     "options": [
       "Chính phủ tăng thuế quá cao đến mức làm tăng chi phí của việc tiến hành kinh doanh và do vậy, làm tăng giá cả.",
@@ -1711,12 +1812,13 @@
       "Sự gia tăng giá cả của các yếu tố đầu vào, ví dụ như lao động và dầu mỏ."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chính phủ cho <span class=\"answer-keyword\">in quá nhiều tiền</span>.",
-    "tags": [
-      "Lạm phát",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Phân luồng"
+    ],
     "question": "Khi <span class=\"keyword\">hiệp ước song phương (BTA)</span> được thực hiện, <span class=\"keyword\">tỷ giá</span> giữa Đồng Việt Nam và Đô la Mỹ sẽ biến động như thế nào?",
     "options": [
       "<span class=\"answer-keyword\">Giảm</span>",
@@ -1725,12 +1827,13 @@
       "Không đổi"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Phân luồng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "Ký hiệu đồng tiền được viết bằng <span class=\"keyword\">3 ký tự</span>, những ký tự nào là <span class=\"keyword\">tên đồng tiền</span>?",
     "options": [
       "Hai ký tự cuối",
@@ -1739,12 +1842,13 @@
       "Hai ký tự đầu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Ký tự cuối</span>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Chức năng</span> nào của tiền tệ được các nhà kinh tế học hiện đại quan niệm là <span class=\"keyword\">quan trọng nhất</span>?",
     "options": [
       "<span class=\"answer-keyword\">Phương tiện trao đổi</span>",
@@ -1753,12 +1857,13 @@
       "Phương tiện thanh toán quốc tế"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phương tiện trao đổi</span>",
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Lãi suất chiết khấu</span> là",
     "options": [
       "lãi suất ngân hàng trả cho các khoản tiền gửi vào ngân hàng.",
@@ -1767,13 +1872,13 @@
       "lãi suất áp dụng khi ngân hàng trung ương cho các ngân hàng trung gian vay dưới hình thức chiết khấu lại thương phiếu hoặc giấy tờ có giá ngắn hạn chưa đến hạn thanh toán."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>lãi suất áp dụng khi ngân hàng cho khách hàng vay dưới hình thức <span class=\"answer-keyword\">chiết khấu thương phiếu</span> hoặc giấy tờ có giá khác chưa đến hạn thanh toán của khách hàng",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Nền tảng"
+    ],
     "question": "Ngoài hình thức <span class=\"keyword\">huy động vốn</span> qua tài khoản tiền gửi, ngân hàng thương mại còn có thể huy động vốn bằng <span class=\"keyword\">những hình thức nào khác</span>?",
     "options": [
       "Phát hành tín phiếu, kỳ phiếu và trái phiếu ngân hàng",
@@ -1782,12 +1887,13 @@
       "Phát hành tín phiếu trái phiếu kho bạc"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Phát hành <span class=\"answer-keyword\">chứng chỉ tiền gửi</span>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic"
+    ],
     "question": "Nếu <span class=\"keyword\">lạm phát</span> trong thực tế <span class=\"keyword\">lớn hơn</span> so với mức mà mọi người <span class=\"keyword\">kỳ vọng</span>, thì:",
     "options": [
       "Của cải được tái phân phối từ người đi vay sang người cho vay.",
@@ -1796,12 +1902,13 @@
       "lãi suất thực tế không bị ảnh hưởng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>của cải được <span class=\"answer-keyword\">tái phân phối</span> từ <span class=\"answer-keyword\">người cho vay</span> sang <span class=\"answer-keyword\">người đi vay</span>.",
-    "tags": [
-      "Lạm phát",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "Bản tổng kết <span class=\"keyword\">tất cả các giao dịch kinh tế</span> giữa <span class=\"keyword\">người cư trú</span> và <span class=\"keyword\">người không cư trú</span> được gọi là",
     "options": [
       "cán cân mậu dịch",
@@ -1810,352 +1917,373 @@
       "cán cân vốn"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">cán cân thanh toán quốc tế</span>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Cấu trúc"
+    ],
     "question": "Chủ thể của <span class=\"keyword\">giám đốc tài chính</span> là các",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">chủ thể phân phối</span>.",
     "options": [
       "<span class=\"answer-keyword\">chủ thể phân phối</span>.",
       "cá thể có thu nhập cao.",
       "chủ doanh nghiệp.",
       "ngân hàng."
     ],
-    "tags": [
-      "Nhập môn tài chính",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">chủ thể phân phối</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Phân luồng"
+    ],
     "question": "Một doanh nghiệp hợp tác với một công ty chứng khoán để <span class=\"keyword\">phát hành</span> một đợt trái phiếu <span class=\"keyword\">mới</span> sẽ tham gia vào giao dịch trên thị trường",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">sơ cấp</span> thuộc thị trường <span class=\"answer-keyword\">vốn</span>.",
     "options": [
       "thứ cấp thuộc thị trường tiền tệ.",
       "sơ cấp thuộc thị trường tiền tệ.",
       "<span class=\"answer-keyword\">sơ cấp</span> thuộc thị trường <span class=\"answer-keyword\">vốn</span>.",
       "thứ cấp thuộc thị trường vốn."
     ],
-    "tags": [
-      "Thị trường Tài chính",
-      "Phân luồng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">sơ cấp</span> thuộc thị trường <span class=\"answer-keyword\">vốn</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Rủi ro"
+    ],
     "question": "Công cụ nào sau đây có <span class=\"keyword\">tính lỏng</span> và độ <span class=\"keyword\">an toàn cao nhất</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tín phiếu kho bạc</span>.",
     "options": [
       "Thương phiếu.",
       "Hợp đồng mua lại.",
       "<span class=\"answer-keyword\">Tín phiếu kho bạc</span>.",
       "Chứng chỉ tiền gửi."
     ],
-    "tags": [
-      "Thị trường Tài chính",
-      "Rủi ro"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tín phiếu kho bạc</span>.",
     "weight": "high"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Để một hàng hóa có thể <span class=\"keyword\">trở thành tiền</span>, hàng hóa đó phải",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>được <span class=\"answer-keyword\">chấp nhận rộng rãi</span> làm phương tiện thanh toán.",
     "options": [
       "do Chính phủ sản xuất ra.",
       "được đảm bảo bằng vàng hoặc bạc.",
       "nhỏ, gọn, khó hư hỏng, số lượng phải nhiều trên thị trường.",
       "được <span class=\"answer-keyword\">chấp nhận rộng rãi</span> làm phương tiện thanh toán."
     ],
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>được <span class=\"answer-keyword\">chấp nhận rộng rãi</span> làm phương tiện thanh toán.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Logic"
+    ],
     "question": "Phương thức thanh toán nào sau đây cho phép người sử dụng <span class=\"keyword\">“tiêu tiền trước, trả tiền sau”</span>?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Thanh toán bằng thẻ <span class=\"answer-keyword\">tín dụng</span>",
     "options": [
       "Thanh toán bằng thẻ <span class=\"answer-keyword\">tín dụng</span>",
       "Thanh toán bằng thẻ ghi nợ",
       "Thanh toán bằng séc doanh nghiệp",
       "Thanh toán bằng séc du lịch"
     ],
-    "tags": [
-      "Tiền tệ",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Thanh toán bằng thẻ <span class=\"answer-keyword\">tín dụng</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic"
+    ],
     "question": "Giả định các yếu tố khác không thay đổi, trong điều kiện nền kinh tế thị trường, khi <span class=\"keyword\">nhiều</span> người muốn <span class=\"keyword\">cho vay</span> vốn trong khi chỉ có <span class=\"keyword\">ít</span> người muốn <span class=\"keyword\">đi vay</span> thì lãi suất sẽ",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>.",
     "options": [
       "Không bị ảnh hưởng.",
       "Tăng.",
       "Thay đổi theo chính sách điều tiết của nhà nước.",
       "<span class=\"answer-keyword\">Giảm</span>."
     ],
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Lãi suất tái chiết khấu</span>là",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>lãi suất áp dụng khi ngân hàng <span class=\"answer-keyword\">trung ương</span> cho các ngân hàng <span class=\"answer-keyword\">thương mại vay</span> dưới hình thức chiết khấu lại thương phiếu hoặc giấy tờ có giá ngắn hạn chưa đến hạn thanh toán.",
     "options": [
       "lãi suất áp dụng khi ngân hàng cho khách hàng vay dưới hình thức chiết khấu thương phiếu hoặc giấy tờ có giá khác chưa đến hạn thanh toán của khách hàng.",
       "lãi suất áp dụng khi ngân hàng <span class=\"answer-keyword\">trung ương</span> cho các ngân hàng <span class=\"answer-keyword\">thương mại vay</span> dưới hình thức chiết khấu lại thương phiếu hoặc giấy tờ có giá ngắn hạn chưa đến hạn thanh toán.",
       "lãi suất mà người đi vay phải trả cho ngân hàng khi đi vay từ ngân hàng.",
       "lãi suất ngân hàng trả cho các khoản tiền gửi vào ngân hàng."
     ],
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>lãi suất áp dụng khi ngân hàng <span class=\"answer-keyword\">trung ương</span> cho các ngân hàng <span class=\"answer-keyword\">thương mại vay</span> dưới hình thức chiết khấu lại thương phiếu hoặc giấy tờ có giá ngắn hạn chưa đến hạn thanh toán.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Lạm phát</span> được định nghĩa là sự <span class=\"keyword\">tăng lên liên tục</span> của",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">mức giá chung</span>.",
     "options": [
       "giá cả của một loại hàng hóa thiết yếu.",
       "GDP danh nghĩa.",
       "<span class=\"answer-keyword\">mức giá chung</span>.",
       "tiền lương thực tế so với tiền lương danh nghĩa."
     ],
-    "tags": [
-      "Lạm phát",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">mức giá chung</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Phân luồng"
+    ],
     "question": "Lạm phát <span class=\"keyword\">phi mã</span> là lạm phát ở mức",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tỷ lệ lạm phát ở mức <span class=\"answer-keyword\">2 (hai) chữ số</span> nhưng dưới mức 3 (ba) chữ số.",
     "options": [
       "Nền kinh tế cân bằng ở mức dưới tiềm năng.",
       "Nền kinh tế cân bằng trên mức tiềm năng.",
       "Tỷ lệ lạm phát ở dưới mức 3 (ba) chữ số..",
       "Tỷ lệ lạm phát ở mức <span class=\"answer-keyword\">2 (hai) chữ số</span> nhưng dưới mức 3 (ba) chữ số."
     ],
-    "tags": [
-      "Lạm phát",
-      "Phân luồng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tỷ lệ lạm phát ở mức <span class=\"answer-keyword\">2 (hai) chữ số</span> nhưng dưới mức 3 (ba) chữ số.",
     "weight": "high"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Cán cân thanh toán</span> thặng dư hay thâm hụt, điều này <span class=\"keyword\">hàm ý</span>:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Sự thặng dư, thâm hụt của <span class=\"answer-keyword\">cán cân tổng thể</span>.",
     "options": [
       "Sự thặng dư, thâm hụt của cán cân vãng lai.",
       "Sự thặng dư, thâm hụt của <span class=\"answer-keyword\">cán cân tổng thể</span>.",
       "Sự thặng dư, thâm hụt của một hay một nhóm cán cân bộ phận nhất định trong cán cân thanh toán.",
       "Sự thặng dư, thâm hụt của cán cân vốn."
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Sự thặng dư, thâm hụt của <span class=\"answer-keyword\">cán cân tổng thể</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Nhập môn tài chính",
+      "Nền tảng"
+    ],
     "question": "Một lượng nhất định các <span class=\"keyword\">nguồn tài chính đã huy động</span> được để <span class=\"keyword\">sử dụng cho một mục đích</span> nhất định",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">các quỹ tiền tệ.</span>",
     "options": [
       "các chủ thể phân phối.",
       "<span class=\"answer-keyword\">các quỹ tiền tệ.</span>",
       "nguồn tài chính.",
       "các khâu tài chính."
     ],
-    "tags": [
-      "Nhập môn tài chính",
-      "Nền tảng"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">các quỹ tiền tệ.</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Rủi ro"
+    ],
     "question": "Những <span class=\"keyword\">tồn tại của lưu thông tiền tệ</span> ở Việt Nam bao gồm:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tỷ trọng thanh toán bằng <span class=\"answer-keyword\">tiền mặt lớn</span>, <span class=\"answer-keyword\">ngoại tệ trôi nổi</span> nhiều, sức mua của đồng tiền chưa thực sự ổn định.",
     "options": [
       "Tỷ trọng thanh toán bằng <span class=\"answer-keyword\">tiền mặt lớn</span>, <span class=\"answer-keyword\">ngoại tệ trôi nổi</span> nhiều, sức mua của đồng tiền chưa thực sự ổn định.",
       "Sức mua của đồng tiền không thực sự ổn định và lượng ngoại tệ quá lớn.",
       "Sức mua của đồng tiền không ổn định và lượng ngoại tệ chuyển ra nước ngoài lớn.",
       "Tỷ trọng tiền mặt và ngoại tệ lớn, tốc độ lưu thông chậm."
     ],
-    "tags": [
-      "Tiền tệ",
-      "Rủi ro"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tỷ trọng thanh toán bằng <span class=\"answer-keyword\">tiền mặt lớn</span>, <span class=\"answer-keyword\">ngoại tệ trôi nổi</span> nhiều, sức mua của đồng tiền chưa thực sự ổn định.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic"
+    ],
     "question": "Theo nguyên tắc chung, khi <span class=\"keyword\">thời hạn cho vay càng dài</span> thì lãi suất cho vay sẽ",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">càng cao.</span>",
     "options": [
       "càng thấp.",
       "cao gấp đôi.",
       "không thay đổi.",
       "<span class=\"answer-keyword\">càng cao.</span>"
     ],
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">càng cao.</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Phí tổn và lợi ích của chính sách <span class=\"keyword\">''quá lớn không để vỡ nợ''</span> là gì?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chi phí đầu vào</span> lớn nhưng hoạt động <span class=\"answer-keyword\">kinh doanh ổn định</span>.",
     "options": [
       "Chi phí quản lý lớn nhưng có khả năng chịu đựng tổn thất, thậm chí thua lỗ.",
       "Chi phí quản lý lớn nhưng dễ dàng thích nghi với thị trường.",
       "Bộ máy cồng kềnh kém hiệu quả nhưng tiềm lực tài chính mạnh.",
       "<span class=\"answer-keyword\">Chi phí đầu vào</span> lớn nhưng hoạt động <span class=\"answer-keyword\">kinh doanh ổn định</span>."
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Góc nhìn Đa chiều"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chi phí đầu vào</span> lớn nhưng hoạt động <span class=\"answer-keyword\">kinh doanh ổn định</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Tài sản thế chấp</span> cho một món vay phải đáp ứng các tiêu chuẩn",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Có <span class=\"answer-keyword\">giá trị tiền tệ</span> và đảm bảo các <span class=\"answer-keyword\">yêu cầu pháp lý</span> cần thiết.",
     "options": [
       "Thuộc quyền sở hữu hợp pháp của người vay vốn và có giá trị từ 200.000 đ.",
       "Có <span class=\"answer-keyword\">giá trị tiền tệ</span> và đảm bảo các <span class=\"answer-keyword\">yêu cầu pháp lý</span> cần thiết.",
       "Có giá trị trên 5.000.000 đ và được rất nhiều người ưa thích.",
       "Có thời gian sử dụng lâu dài và được nhiều người ưa thích."
     ],
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Nền tảng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Có <span class=\"answer-keyword\">giá trị tiền tệ</span> và đảm bảo các <span class=\"answer-keyword\">yêu cầu pháp lý</span> cần thiết.",
     "weight": "high"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic"
+    ],
     "question": "Nếu <span class=\"keyword\">tỷ lệ lạm phát ở Mỹ cao hơn</span> ở Việt Nam thì khi những điều kiện khác không thay đổi, <span class=\"keyword\">đồng tiền Việt Nam</span> sẽ:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng giá so với USD.</span>",
     "options": [
       "Giảm giá so vơi USD và các loại ngoại tệ mạnh khác.",
       "<span class=\"answer-keyword\">Tăng giá so với USD.</span>",
       "Giảm giá so với USD.",
       "Tăng giá so vơi USD và các loại ngoại tệ mạnh khác."
     ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng giá so với USD.</span>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Lạm phát",
       "Logic"
-    ]
-  },
-  {
+    ],
     "question": "Mục đích duy trì <span class=\"keyword\">lạm phát</span> là",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>tăng cung tiền để đáp ứng nhu cầu <span class=\"answer-keyword\">tăng chi tiêu chính phủ</span>.",
     "options": [
       "giảm mức cung tiền trong nền kinh tế.",
       "tăng cung tiền để duy trì tỷ lệ thất nghiệp tự nhiên.",
       "tăng cung tiền để đáp ứng nhu cầu <span class=\"answer-keyword\">tăng chi tiêu chính phủ</span>.",
       "tăng cung tiền để tăng cường sản lượng trên thị trường vượt mức sản lượng tự nhiên."
     ],
-    "tags": [
-      "Lạm phát",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>tăng cung tiền để đáp ứng nhu cầu <span class=\"answer-keyword\">tăng chi tiêu chính phủ</span>.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Logic"
+    ],
     "question": "Khi <span class=\"keyword\">Việt Nam</span> bị <span class=\"keyword\">thiên tai</span>, <span class=\"keyword\">tỷ giá</span> giữa đồng Việt Nam và Đô la Mỹ sẽ thay đổi như thế nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
     "options": [
       "Tăng",
       "Không đổi",
       "Biến động tăng giá cho Đô la Mỹ",
       "<span class=\"answer-keyword\">Giảm</span>"
     ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Tài chính quốc tế",
       "Logic"
-    ]
-  },
-  {
+    ],
     "question": "Khi hiệp ước <span class=\"keyword\">song phương</span> giữa Việt Nam và Mỹ (BTA) được thực hiện, <span class=\"keyword\">tỷ giá</span> giữa Đồng Việt Nam và Đô la Mỹ sẽ biến động như thế nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
     "options": [
       "Không đổi",
       "Tăng",
       "Biến động tăng giá cho đồng Đô la Mỹ",
       "<span class=\"answer-keyword\">Giảm</span>"
     ],
-    "tags": [
-      "Tài chính quốc tế",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Cấu trúc"
+    ],
     "question": "Các công ty <span class=\"keyword\">chứng khoán</span> Việt Nam <span class=\"keyword\">không được phép</span> thực hiện hoạt động nào sau đây?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho vay</span> để <span class=\"answer-keyword\">mua chứng khoán</span>",
     "options": [
       "Bảo lãnh phát hành chứng khoán",
       "Quản lý danh mục vốn đầu tư",
       "<span class=\"answer-keyword\">Cho vay</span> để <span class=\"answer-keyword\">mua chứng khoán</span>",
       "Tư vấn đầu tư chứng khoán"
     ],
-    "tags": [
-      "Thị trường Tài chính",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho vay</span> để <span class=\"answer-keyword\">mua chứng khoán</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Giá cả</span> trong nền kinh tế <span class=\"keyword\">trao đổi bằng hiện vật</span> được tính dựa trên cơ sở nào?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Một cách ngẫu nhiên</span>",
     "options": [
       "<span class=\"answer-keyword\">Một cách ngẫu nhiên</span>",
       "Theo cung cầu hàng hóa và sự điều tiết của Chính phủ",
       "Theo cung cầu hàng hóa",
       "Theo giá cả của thị trường quốc tế"
     ],
-    "tags": [
-      "Tiền tệ",
-      "Nền tảng"
-    ],
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Một cách ngẫu nhiên</span>",
     "weight": "high"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Logic"
+    ],
     "question": "Khi <span class=\"keyword\">lãi suất giảm</span>, trong điều kiện ở <span class=\"keyword\">Việt Nam</span>, bạn sẽ",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tăng đầu tư</span> vào <span class=\"answer-keyword\">đất đai</span> hay các bất động sản khác",
     "options": [
       "bán trái phiếu chính phủ đang nắm giữ và gửi tiền ra nước ngoài với lãi suất cao hơn",
       "bán trái phiếu chính phủ và đầu tư vào các doanh nghiệp",
       "<span class=\"answer-keyword\">tăng đầu tư</span> vào <span class=\"answer-keyword\">đất đai</span> hay các bất động sản khác",
       "mua ngoại tệ và vàng để dự trữ"
     ],
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tăng đầu tư</span> vào <span class=\"answer-keyword\">đất đai</span> hay các bất động sản khác",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Chính sách tiền tệ</span> của <span class=\"keyword\">ngân hàng nhà nước</span> Việt Nam bao gồm có các công cụ chủ yếu như sau:",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách <span class=\"answer-keyword\">chiết khấu và tái chiết khấu</span>, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng.",
     "options": [
       "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách tỷ giá, các hoạt động trên thị trường mở, chính sách tài chính doanh nghiệp.",
       "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách tỷ giá, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng.",
       "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách <span class=\"answer-keyword\">chiết khấu và tái chiết khấu</span>, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng.",
       "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách công nghiệp hóa, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng."
     ],
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Cấu trúc"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách <span class=\"answer-keyword\">chiết khấu và tái chiết khấu</span>, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng.",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Logic"
+    ],
     "question": "Loại chi phí <span class=\"keyword\">lạm phát</span> nào sau đây <span class=\"keyword\">không xảy ra</span> khi lạm phát ổn định và <span class=\"keyword\">có thể dự kiến</span> được?",
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sự tái phân phối</span> của cải một cách <span class=\"answer-keyword\">ngẫu nhiên</span>",
     "options": [
       "<span class=\"answer-keyword\">Sự tái phân phối</span> của cải một cách <span class=\"answer-keyword\">ngẫu nhiên</span>",
       "Các tác hại do lạm phát gây ra sự biến dạng về thuế",
       "Chi phí thực đơn",
       "Chi phí mòn giày"
     ],
-    "tags": [
-      "Lạm phát",
-      "Logic"
-    ]
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sự tái phân phối</span> của cải một cách <span class=\"answer-keyword\">ngẫu nhiên</span>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính doanh nghiệp",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Khái niệm</span> nào thể hiện <span class=\"keyword\">bản chất</span> của tài chính doanh nghiệp?",
     "options": [
       "Tài chính doanh nghiệp là hệ thống những giá trị tiền tệ tài chính phát sinh trong quá trình hình thành, phân phối và sử dụng các quỹ tiền tệ của doanh nghiệp nhằm phục vụ cho các hoạt động của doanh nghiệp và phục vụ cho mục tiêu của doanh nghiệp.",
@@ -2164,12 +2292,13 @@
       "Tài chính doanh nghiệp là hệ thống những quan hệ kinh tế dưới hình thái giá trị phát sinh trong quá trình hình thành, phân phối và sử dụng các quỹ tiền tệ của doanh nghiệp nhằm tạo lập vốn, huy động vốn để hội tụ đủ các yếu tố kinh doanh."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tài chính doanh nghiệp là hệ thống những <span class=\"answer-keyword\">quan hệ kinh tế</span> dưới hình thái giá trị phát sinh trong quá trình hình thành, phân phối và sử dụng các quỹ tiền tệ của doanh nghiệp nhằm phục vụ cho các hoạt động của doanh nghiệp và <span class=\"answer-keyword\">phục vụ cho mục tiêu</span> của doanh nghiệp.\n<div class=\"note\">Bản chất của tài chính doanh nghiệp luôn nhấn mạnh tới \"quan hệ kinh tế dưới hình thái giá trị\" (khác đáp án C) và mục đích \"phục vụ cho mục tiêu\" của doanh nghiệp (khác đáp án D).</div>",
-    "tags": [
-      "Tài chính doanh nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Logic"
+    ],
     "question": "Ngân hàng trung ương <span class=\"keyword\">hút ngoại tệ</span> từ nền kinh tế vào với mục đích là",
     "options": [
       "bảo hộ nhà xuất khẩu trong nước.",
@@ -2178,12 +2307,13 @@
       "bảo hộ hàng nhập khẩu."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">khuyến khích xuất khẩu</span>.\n<div class=\"note\">Hút ngoại tệ làm nội tệ mất giá tương đối, từ đó làm hàng hóa trong nước rẻ hơn với quốc tế, giúp khuyến khích xuất khẩu.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Lạm phát",
+      "Cấu trúc"
+    ],
     "question": "Trong các chỉ tiêu sau, chỉ tiêu nào thường được dùng nhất để phản ánh <span class=\"keyword\">mức độ lạm phát</span> của nền kinh tế?",
     "options": [
       "Tốc độ tăng của giá vàng",
@@ -2192,12 +2322,13 @@
       "Tốc độ tăng của chỉ số PPI"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tốc độ tăng</span> của chỉ số CPI\n<div class=\"note\">CPI (Chỉ số giá tiêu dùng) là thước đo phổ biến nhất để đo lường lạm phát do phản ánh sát sườn chi phí sinh hoạt của người dân.</div>",
-    "tags": [
-      "Lạm phát",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Tỷ giá niêm yết gián tiếp</span> cho biết gì?",
     "options": [
       "Một đơn vị ngoại tệ trị giá bao nhiêu USD.",
@@ -2206,12 +2337,13 @@
       "Bao nhiêu đơn vị tiền tệ bạn phải có để đổi lấy 1 USD."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bao nhiêu đơn vị ngoại tệ</span> cần có để lấy 1 đơn vị nội tệ.\n<div class=\"note\">Niêm yết gián tiếp là lấy nội tệ làm đồng tiền cơ sở (1 đơn vị nội tệ = X đơn vị ngoại tệ).</div>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Hệ thống"
+    ],
     "question": "<span class=\"keyword\">Vốn tín dụng ngân hàng</span> giúp doanh nghiệp",
     "options": [
       "bổ sung thêm vốn lưu động cho các doanh nghiệp theo thời vụ và củng cố hạch toán kinh tế.",
@@ -2220,12 +2352,13 @@
       "bổ sung thêm vốn cố định cho các doanh nghiệp, nhất là các Việt Nam trong giai đoạn hiện nay."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tăng cường hiệu quả kinh tế</span> và <span class=\"answer-keyword\">bổ sung nhu cầu về vốn</span> trong quá trình sản xuất kinh doanh của các doanh nghiệp.\n<div class=\"note\">Đây là vai trò toàn diện nhất của vốn tín dụng đối với hoạt động sản xuất kinh doanh.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Logic"
+    ],
     "question": "<span class=\"keyword\">Lượng tiền cung ứng</span> sẽ thay đổi như thế nào nếu ngân hàng trung ương thực hiện các nghiệp vụ <span class=\"keyword\">bán trên thị trường mở</span> vào lúc mà lãi suất thị trường đang tăng lên?",
     "options": [
       "Có thể sẽ giảm",
@@ -2234,12 +2367,13 @@
       "<span class=\"answer-keyword\">Chắc chắn sẽ giảm</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chắc chắn sẽ giảm</span>\n<div class=\"note\">NHTW bán giấy tờ có giá (trái phiếu) sẽ hút tiền mặt về, làm giảm lượng tiền mặt trong lưu thông, bất kể lãi suất đang như thế nào.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Logic"
+    ],
     "question": "Nghiên cứu mối quan hệ giữa <span class=\"keyword\">cầu tiền tệ sẽ giảm</span> và <span class=\"keyword\">lãi suất tăng</span> để",
     "options": [
       "tác động vào cầu tiền tệ để tăng lãi suất nhằm đạt được các mục tiêu như mong đợi.",
@@ -2248,12 +2382,13 @@
       "<span class=\"answer-keyword\">tác động vào lãi suất</span> nhằm <span class=\"answer-keyword\">điều tiết cầu tiền tệ</span> và ngược lại."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tác động vào lãi suất</span> nhằm điều tiết cầu tiền tệ và ngược lại.\n<div class=\"note\">Lãi suất và cầu tiền tệ có mối quan hệ nghịch biến. Điều chỉnh một yếu tố sẽ là công cụ để điều tiết yếu tố kia trong nền kinh tế.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Logic"
+    ],
     "question": "<span class=\"keyword\">Tỷ giá hối đoái USD/VND</span> có xu hướng <span class=\"keyword\">tăng lên</span>, ai là người <span class=\"keyword\">có lợi</span>?",
     "options": [
       "Người đầu tư nước ngoài vào Việt Nam",
@@ -2262,12 +2397,13 @@
       "Khách du lịch ngoài quốc vào Việt Nam"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Người xuất khẩu</span> hàng hóa\n<div class=\"note\">USD tăng giá so với VND đồng nghĩa với việc thu được nhiều VND hơn khi xuất khẩu và bán USD, làm tăng lợi nhuận cho người xuất khẩu.</div>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Logic"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Đặc trưng nào khiến cho <span class=\"keyword\">thị trường chứng khoán</span> bị coi là có tính chất <span class=\"keyword\">“may rủi”</span> giống với “sòng bạc”?",
     "options": [
       "Rất nhộn nhịp và hấp dẫn, thích hợp với người ưa thích mạo hiểm và phải có rất nhiều tiền.",
@@ -2276,12 +2412,14 @@
       "Nếu có vốn lớn và bản lĩnh thì sẽ đảm bảo thắng lợi."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tất cả mọi tính toán đều mang tính <span class=\"answer-keyword\">tương đối</span>.\n<div class=\"note\">Thị trường bị ảnh hưởng bởi rất nhiều yếu tố bất ngờ nên không một mô hình tính toán nào là tuyệt đối chính xác.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Cung - Cầu Tiền tệ",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu tỷ lệ <span class=\"keyword\">tiền mặt và tiền gửi</span> có thể phát hành séc <span class=\"keyword\">tăng lên</span> có thể hàm ý về",
     "options": [
       "Ngân hàng trung ương phát hành thêm tiền mặt vào lưu thông.",
@@ -2290,13 +2428,14 @@
       "Nền kinh tế đang trong <span class=\"answer-keyword\">giai đoạn suy thoái</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Nền kinh tế đang trong <span class=\"answer-keyword\">giai đoạn suy thoái</span>.\n<div class=\"note\">Khi tỷ lệ tiền mặt trên tiền gửi tăng, người dân ưu tiên giữ tiền mặt phòng thủ thay vì gửi ngân hàng, làm giảm dòng vốn đầu tư và vòng quay tiền, hàm ý nền kinh tế đang suy thoái.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Cung - Cầu Tiền tệ",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Ngân hàng Thương mại (NHTM)",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "Nguyên nhân nào dẫn đến <span class=\"keyword\">nợ quá hạn</span> dễ được <span class=\"keyword\">Nhà nước hỗ trợ</span> các ngân hàng thương mại?",
     "options": [
       "Có những nguyên nhân <span class=\"answer-keyword\">khách quan bất khả kháng</span> dẫn đến nợ quá hạn.",
@@ -2305,13 +2444,14 @@
       "Các ngân hàng luôn chạy theo rủi ro để tối đa hóa lợi nhuận."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Có những nguyên nhân <span class=\"answer-keyword\">khách quan bất khả kháng</span> dẫn đến nợ quá hạn.\n<div class=\"note\">Nhà nước thường chỉ can thiệp hỗ trợ thanh khoản khi rủi ro đến từ nguyên nhân khách quan bất khả kháng (thiên tai, dịch bệnh...) để tránh sụp đổ hệ thống, thay vì cứu trợ rủi ro do đạo đức kinh doanh.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Ngân hàng Thương mại (NHTM)",
-      "Giới hạn & Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Phân loại Công cụ Thị trường Tài chính",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Chứng khoán</span> là",
     "options": [
       "các <span class=\"answer-keyword\">giấy tờ có giá</span>, mang lại thu nhập, quyền tham gia sở hữu hoặc đòi nợ, và được mua bán trên <span class=\"answer-keyword\">thị trường vốn</span>.",
@@ -2320,13 +2460,14 @@
       "các giấy tờ có giá được mua bán trên thị trường tài chính."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>các <span class=\"answer-keyword\">giấy tờ có giá</span>, mang lại thu nhập, quyền tham gia sở hữu hoặc đòi nợ, và được mua bán trên <span class=\"answer-keyword\">thị trường vốn</span>.\n<div class=\"note\">Định nghĩa chuẩn xác và đầy đủ nhất bao gồm 3 yếu tố: Bản chất (giấy tờ có giá), Quyền lợi (thu nhập, sở hữu, đòi nợ) và Nơi giao dịch (thị trường vốn).</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Phân loại Công cụ Thị trường Tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Tổng quan Thị trường Tài chính",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Chức năng cơ bản nhất</span> của <span class=\"keyword\">thị trường chứng khoán</span> là",
     "options": [
       "cung cấp thông tin và định giá các doanh nghiệp.",
@@ -2335,13 +2476,14 @@
       "<span class=\"answer-keyword\">huy động vốn</span> cho nền kinh tế, chuyển <span class=\"answer-keyword\">tiết kiệm thành đầu tư</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">huy động vốn</span> cho nền kinh tế, chuyển <span class=\"answer-keyword\">tiết kiệm thành đầu tư</span>.\n<div class=\"note\">Thị trường chứng khoán là kênh dẫn vốn trung và dài hạn. Chức năng cốt lõi và quan trọng nhất của nó là huy động các nguồn vốn nhàn rỗi trong xã hội chuyển thành vốn đầu tư cho doanh nghiệp.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Tổng quan Thị trường Tài chính",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Phân loại Lãi suất",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Trong nền kinh tế thị trường, giả định các yếu tố khác không thay đổi, khi <span class=\"keyword\">lạm phát được dự đoán sẽ tăng</span> lên thì",
     "options": [
       "lãi suất danh nghĩa sẽ giảm",
@@ -2350,13 +2492,14 @@
       "<span class=\"answer-keyword\">lãi suất danh nghĩa sẽ tăng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">lãi suất danh nghĩa sẽ tăng</span>\n<div class=\"note\">Theo hiệu ứng Fisher: Lãi suất danh nghĩa = Lãi suất thực + Tỷ lệ lạm phát dự tính. Do đó, khi lạm phát dự tính tăng, người cho vay sẽ đòi hỏi mức lãi suất danh nghĩa cao hơn để bù đắp phần mất giá của đồng tiền.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Phân loại Lãi suất",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tiền tệ",
+      "Cung - Cầu Tiền tệ",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Lượng tiền cung ứng</span> tương quan <span class=\"keyword\">thuận</span> với sự thay đổi",
     "options": [
       "Tỷ lệ dự trữ bắt buộc",
@@ -2365,13 +2508,14 @@
       "Tỷ lệ tiền mặt trên tiền gửi"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tiền cơ sở</span>\n<div class=\"note\">Công thức cung tiền: MS = m × MB (Lượng tiền cung ứng = Số nhân tiền × Tiền cơ sở). Vì số nhân tiền m > 0, MS luôn tỷ lệ thuận với MB. Các tỷ lệ còn lại đều làm giảm số nhân tiền nên có tương quan nghịch.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Cung - Cầu Tiền tệ",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Tài chính quốc tế",
+      "Hệ thống tổ chức tài chính quốc tế",
+      "Hệ thống"
+    ],
     "question": "Phần <span class=\"keyword\">góp vốn</span> của từng hội viên <span class=\"keyword\">IMF quyết định</span> vấn đề gì quan trọng nhất cho hội viên?",
     "options": [
       "<span class=\"answer-keyword\">Quyền quyết định</span> và <span class=\"answer-keyword\">quyền vay vốn</span> của hội viên",
@@ -2380,14 +2524,14 @@
       "Quyền quyết định chính sách hoạt động của IMF"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quyền quyết định</span> và <span class=\"answer-keyword\">quyền vay vốn</span> của hội viên\n<div class=\"note\">Hạn mức vốn góp (Quota) tại Quỹ Tiền tệ Quốc tế (IMF) trực tiếp quyết định số phiếu bầu (quyền biểu quyết) và hạn mức được phép vay của quốc gia thành viên đó.</div>",
-    "tags": [
-      "Tài chính quốc tế",
-      "Hệ thống tổ chức tài chính quốc tế",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tiền tệ",
+      "Hình thái tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Một loại tiền tệ mà <span class=\"keyword\">bản thân không có giá trị</span> song nhờ có sự <span class=\"keyword\">tín nhiệm</span> của mọi người mà nó có giá trị trao đổi và được sử dụng trong lưu thông là",
     "options": [
       "Bút tệ",
@@ -2396,13 +2540,14 @@
       "<span class=\"answer-keyword\">Tín tệ</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Tín tệ</span>\n<div class=\"note\">Tín tệ (tiền tín nhiệm / tiền giấy) bản thân nó không có giá trị nội tại như hóa tệ (vàng, bạc), giá trị lưu thông của nó hoàn toàn dựa vào niềm tin và sự tín nhiệm của pháp luật xã hội.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Hình thái tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "high"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Tổng quan Thị trường Tài chính",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Nếu bạn cho rằng nền kinh tế Việt Nam sẽ <span class=\"keyword\">suy thoái</span> vào năm tới, bạn sẽ nắm giữ <span class=\"keyword\">tài sản nào an toàn nhất</span>?",
     "options": [
       "<span class=\"answer-keyword\">Ngoại tệ mạnh</span>",
@@ -2411,13 +2556,14 @@
       "Bất động sản"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Ngoại tệ mạnh</span>\n<div class=\"note\">Khi nền kinh tế suy thoái, nội tệ có xu hướng mất giá. Nắm giữ ngoại tệ mạnh (USD, EUR) vừa bảo toàn giá trị vừa có tính thanh khoản cao, an toàn hơn cổ phiếu (rớt giá), BĐS (đóng băng) và trái phiếu CP (lãi cố định nhưng mất giá theo lạm phát).</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Tổng quan Thị trường Tài chính",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Phân loại Công cụ Thị trường Tài chính",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Tài sản</span> nào sau đây có <span class=\"keyword\">tính lỏng cao nhất</span>?",
     "options": [
       "<span class=\"answer-keyword\">Ngoại tệ gửi ngân hàng</span>",
@@ -2426,14 +2572,14 @@
       "Khoản phải thu khách hàng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Ngoại tệ gửi ngân hàng</span>\n<div class=\"note\">Ngoại tệ gửi ngân hàng có thể rút hoặc chuyển đổi nhanh chóng thành tiền mặt, tính thanh khoản cao hơn chứng khoán (cần thời gian giao dịch T+2), khoản phải thu (phụ thuộc con nợ) và nguyên vật liệu (phải bán mới có tiền).</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Phân loại Công cụ Thị trường Tài chính",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tiền tệ",
+      "Bản chất Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Một loại <span class=\"keyword\">hàng hóa đặc biệt</span>, được tách ra từ trong thế giới hàng hóa làm <span class=\"keyword\">vật ngang giá chung</span> trao đổi và mua bán là",
     "options": [
       "<span class=\"answer-keyword\">Tiền tệ</span>",
@@ -2442,14 +2588,14 @@
       "Tín tệ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Tiền tệ</span>\n<div class=\"note\">Đây là định nghĩa kinh điển của tiền tệ theo kinh tế chính trị học: hàng hóa đặc biệt được tách ra làm vật ngang giá chung. Hóa tệ và Tín tệ chỉ là các hình thái cụ thể của tiền tệ.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Bản chất Tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "high"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Phân loại Lãi suất",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Theo <span class=\"keyword\">lý thuyết dự tính</span> về <span class=\"keyword\">cấu trúc kỳ hạn</span> của lãi suất thì",
     "options": [
       "<span class=\"answer-keyword\">Lãi suất dài hạn</span> phụ thuộc vào dự tính của nhà đầu tư về các <span class=\"answer-keyword\">lãi suất ngắn hạn trong tương lai</span>.",
@@ -2458,14 +2604,14 @@
       "Sự ưa thích của các nhà đầu tư có tổ chức quyết định lãi suất dài hạn."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Lãi suất dài hạn</span> phụ thuộc vào dự tính của nhà đầu tư về các <span class=\"answer-keyword\">lãi suất ngắn hạn trong tương lai</span>.\n<div class=\"note\">Expectations Theory cho rằng lãi suất dài hạn chính là trung bình của các lãi suất ngắn hạn dự tính trong tương lai.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Phân loại Lãi suất",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "high"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Ngân hàng Trung ương (NHTW)",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Khi áp dụng chính sách <span class=\"keyword\">thắt chặt tiền tệ</span> thì ngân hàng trung ương sẽ",
     "options": [
       "giảm lãi suất chiết khấu.",
@@ -2474,13 +2620,14 @@
       "mua cổ phiếu của các ngân hàng thương mại cổ phần."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">tăng lãi suất chiết khấu</span>.\n<div class=\"note\">Thắt chặt tiền tệ = hút tiền về = tăng lãi suất chiết khấu để NHTM vay ít hơn. Giảm thuế thuộc chính sách tài khóa, không phải tiền tệ.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Ngân hàng Trung ương (NHTW)",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "high"
   },
   {
+    "tags": [
+      "Thị trường Tài chính",
+      "Phân loại Công cụ Thị trường Tài chính",
+      "Nền tảng"
+    ],
     "question": "Các <span class=\"keyword\">công cụ chủ yếu</span> trên <span class=\"keyword\">thị trường tài chính</span> bao gồm:",
     "options": [
       "Thương phiếu và những bảo lãnh của ngân hàng.",
@@ -2489,14 +2636,14 @@
       "Các loại <span class=\"answer-keyword\">giấy tờ có giá</span> được mua bán trên <span class=\"answer-keyword\">thị trường tài chính</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\nCác loại <span class=\"answer-keyword\">giấy tờ có giá</span> được mua bán trên <span class=\"answer-keyword\">thị trường tài chính</span>.\n<div class=\"note\">Đây là định nghĩa bao quát nhất, bao gồm tất cả: cổ phiếu, trái phiếu, thương phiếu, tín phiếu... Các đáp án còn lại chỉ liệt kê một phần.</div>",
-    "tags": [
-      "Thị trường Tài chính",
-      "Phân loại Công cụ Thị trường Tài chính",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Ngân hàng Trung ương (NHTW)",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Khi ngân hàng trung ương <span class=\"keyword\">mua vào</span> một lượng <span class=\"keyword\">tín phiếu kho bạc</span> trên thị trường mở, lượng tiền cung ứng (MS) sẽ thay đổi như thế nào?",
     "options": [
       "<span class=\"answer-keyword\">Chắc chắn sẽ tăng</span>",
@@ -2505,14 +2652,14 @@
       "Có thể không giảm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Chắc chắn sẽ tăng</span>\n<div class=\"note\">NHTW mua tín phiếu = bơm tiền mặt ra lưu thông = tăng tiền cơ sở (MB) = MS chắc chắn tăng. Đây là nghiệp vụ OMO (Open Market Operations) kinh điển.</div>",
+    "weight": "high"
+  },
+  {
     "tags": [
       "Hệ thống ngân hàng",
       "Ngân hàng Trung ương (NHTW)",
       "Logic & Nguyên tắc"
-    ]
-  },
-  {
-    "weight": "high",
+    ],
     "question": "Giả định các yếu tố khác không thay đổi, khi ngân hàng trung ương <span class=\"keyword\">giảm tỷ lệ dự trữ bắt buộc</span>, lượng tiền cung ứng (MS) sẽ thay đổi như thế nào?",
     "options": [
       "<span class=\"answer-keyword\">Chắc chắn sẽ tăng</span>",
@@ -2521,14 +2668,14 @@
       "Có thể không giảm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Chắc chắn sẽ tăng</span>\n<div class=\"note\">Giảm DTBB → NHTM có thêm vốn khả dụng để cho vay → số nhân tiền tăng → MS chắc chắn tăng (vì các yếu tố khác không đổi).</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Ngân hàng Trung ương (NHTW)",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "high"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Phân loại Lãi suất",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Lãi suất thực</span> có nghĩa là",
     "options": [
       "lãi suất ghi trên các hợp đồng kinh tế.",
@@ -2537,13 +2684,14 @@
       "<span class=\"answer-keyword\">lãi suất danh nghĩa</span> sau khi đã <span class=\"answer-keyword\">loại bỏ tỷ lệ lạm phát</span>."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">lãi suất danh nghĩa</span> sau khi đã <span class=\"answer-keyword\">loại bỏ tỷ lệ lạm phát</span>.\n<div class=\"note\">Công thức Fisher: r (thực) = i (danh nghĩa) - π (lạm phát). Lãi suất thực phản ánh sức mua thực tế của đồng tiền sau khi đã trừ đi lạm phát.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Phân loại Lãi suất",
-      "Nền tảng"
-    ]
+    "weight": "high"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Ngân hàng Thương mại (NHTM)",
+      "Cấu trúc"
+    ],
     "question": "Sự <span class=\"keyword\">an toàn và hiệu quả</span> trong kinh doanh của một <span class=\"keyword\">ngân hàng thương mại</span> có thể được hiểu là",
     "options": [
       "có tỷ suất lợi nhuận trên 10% năm và nợ quá hạn dưới 8%.",
@@ -2552,14 +2700,14 @@
       "tuân thủ một cách nghiêm túc tất cả các quy định của Ngân hàng Trung ương."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\nhoạt động theo <span class=\"answer-keyword\">đúng quy định của pháp luật</span>, có lợi nhuận và <span class=\"answer-keyword\">tỷ lệ nợ quá hạn ở mức cho phép</span>.\n<div class=\"note\">Đáp án toàn diện nhất: vừa đảm bảo an toàn (nợ xấu ở mức cho phép, chứ không phải bằng 0) vừa hiệu quả (có lợi nhuận) và hợp pháp.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Ngân hàng Thương mại (NHTM)",
-      "Cấu trúc"
-    ]
+    "weight": "normal"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tiền tệ",
+      "Cung - Cầu Tiền tệ",
+      "Nền tảng"
+    ],
     "question": "Mức <span class=\"keyword\">cung tiền tệ</span> thực hiện chức năng làm <span class=\"keyword\">phương tiện trao đổi</span> tốt nhất là",
     "options": [
       "Vàng và ngoại tệ mạnh",
@@ -2568,14 +2716,14 @@
       "<span class=\"answer-keyword\">M1</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">M1</span>\n<div class=\"note\">M1 = tiền mặt + tiền gửi không kỳ hạn. Đây là khối tiền có tính thanh khoản cao nhất, có thể dùng trực tiếp làm phương tiện trao đổi mua bán ngay lập tức.</div>",
-    "tags": [
-      "Tiền tệ",
-      "Cung - Cầu Tiền tệ",
-      "Nền tảng"
-    ]
+    "weight": "high"
   },
   {
-    "weight": "high",
+    "tags": [
+      "Tín dụng và Lãi suất",
+      "Phân loại Lãi suất",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Lãi suất cơ bản</span> là",
     "options": [
       "lãi suất mà người đi vay phải trả cho ngân hàng khi đi vay từ ngân hàng.",
@@ -2584,13 +2732,14 @@
       "lãi suất mà các ngân hàng áp dụng khi cho nhau vay trên thị trường liên ngân hàng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\nlãi suất được các ngân hàng <span class=\"answer-keyword\">tham khảo làm cơ sở</span> để ấn định mức <span class=\"answer-keyword\">lãi suất kinh doanh</span> của mình.\n<div class=\"note\">Lãi suất cơ bản là mức lãi suất tham chiếu (benchmark) do NHTW công bố, các NHTM dùng làm nền tảng để xây dựng biểu lãi suất huy động và cho vay của mình.</div>",
-    "tags": [
-      "Tín dụng và Lãi suất",
-      "Phân loại Lãi suất",
-      "Nền tảng"
-    ]
+    "weight": "high"
   },
   {
+    "tags": [
+      "Hệ thống ngân hàng",
+      "Ngân hàng Thương mại (NHTM)",
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Tài khoản tiền gửi thanh toán</span> của khách hàng mở tại ngân hàng thương mại thuộc",
     "options": [
       "tài sản của ngân hàng thương mại.",
@@ -2599,13 +2748,14 @@
       "không thuộc đối tượng theo dõi của ngân hàng thương mại."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">nguồn vốn</span> của ngân hàng thương mại.\n<div class=\"note\">Tiền gửi của khách hàng là khoản nợ phải trả (nghĩa vụ trả lại) của ngân hàng, nên được hạch toán vào bên Nguồn vốn (Nợ phải trả) trên Bảng cân đối kế toán, không phải Tài sản.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Hệ thống ngân hàng",
       "Ngân hàng Thương mại (NHTM)",
-      "Cấu trúc"
-    ]
-  },
-  {
+      "Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Phí tổn và lợi ích</span> của chính sách <span class=\"keyword\">\"quá lớn không để vỡ nợ\"</span> là gì?",
     "options": [
       "Bộ máy cồng kềnh kém hiệu quả nhưng tiềm lực tài chính mạnh.",
@@ -2614,10 +2764,6 @@
       "Chi phí quản lý lớn nhưng dễ dàng thích nghi với thị trường."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>\n<span class=\"answer-keyword\">Chi phí đầu vào lớn</span> nhưng hoạt động kinh doanh <span class=\"answer-keyword\">ổn định</span>.\n<div class=\"note\">Chính sách \"Too big to fail\" (quá lớn không thể vỡ nợ) thường áp dụng cho các định chế tài chính khổng lồ. Lợi ích là tạo ra sự ổn định hệ thống, nhưng phí tổn là chi phí đầu vào/vận hành cực kỳ lớn và nguy cơ rủi ro đạo đức.</div>",
-    "tags": [
-      "Hệ thống ngân hàng",
-      "Ngân hàng Thương mại (NHTM)",
-      "Rủi ro"
-    ]
+    "weight": "normal"
   }
 ]

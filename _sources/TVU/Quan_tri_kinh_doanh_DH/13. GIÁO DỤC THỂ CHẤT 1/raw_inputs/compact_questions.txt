@@ -1,0 +1,618 @@
+1. Luật điền kinh cập nhật bởi:
+   A. IOC | B. UNESCO | C. FIFA | D. World Athletics
+   -> Đáp án: D. World Athletics | Giải thích: World Athletics (trước đây là IAAF) là cơ quan quản lý và cập nhật luật điền kinh trên toàn thế giới.
+2. Điền kinh là trung tâm Olympic vì:
+   A. Nhiều khán giả | B. Thể hiện sức mạnh | C. Dễ tổ chức | D. Là môn nền tảng
+   -> Đáp án: D. Là môn nền tảng | Giải thích: Điền kinh là môn nền tảng (chạy, nhảy, ném) của thể thao, xuất hiện từ thời Hy Lạp cổ đại.
+3. Quyết định cuối cùng thuộc về:
+   A. Ban huấn luyện | B. HLV | C. Trọng tài trưởng | D. Vận động viên
+   -> Đáp án: C. Trọng tài trưởng | Giải thích: Trọng tài trưởng là người có tiếng nói tối cao trên sân thi đấu.
+4. Điền kinh du nhập mạnh mẽ từ:
+   A. 1954–1975 | B. Sau 1975 | C. Trước 1945 | D. 1945–1954
+   -> Đáp án: B. Sau 1975 | Giải thích: Sau 1975, điền kinh phong trào và chuyên nghiệp được phát triển mạnh và có hệ thống trên toàn quốc.
+5. sinh lý học giúp cải thiện:
+   A. Tốc độ phục hồi | B. Chiến thuật | C. Trọng tài | D. Luật thi đấu
+   -> Đáp án: A. Tốc độ phục hồi | Giải thích: Khoa học sinh lý giúp vận động viên đo lường mức độ mệt mỏi và tối ưu thời gian phục hồi cơ bắp.
+6. KHÔNG cho nữ tham gia Olympic:
+   A. Nhảy cao | B. 800m | C. 100m | D. Ném đĩa
+   -> Đáp án: B. 800m | Giải thích: Olympic 1928, phụ nữ thi 800m bị cho là kiệt sức nên nội dung này bị cấm tới tận năm 1960.
+7. Gậy phải trao trong:
+   A. Ngoài khu vực | B. Trước vạch xuất phát | C. Khu vực trao gậy | D. Làn bất kỳ
+   -> Đáp án: C. Khu vực trao gậy | Giải thích: Động tác trao nhận gậy phải diễn ra hoàn toàn bên trong vùng giới hạn 30m.
+8. World Athletics tiền thân là:
+   A. FIFA | B. FINA | C. IAAF | D. IOC
+   -> Đáp án: C. IAAF | Giải thích: Liên đoàn Điền kinh Quốc tế (IAAF) đổi tên thành World Athletics vào năm 2019.
+9. Khối xã hội chủ nghĩa nổi bật nhờ:
+   A. Công nghệ giày | B. Thể hình di truyền | C. đào tạo tập trung | D. Thời tiết
+   -> Đáp án: C. đào tạo tập trung | Giải thích: Liên Xô và Đông Âu áp dụng quy mô tuyển chọn, đào tạo tập trung từ bé.
+10. Luật quan trọng trong:
+   A. Trọng tài | B. Huấn luyện, trọng tài và tổ chức | C. Huấn luyện | D. Tổ chức thi đấu
+   -> Đáp án: C. Huấn luyện, trọng tài và tổ chức | Giải thích: Luật đóng vai trò bao trùm lên mọi khâu của môn thể thao.
+11. Châu lục thống trị trung bình, dài:
+   A. Châu Phi | B. Châu Âu | C. Châu Á | D. Châu Mỹ
+   -> Đáp án: A. Châu Phi | Giải thích: Vận động viên Kenya, Ethiopia (Đông Phi) thống trị tuyệt đối nhờ lợi thế địa lý (vùng cao) và thể tạng.
+12. Ném lao không hợp lệ khi:
+   A. Lao chạm đất | B. rơi ngoài góc ném | C. Ném đúng hướng | D. Ném xa
+   -> Đáp án: B. rơi ngoài góc ném | Giải thích: Lao phải cắm mũi xuống trong phạm vi giới hạn ranh giới góc ném.
+13. 1908 chuẩn hóa marathon là:
+   A. Anh | B. Hy Lạp | C. Mỹ | D. Pháp
+   -> Đáp án: A. Anh | Giải thích: Olympic London 1908 kéo dài quãng đường marathon thành 42,195 km để chạy đến tận Lâu đài Windsor.
+14. Chạy 800m, nhập làn:
+   A. Theo bốc thăm | B. Chạy tự do | C. Chạy theo làn suốt | D. Sau đoạn cong đầu tiên
+   -> Đáp án: D. Sau đoạn cong đầu tiên | Giải thích: Sau khi xuất phát và chạy hết đoạn cong đầu tiên, vận động viên được phép chạy cắt vào làn trong cùng.
+15. Góc ném lao hợp lệ là:
+   A. 30° | B. 34,92° | C. 29° | D. 28,5°
+   -> Đáp án: B. 34,92° | Giải thích: Theo giáo trình, đây là góc giới hạn chính xác cho khu vực ném lao hợp lệ.
+16. Xuất phát sớm phản ứng dưới:
+   A. 0,05 giây | B. 0,20 giây | C. 0,10 giây | D. 0,15 giây
+   -> Đáp án: C. 0,10 giây | Giải thích: Máy tính mặc định con người không thể phản ứng nhanh hơn 0.1 giây; nhỏ hơn mức này bị coi là xuất phát lỗi (sớm).
+17. Giày thi đấu bị cấm khi:
+   A. Có đinh | B. Nhẹ | C. Có CN hỗ trợ quá mức | D. Đắt tiền
+   -> Đáp án: C. Có CN hỗ trợ quá mức | Giải thích: Cấm các đôi giày gắn carbon siêu nẩy tạo lợi thế không công bằng so với lực tự nhiên của người.
+18. Sau Thế chiến II, phát triển nhờ:
+   A. Khoa học huấn luyện | B. Truyền thông xã hội | C. May mắn | D. Tài trợ cá nhân
+   -> Đáp án: A. Khoa học huấn luyện | Giải thích: Kỷ nguyên khoa học ứng dụng và công nghệ y sinh bắt đầu được khai phá vào thể thao chuyên nghiệp.
+19. Điền kinh là cơ sở phát triển môn:
+   A. Võ thuật | B. Cờ vua | C. Bóng đá | D. Hầu hết các môn
+   -> Đáp án: D. Hầu hết các môn | Giải thích: Tố chất nền tảng của điền kinh (chạy, nhảy) là bắt buộc trong bóng đá, võ thuật, bóng rổ, v.v...
+20. Đi bộ thể thao phạm luật khi:
+   A. Hai chân rời đất | B. Đi nhanh | C. Thở mạnh | D. Vung tay
+   -> Đáp án: A. Hai chân rời đất | Giải thích: Bắt buộc phải có ít nhất 1 chân tiếp xúc mặt đất, nếu cả 2 chân rời đất thì đó là CHẠY, không còn là đi bộ.
+21. Usain Bolt HCV 100m mấy kỳ:
+   A. 2 | B. 4 | C. 1 | D. 3
+   -> Đáp án: D. 3 | Giải thích: Kỳ tích vô tiền khoáng hậu tại 3 kỳ Olympic liên tiếp (2008, 2012, 2016).
+22. Bolt HCV 100m các năm:
+   A. 2008–2012–2016 | B. 2000–2004–2008 | C. 2012–2016–2021 | D. 2004–2008–2012
+   -> Đáp án: A. 2008–2012–2016 | Giải thích: Huyền thoại tia chớp Jamaica vô địch tại Bắc Kinh, London và Rio de Janeiro.
+23. Nhịp hô thể dục tay không:
+   A. 1-2-2003 | B. 1-2-3-4 | C. 1-2 | D. Tự do
+   -> Đáp án: C. 1-2-3-4 | Giải thích: Chuẩn nhịp hô đều đặn 4 nhịp (và 5-6-7-8) trong các bài tập thể dục truyền thống.
+24. Elaine Thompson-Herah cú đúp:
+   A. 200m–400m | B. 100m–200m | C. 200m–tiếp sức | D. 100m–400m
+   -> Đáp án: B. 100m–200m | Giải thích: Nữ hoàng tốc độ mới người Jamaica thâu tóm cả 100m và 200m.
+25. Liu Xiang HCV Olympic năm:
+   A. Rio 2016 | B. Athens 2004 | C. Beijing 2008 | D. London 2012
+   -> Đáp án: B. Athens 2004 | Giải thích: Vận động viên Trung Quốc tạo địa chấn khi vô địch và phá kỷ lục 110m rào nam.
+26. Nữ nhiều HCV nhất:
+   A. Allyson Felix | B. Jackie Joyner-Kersee | C. Florence Griffith-Joyner | D. Shelly-Ann Fraser-Pryce
+   -> Đáp án: A. Allyson Felix | Giải thích: Huyền thoại Mỹ nắm giữ tới 7 HCV điền kinh tại Olympic.
+27. Kỷ lục Bob Beamon tồn tại:
+   A. 10 năm | B. 15 năm | C. 23 năm | D. 30 năm
+   -> Đáp án: C. 23 năm | Giải thích: Lập năm 1968, tồn tại tới 1991 mới bị Mike Powell phá.
+28. Động tác đầu tiên tay không:
+   A. Chân | B. Tay | C. Bụng | D. Vươn thở
+   -> Đáp án: D. Vươn thở | Giải thích: Khởi đầu bằng hô hấp để mở phổi, cung cấp oxy trước khi làm nóng cơ.
+29. Emil Zátopek HCV cự ly:
+   A. 800m - 1500m - 5000m | B. 5000m - 10000m – marathon | C. 10000m - marathon - 800m | D. 1500m - marathon - 3000m
+   -> Đáp án: B. 5000m - 10000m – marathon | Giải thích: "Đầu máy xe lửa Tiệp Khắc" làm nên kỳ tích ăn 3 vô tiền khoáng hậu năm 1952.
+30. 1968 kỷ lục nhảy xa của:
+   A. Ivana Vuleta | B. Mike Powell | C. Carl Lewis | D. Bob Beamon
+   -> Đáp án: D. Bob Beamon | Giải thích: Cú nhảy thế kỷ 8,90m tại Mexico City.
+31. Châu Á HCV 110m rào:
+   A. Koji Murofushi | B. Liu Xiang | C. Yuki Koike | D. Su Bingtian
+   -> Đáp án: B. Liu Xiang | Giải thích: Người phá vỡ sự thống trị của Mỹ và Châu Âu ở cự ly rào ngắn (Athens 2004).
+32. Động tác nhảy tác dụng:
+   A. Tăng chiều cao | B. Không có tác dụng | C. Phát triển toàn thân | D. Tăng sức bền
+   -> Đáp án: C. Phát triển toàn thân | Giải thích: Động tác nhảy kích thích sự dẻo dai và phối hợp toàn thân.
+33. Mike Powell phá kỷ lục tại:
+   A. Olympic | B. ASIAD | C. Giải vô địch thế giới | D. SEA Games
+   -> Đáp án: C. Giải vô địch thế giới | Giải thích: Năm 1991 tại Tokyo, Powell nhảy 8,95m, phá vỡ kỷ lục tồn tại 23 năm của Beamon.
+34. Thể dục tay không cần chú ý:
+   A. Tập nhanh | B. Không cần đều | C. Chỉ cần mạnh | D. Đúng nhịp và kỹ thuật
+   -> Đáp án: D. Đúng nhịp và kỹ thuật | Giải thích: Điều chỉnh nhịp điệu và biên độ động tác để mang lại hiệu quả tối ưu và tránh chấn thương.
+35. Động tác chân tác dụng:
+   A. Phát triển tay | B. Giảm cân nhanh | C. Phát triển chân | D. Tăng trí nhớ
+   -> Đáp án: C. Phát triển chân | Giải thích: Động tác gập duỗi gối và bước tập trung trực tiếp vào cơ bắp đùi, bắp chân.
+36. Đường chạy tiêu chuẩn dài:
+   A. 400m | B. 500m | C. 300m | D. 350m
+   -> Đáp án: A. 400m | Giải thích: Đo theo mép viền làn trong cùng chuẩn quốc tế.
+37. Luật mới áp dụng đầu tiên tại:
+   A. Giải quốc gia | B. Giải quốc tế | C. Trường học | D. Giải phong trào
+   -> Đáp án: B. Giải quốc tế | Giải thích: Luật mới được áp đặt từ trên (quốc tế) trước khi cập nhật xuống hệ thống giải trong nước.
+38. Đồng hồ bấm giờ ảnh hưởng:
+   A. Ném | B. Đi bộ | C. Nhảy | D. Chạy
+   -> Đáp án: D. Chạy | Giải thích: Khắc phục sai số của bấm giờ tay, quyết định thành bại tính bằng phần nghìn giây.
+39. Nữ giới bị hạn chế do:
+   A. Văn hóa-sinh lý | B. Kinh tế | C. Chính trị | D. Kỹ thuật
+   -> Đáp án: A. Văn hóa-sinh lý | Giải thích: Định kiến phụ nữ yếu đuối, không hợp vận động mạnh.
+40. Điền kinh bị gián đoạn:
+   A. Phục Hưng | B. Trung cổ | C. Khai sáng | D. Cổ đại
+   -> Đáp án: B. Trung cổ | Giải thích: Thần quyền cấm đoán các môn thể thao tôn vinh vẻ đẹp hình thể trần trụi.
+41. KHÔNG có trong cổ đại:
+   A. Ném | B. Chạy tiếp sức | C. Nhảy | D. Chạy
+   -> Đáp án: D. Chạy tiếp sức | Giải thích: Chạy tiếp sức là nội dung đồng đội do người hiện đại nghĩ ra.
+42. IAAF thành lập năm:
+   A. 1936 | B. 1912 | C. 1908 | D. 1920
+   -> Đáp án: B. 1912 | Giải thích: Thành lập tại Stockholm.
+43. Khu vực trao nhận gậy dài:
+   A. 30m | B. 20m | C. 10m | D. 40m
+   -> Đáp án: A. 30m | Giải thích: Gộp khu vực chạy đà và khu vực trao gậy (20m cũ) lại làm một.
+44. Tiếp sức 4×100m mấy lần trao:
+   A. 3 | B. 4 | C. 2 | D. 5
+   -> Đáp án: A. 3 | Giải thích: Người 1 -> 2 -> 3 -> 4. Tính ra có 3 lần trao tay.
+45. Olympic đỉnh cao vì:
+   A. vận động viên ưu tú | B. Truyền thông mạnh | C. Giải thưởng lớn | D. Nhiều môn
+   -> Đáp án: A. vận động viên ưu tú | Giải thích: Đấu trường khắc nghiệt và khao khát nhất của mọi VĐV điền kinh chuyên nghiệp.
+46. Đi bộ thể thao, yêu cầu nhất:
+   A. Chạy chậm | B. Tốc độ | C. Không nhảy | D. Một chân luôn tiếp đất
+   -> Đáp án: D. Một chân luôn tiếp đất | Giải thích: Chân nhấc lên phải đặt xuống trước khi chân kia dỡ khỏi mặt đất.
+47. cái nôi điền kinh hiện đại:
+   A. Đức | B. Anh | C. Mỹ | D. Pháp
+   -> Đáp án: B. Anh | Giải thích: Nước Anh thế kỷ 19 chuẩn hóa và hệ thống hóa môn thể thao này.
+48. Thứ tự đúng động tác đầu:
+   A. Vươn thở – Tay – Chân | B. Chân – Tay – Vươn thở | C. Bụng – Tay – Chân | D. Tay – Vươn thở – Chân
+   -> Đáp án: A. Vươn thở – Tay – Chân | Giải thích: Khởi đầu với hô hấp (vươn thở) rồi mới xuống các chi.
+49. Động tác bụng phát triển:
+   A. Vai | B. Bụng | C. Lưng | D. Tay
+   -> Đáp án: B. Bụng | Giải thích: Cơ bụng tham gia gập duỗi thân người.
+50. Đặc trưng bắt buộc làn chạy cự ly ngắn:
+   A. Được nhập làn sau khi chạy hết đoạn cong đầu tiên. | B. 100% trong làn của mình | C. Chỉ chạy trong làn ở 100m đầu, sau đó được tự do. | D. Không quy định làn chạy, ai nhanh thì chiếm làn trong.
+   -> Đáp án: B. 100% trong làn của mình | Giải thích: Kỹ thuật cự ly ngắn đòi hỏi duy trì tốc độ tối đa, vận động viên bắt buộc phải chạy 100% trên làn đường của mình. Lấn làn đồng nghĩa với việc bị loại.
+51. 800m, phép nhập làn khi nào:
+   A. hết đoạn cong đầu tiên | B. Ngay sau khi xuất phát rời khỏi bàn đạp. | C. Phải chạy hết vòng đầu tiên (400m). | D. Bắt buộc chạy 100% trên làn của mình từ đầu đến cuối.
+   -> Đáp án: A. hết đoạn cong đầu tiên | Giải thích: Trái ngược với cự ly ngắn, cự ly trung bình 800m cho phép vận động viên cắt vào làn trong cùng sau khi chạy hết đoạn cong đầu tiên để tối ưu quãng đường.
+52. Xuất phát thấp, khẩu lệnh Sẵn sàng:
+   A. Hai tay chống vòm sát vạch xuất phát, đầu gối chạm đất. | B. nâng mông lên cao | C. Đạp mạnh chân sau rời bàn đạp, hai tay đánh ngược chiều. | D. Giữ nguyên tư thế quỳ, dồn trọng tâm vào hai gót chân.
+   -> Đáp án: B. nâng mông lên cao | Giải thích: Ở bước "Sẵn sàng", mông cần được nâng lên cao hơn vai để chuẩn bị trọng tâm tốt nhất cho pha lao về phía trước khi có lệnh "Chạy". Mắt nhìn về phía trước cách vạch tầm 20-25cm.
+53. Xuất phát thấp, khẩu lệnh Vào chỗ:
+   A. Hai chân đứng song song ngay sau vạch xuất phát. | B. Hai chân chụm lại, kiễng gót chờ lệnh. | C. Chân thuận bàn đạp trước | D. Chân không thuận đặt ở bàn đạp trước, chân thuận đặt ở bàn đạp sau.
+   -> Đáp án: C. Chân thuận bàn đạp trước | Giải thích: Ở khẩu lệnh "Vào chỗ", vận động viên phải hạ trọng tâm, chân thuận đặt ở bàn đạp trước để tạo lực đẩy mạnh nhất, chân kia đặt bàn đạp sau.
+54. Olympic hiện đại đầu tiên năm:
+   A. 776 TCN | B. 1864 | C. 1896 | D. 1912
+   -> Đáp án: C. 1896 | Giải thích: Năm 1896, Olympic hiện đại đầu tiên được tổ chức tại Athens, Hy Lạp.
+55. Marathon 42.195km chuẩn hóa năm:
+   A. 1864 | B. 1896 | C. 1908 | D. 1928
+   -> Đáp án: C. 1908 | Giải thích: Năm 1908 tại Olympic London, cự ly Marathon được chuẩn hóa 42.195km để chạy qua lâu đài Windsor.
+56. chuỗi 9 động tác, động tác số 9:
+   A. Tay ngực | B. Vặn mình | C. Nhảy | D. Điều hòa
+   -> Đáp án: D. Điều hòa | Giải thích: Động tác thứ 9 (cuối cùng) luôn là động tác Điều hòa để đưa cơ thể về trạng thái hồi phục.
+57. Bật cóc, bật xa thuộc:
+   A. Khởi động chung | B. Khởi động chuyên môn | C. Bài tập sức bền | D. Động tác thể dục
+   -> Đáp án: B. Khởi động chuyên môn | Giải thích: Bật cóc tác động mạnh trực tiếp vào cơ đùi/chân phục vụ riêng cho việc chạy nên là Khởi động chuyên môn.
+58. Chạy Trung bình, nhịp thở:
+   A. 1 bước hít - 1 bước thở | B. 2 bước hít - 2 bước thở | C. Hít thở tự do | D. Nín thở rút đích
+   -> Đáp án: B. 2 bước hít - 2 bước thở | Giải thích: Đối với cự ly trung bình, nhịp thở 2 bước hít - 2 bước thở là phổ biến nhất để đảm bảo đủ oxy.
+59. 800m sử dụng xuất phát nào:
+   A. Xuất phát thấp | B. Xuất phát cao | C. Tùy chọn | D. Xuất phát 3 điểm
+   -> Đáp án: B. Xuất phát cao | Giải thích: 800m thuộc cự ly Trung bình, do đó bắt buộc sử dụng kỹ thuật Xuất phát cao.
+60. bộ phận nào chạm vạch trước:
+   A. Đầu | B. Mũi chân | C. Tay | D. Ngực (Thân)
+   -> Đáp án: D. Ngực (Thân) | Giải thích: Luật điền kinh quy định chỉ tính thành tích khi mặt phẳng ngực (thân) cắt ngang vạch đích.
+61. xuất phát sớm sẽ bị:
+   A. Nhắc nhở | B. Chạy lại | C. Loại trực tiếp | D. Trừ điểm
+   -> Đáp án: C. Loại trực tiếp | Giải thích: Phạm quy xuất phát sẽ bị loại ngay.
+62. Nhảy xa, giậm nhảy bằng:
+   A. Bất kỳ | B. Hai chân | C. Nhảy đà | D. Một chân
+   -> Đáp án: D. Một chân | Giải thích: Chỉ được giậm bằng một chân.
+63. chuyên nghiệp hóa diễn ra mạnh:
+   A. Đầu TK XX | B. Cuối TK XX | C. TK XXI | D. Giữa TK XX
+   -> Đáp án: B. Cuối TK XX | Giải thích: Chuyên nghiệp hóa mạnh cuối TK XX.
+64. Olympic hiện đại 1896 tại:
+   A. Athens | B. Rome | C. London | D. Paris
+   -> Đáp án: A. Athens | Giải thích: Olympic đầu tiên tại Athens.
+65. Thành tích điền kinh phản ánh trực tiếp:
+   A. Trí tuệ | B. Kỹ năng xã hội | C. Sức mạnh thể chất | D. Nghệ thuật
+   -> Đáp án: C. Sức mạnh thể chất | Giải thích: Thể hiện sức mạnh thể lực rõ nhất.
+66. Công nghệ xác định thứ hạng:
+   A. Camera photo-finish | B. Đồng hồ cơ | C. GPS | D. Radar
+   -> Đáp án: A. Camera photo-finish | Giải thích: Photo-finish cho kết quả chính xác.
+67. Vai trò điền kinh Olympic:
+   A. Trung tâm | B. Giải trí | C. Thử nghiệm | D. Phụ trợ
+   -> Đáp án: A. Trung tâm | Giải thích: Là môn trung tâm của Olympic.
+68. Luật yêu cầu trọng tài phải:
+   A. Khách quan | B. Ưu tiên chủ nhà | C. Cứng nhắc | D. Linh hoạt
+   -> Đáp án: A. Khách quan | Giải thích: Trọng tài luôn phải khách quan.
+69. Marathon thi đấu trên:
+   A. Đường núi | B. Đường cát | C. Đường trường | D. Sân vận động
+   -> Đáp án: C. Đường trường | Giải thích: Thi đấu chủ yếu trên đường trường.
+70. Thành tích công nhận khi:
+   A. Có trọng tài | B. Đúng luật | C. Có truyền hình | D. Có khán giả
+   -> Đáp án: B. Đúng luật | Giải thích: Chỉ công nhận khi đúng luật.
+71. Đi bộ thể thao xuất hiện từ năm:
+   A. 1908 | B. 1920 | C. 1904 | D. 1896
+   -> Đáp án: A. 1908 | Giải thích: Đi bộ thể thao có từ 1908.
+72. khiếu nại nộp đơn trong:
+   A. 30 phút | B. 10 phút | C. Ngay | D. 24 giờ
+   -> Đáp án: A. 30 phút | Giải thích: Phải gửi đơn trong 30 phút.
+73. Kỷ lục Bob Beamon tồn tại:
+   A. 15 năm | B. 10 năm | C. 23 năm | D. 30 năm
+   -> Đáp án: C. 23 năm | Giải thích: 23 năm kỷ lục không bị phá.
+74. Kỷ lục Olympic bị phá tại:
+   A. Vòng loại | B. Chung kết | C. Bán kết | D. Bất kỳ vòng nào
+   -> Đáp án: D. Bất kỳ vòng nào | Giải thích: Bất cứ vòng nào đều có thể lập kỷ lục mới.
+75. 1968 tại Mexico City nổi bật:
+   A. Ít kỷ lục | B. Thời tiết lạnh | C. Sân cỏ tự nhiên | D. Độ cao ảnh hưởng thành tích
+   -> Đáp án: D. Độ cao ảnh hưởng thành tích | Giải thích: Độ cao Mexico City ảnh hưởng mạnh thành tích.
+76. ASIAD đánh giá trình độ của:
+   A. Châu lục | B. Quốc gia | C. Khu vực | D. Thế giới
+   -> Đáp án: A. Châu lục | Giải thích: Đánh giá mạnh/yếu cấp châu lục.
+77. Quốc gia thống trị SEA Games:
+   A. Việt Nam | B. Thái Lan | C. Singapore | D. Indonesia
+   -> Đáp án: B. Thái Lan | Giải thích: Thái Lan thống trị điền kinh SEA Games.
+78. Tay trong chạy cự ly ngắn:
+   A. Để vẫy | B. Giữ thăng bằng | C. Không quan trọng | D. Chỉ để đẹp
+   -> Đáp án: B. Giữ thăng bằng | Giải thích: Hỗ trợ lực chạy
+79. Olympic 1896 đầu tiên tại:
+   A. Rome | B. London | C. Athens | D. Paris
+   -> Đáp án: C. Athens | Giải thích: Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.
+80. Các đại hội tạo điều kiện:
+   A. Cọ xát | B. Phát triển tâm lý | C. Tích lũy kinh nghiệm | D. Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý
+   -> Đáp án: D. Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý | Giải thích: Giúp học hỏi, rèn luyện, trưởng thành.
+81. ý nghĩa thành tích đại hội:
+   A. Thể thao, giáo dục và xã hội | B. Giáo dục | C. Xã hội | D. Thể thao
+   -> Đáp án: D. Thể thao, giáo dục và xã hội | Giải thích: Ý nghĩa toàn diện: thể thao, xã hội, giáo dụ
+82. Xu hướng đại hội hiện nay:
+   A. Giảm thi đấu | B. Thi đấu cá nhân | C. Tăng nội dung hỗn hợp | D. Loại điền kinh
+   -> Đáp án: C. Tăng nội dung hỗn hợp | Giải thích: Tăng các nội dung hỗn hợp tính mới.
+83. 4×400m nữ Việt Nam từng đạt:
+   A. Huy Chương Vàng SEA Games | B. Huy Chương Bạc ASIAD | C. Chuẩn Olympic | D. Kỷ lục thế giới
+   -> Đáp án: B. Huy Chương Bạc ASIAD | Giải thích: Đội nữ đạt Huy Chương Bạc ASIAD tiếp sức 4×400m.
+84. ảnh hưởng lớn thành tích chạy trung bình:
+   A. Màu giày | B. Khán giả | C. Sức bền và VO2max | D. Thời tiết nhẹ
+   -> Đáp án: C. Sức bền và VO2max | Giải thích: Sức bền quyết định
+85. Việt Nam lần đầu chung kết ASIAD:
+   A. 400m rào | B. 100m | C. 200m | D. Nhảy cao
+   -> Đáp án: A. 400m rào | Giải thích: 400m rào là lần đầu vào chung kết.
+86. Vận động viên Việt Nam dự Olympic:
+   A. Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan | B. Lê Tú Chinh | C. Quách Thị Lan | D. Trương Thanh Hằng
+   -> Đáp án: D. Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan | Giải thích: Cả ba đều từng dự Olympic.
+87. Nguyễn Văn Lai vô địch nội dung:
+   A. 5000m | B. 1500m | C. Marathon | D. 800m
+   -> Đáp án: A. 5000m | Giải thích: Vô địch nhiều lần ở 5000m.
+88. Lê Tú Chinh nổi nhất ở:
+   A. 100m | B. 200m | C. 400m | D. 800m
+   -> Đáp án: A. 100m | Giải thích: Lê Tú Chinh nhanh nhất 100m nữ.
+89. nhịp thở chạy trung bình:
+   A. Không cần chú ý | B. Nín thở | C. Nhanh, gấp | D. Đều và nhịp nhàng
+   -> Đáp án: D. Đều và nhịp nhàng | Giải thích: Giữ nhịp thở ổn định
+90. Nội dung Việt Nam đạt thành tích tốt tại SEA Games:
+   A. Ném lao | B. Chạy trung bình–dài | C. Nhảy sào | D. Chạy ngắn
+   -> Đáp án: B. Chạy trung bình–dài | Giải thích: Việt Nam mạnh các nhóm chạy trung bình, dài.
+91. Thế mạnh truyền thống Việt Nam:
+   A. Sức bền | B. Sức mạnh | C. Tốc độ | D. Linh hoạt
+   -> Đáp án: A. Sức bền | Giải thích: Sức bền là thế mạnh.
+92. Liên đoàn Điền kinh Thế giới (World Athletics) tiền thân là:
+   A. IOC | B. FINA | C. IAAF | D. FIFA
+   -> Đáp án: C. IAAF | Giải thích: Vì: Tiền thân là IAAF.
+93. Góc ném lao hợp lệ là:
+   A. 34,92° | B. 28,5° | C. 30° | D. 29°
+   -> Đáp án: A. 34,92° | Giải thích: Vì: Góc hợp lệ chính xác là 34,92 độ.
+94. World Athletics hiện nay có vai trò:
+   A. Ban hành, quản lý luật điền kinh | B. Quản lý SEA Games | C. Đào tạo vận động viên | D. Tổ chức Olympic
+   -> Đáp án: A. Ban hành, quản lý luật điền kinh | Giải thích: Vì: Ban hành, quản lý luật điền kinh.
+95. Thành tích thi đấu công nhận khi:
+   A. Có trọng tài | B. Có khán giả | C. Đúng luật | D. Có truyền hình
+   -> Đáp án: C. Đúng luật | Giải thích: Vì: Chỉ công nhận khi đúng luật.
+96. Luật yêu cầu trọng tài phải:
+   A. Khách quan | B. Ưu tiên chủ nhà | C. Cứng nhắc | D. Linh hoạt
+   -> Đáp án: A. Khách quan | Giải thích: Vì: Trọng tài luôn phải khách quan.
+97. Ứng dụng sinh lý học giúp cải thiện yếu tố nào?
+   A. Luật thi đấu | B. Trọng tài | C. Chiến thuật | D. Tốc độ phục hồi
+   -> Đáp án: D. Tốc độ phục hồi | Giải thích: Vì: Giúp phục hồi nhanh hơn.
+98. Nhịp hô trong bài thể dục tay không thường là gì?
+   A. 1-2-3-4 | B. 1-2 | C. Tự do | D. 1-2-2003
+   -> Đáp án: B. 1-2-3-4 | Giải thích: Vì: Theo nhịp 4
+99. Emil Zátopek giành Huy Chương Vàng Olympic ở các cự ly:
+   A. 5000m - 10000m – marathon | B. 800m - 1500m - 5000m | C. 10000m - marathon - 800m | D. 1500m - marathon - 3000m
+   -> Đáp án: A. 5000m - 10000m – marathon | Giải thích: Vì: Xuất sắc ở 5000m, 10000m, marathon.
+100. Giải vô địch điền kinh thế giới đầu tiên tổ chức năm:
+   A. 1983 | B. 1991 | C. 1979 | D. 1987
+   -> Đáp án: A. 1983 | Giải thích: Vì: Tổ chức lần đầu năm 1983.
+101. Điền kinh giúp quốc gia khẳng định:
+   A. Sức mạnh thể thao | B. Sức mạnh thể thao, trình độ huấn luyện và vị thế quốc tế | C. Trình độ huấn luyện | D. Vị thế quốc tế
+   -> Đáp án: D. Sức mạnh thể thao, trình độ huấn luyện và vị thế quốc tế | Giải thích: Vì: Vai trò về sức mạnh, danh dự quốc gia.
+102. Thành tích giải Vô địch Thế giới có giá trị so Olympic:
+   A. Ngang bằng chuyên môn | B. Thử nghiệm | C. Thấp hơn nhiều | D. Không đáng kể
+   -> Đáp án: A. Ngang bằng chuyên môn | Giải thích: Vì: Chuyên môn gần ngang Olympic.
+103. Giải vô địch điền kinh thế giới do tổ chức nào quản lý?
+   A. World Athletics | B. IOC | C. FIFA | D. WADA
+   -> Đáp án: A. World Athletics | Giải thích: Vì: Quản lý bởi World Athletics (IAAF cũ).
+104. Pentathlon cổ đại KHÔNG bao gồm nội dung nào?
+   A. Ném lao | B. Chạy tiếp sức | C. Ném đĩa | D. Nhảy xa
+   -> Đáp án: B. Chạy tiếp sức | Giải thích: Vì: Không gồm chạy tiếp sức.
+105. Đường tartan lần đầu xuất hiện Olympic:
+   A. Mexico 1968 | B. Tokyo 1964 | C. Montreal 1976 | D. Munich 1972
+   -> Đáp án: A. Mexico 1968 | Giải thích: Vì: Xuất hiện ở Olympic Mexico 1968.
+106. Vi phạm luật có thể dẫn tới:
+   A. Cảnh cáo | B. Hủy thành tích | C. Truất quyền thi đấu | D. Cảnh cáo, truất quyền thi đấu và hủy thành tích
+   -> Đáp án: D. Cảnh cáo, truất quyền thi đấu và hủy thành tích | Giải thích: Vì: Có thể bị cảnh cáo, truất quyền, hủy thành tích.
+107. Thành tích điền kinh phản ánh trực tiếp yếu tố nào?
+   A. Sức mạnh thể chất | B. Trí tuệ | C. Nghệ thuật | D. Kỹ năng xã hội
+   -> Đáp án: A. Sức mạnh thể chất | Giải thích: Vì: Thể hiện sức mạnh thể lực rõ nhất.
+108. Quốc gia được xem là cái nôi của điền kinh hiện đại?
+   A. Đức | B. Mỹ | C. Anh | D. Pháp
+   -> Đáp án: C. Anh | Giải thích: Vì: Anh là cái nôi điền kinh hiện đại.
+109. Xu hướng phát triển điền kinh ngày nay là:
+   A. Thu hẹp nội dung | B. Thành tích cao+cộng đồng | C. Phong trào | D. Chỉ thành tích
+   -> Đáp án: B. Thành tích cao+cộng đồng | Giải thích: Vì: Thành tích cao và phong trào cộng đồng.
+110. Điền kinh hiện đại hình thành mạnh mẽ vào thế kỷ nào?
+   A. 19 | B. 18 | C. 17 | D. 16
+   -> Đáp án: A. 19 | Giải thích: Vì: Phát triển mạnh thế kỷ 19.
+111. Vai trò của HLV điền kinh hiện đại là:
+   A. Huấn luyện kỹ thuật, quản lý tâm lý - khoa học và lập kế hoạch dài hạn | B. Quản lý tâm lý – khoa học | C. Huấn luyện kỹ thuật | D. Lập kế hoạch dài hạn
+   -> Đáp án: D. Huấn luyện kỹ thuật, quản lý tâm lý - khoa học và lập kế hoạch dài hạn | Giải thích: Vì: HLV đóng vai trò toàn diện.
+112. Gió vượt mức, thành tích:
+   A. Thi lại | B. Không công nhận kỷ lục | C. Hủy | D. Trừ điểm
+   -> Đáp án: B. Không công nhận kỷ lục | Giải thích: Vì: Vượt gió cho phép không công nhận kỷ lục.
+113. Điền kinh được xem là nền tảng đánh giá:
+   A. Phong trào thể thao quốc gia | B. Thành tích Olympic | C. Sức khỏe cộng đồng | D. Sức khỏe cộng đồng, phong trào thể thao quốc gia và thành tích Olympic.
+   -> Đáp án: D. Sức khỏe cộng đồng, phong trào thể thao quốc gia và thành tích Olympic. | Giải thích: Vì: Đánh giá sức khỏe, phong trào, thành tích.
+114. Đi bộ thể thao, yêu cầu nhất là:
+   A. Không nhảy | B. Một chân luôn tiếp đất | C. Chạy chậm | D. Tốc độ
+   -> Đáp án: B. Một chân luôn tiếp đất | Giải thích: Vì: Một chân luôn phải tiếp đất.
+115. Liu Xiang Huy Chương Vàng Olympic năm nào?
+   A. Athens 2004 | B. Beijing 2008 | C. Rio 2016 | D. London 2012
+   -> Đáp án: A. Athens 2004 | Giải thích: Vì: Huy Chương Vàng Olympic Athens 2004.
+116. Nữ vận động viên nhiều Huy Chương Vàng điền kinh Olympic nhất:
+   A. Allyson Felix | B. Jackie Joyner-Kersee | C. Florence Griffith-Joyner | D. Shelly-Ann Fraser-Pryce
+   -> Đáp án: A. Allyson Felix | Giải thích: Vì: Allyson Felix nhiều Huy Chương Vàng Olympic nữ nhất.
+117. Khi tập thể dục tay không cần chú ý điều gì?
+   A. Đúng nhịp và kỹ thuật | B. Không cần đều | C. Chỉ cần mạnh | D. Tập nhanh
+   -> Đáp án: A. Đúng nhịp và kỹ thuật | Giải thích: Vì: Phải đúng nhịp
+118. Usain Bolt giành Huy Chương Vàng Olympic 100m ở bao nhiêu kỳ liên tiếp?
+   A. 4 | B. 3 | C. 1 | D. 2
+   -> Đáp án: B. 3 | Giải thích: Vì: Usain Bolt ba kỳ Olympic liên tiếp vô địch 100m.
+119. Kỷ lục Olympic có thể bị phá tại:
+   A. Vòng loại | B. Bán kết | C. Chung kết | D. Bất kỳ vòng nào
+   -> Đáp án: D. Bất kỳ vòng nào | Giải thích: Vì: Bất cứ vòng nào đều có thể lập kỷ lục mới.
+120. Tần số bước chạy phụ thuộc vào yếu tố nào?
+   A. Kỹ thuật và sức mạnh | B. Chiều cao | C. Cân nặng | D. Trang phục
+   -> Đáp án: A. Kỹ thuật và sức mạnh | Giải thích: Vì: Liên quan sức mạnh tốc độ
+121. Olympic 1968 tại Mexico City nổi bật vì:
+   A. Độ cao ảnh hưởng thành tích | B. Ít kỷ lục | C. Thời tiết lạnh | D. Sân cỏ tự nhiên
+   -> Đáp án: A. Độ cao ảnh hưởng thành tích | Giải thích: Vì: Độ cao Mexico City ảnh hưởng mạnh thành tích.
+122. Điền kinh xuất hiện ngay từ Olympic hiện đại đầu tiên năm 1896 tại:
+   A. Rome | B. Paris | C. Athens | D. London
+   -> Đáp án: C. Athens | Giải thích: Vì: Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.
+123. Điền kinh Olympic hiện đại hướng tới giá trị:
+   A. Nhân văn | B. Thành tích cao, công bằng và nhân văn | C. Thành tích cao | D. Công bằng
+   -> Đáp án: D. Thành tích cao, công bằng và nhân văn | Giải thích: Vì: Hướng tới thành tích, công bằng, nhân văn.
+124. Thành tích đại hội giúp định hướng:
+   A. Đầu tư trọng điểm | B. Đào tạo trẻ | C. Đào tạo trẻ, đầu tư trọng điểm và chiến lược quốc gia | D. Chiến lược quốc gia
+   -> Đáp án: D. Đào tạo trẻ, đầu tư trọng điểm và chiến lược quốc gia | Giải thích: Vì: Định hướng phát triển nhiều mặt cho điền kinh.
+125. Lê Tú Chinh là vận động viên Việt Nam hiếm hoi đạt chuẩn:
+   A. Olympic | B. Giải trẻ | C. SEA Games | D. ASIAD
+   -> Đáp án: A. Olympic | Giải thích: Vì: Đạt chuẩn Olympic ở nội dung 100m nữ.
+126. Hoàng Nguyên Thanh giành Huy Chương Vàng SEA Games ở:
+   A. 3000m | B. 5000m | C. Marathon | D. 10000m
+   -> Đáp án: C. Marathon | Giải thích: Vì: Huy Chương Vàng ở marathon nam.
+127. Nội dung giúp Việt Nam đạt thành tích tốt tại SEA Games là:
+   A. Chạy ngắn | B. Ném lao | C. Chạy trung bình–dài | D. Nhảy sào
+   -> Đáp án: C. Chạy trung bình–dài | Giải thích: Vì: Việt Nam mạnh các nhóm chạy trung bình, dài.
+128. IAAF thành lập với mục đích chính nào?
+   A. Quản lý bóng đá | B. Tổ chức Olympic | C. Thống nhất luật điền kinh | D. Đào tạo huấn luyện viên
+   -> Đáp án: C. Thống nhất luật điền kinh | Giải thích: Vì: Thống nhất luật các nội dung điền kinh.
+129. Mũi lao cắm đất trước mới được tính thành tích:
+   A. Sai | B. Tùy trọng tài | C. Không quy định | D. Đúng
+   -> Đáp án: D. Đúng | Giải thích: Vì: Thành tích chỉ công nhận khi mũi lao cắm trước.
+130. Mục đích luật điền kinh là:
+   A. Phân loại | B. Đảm bảo công bằng | C. Tăng khó | D. Hạn chế vận động viên
+   -> Đáp án: B. Đảm bảo công bằng | Giải thích: Vì: Luật chủ yếu để tạo công bằng cho thi đấu.
+131. Làm rơi gậy tiếp sức, vận động viên:
+   A. Bị loại | B. Phải chạy lại | C. Trừ thời gian | D. Được nhặt và tiếp tục
+   -> Đáp án: D. Được nhặt và tiếp tục | Giải thích: Vì: Có thể nhặt và tiếp tục đường chạy.
+132. Thành tích ném được đo từ:
+   A. Điểm rơi gần nhất | B. Vạch ném | C. Mũi lao | D. Điểm ném
+   -> Đáp án: A. Điểm rơi gần nhất | Giải thích: Vì: Lấy từ vạch đến điểm rơi gần nhất.
+133. Môn điền kinh cổ đại chủ yếu nhằm mục đích gì?
+   A. Huấn luyện quân sự | B. Giải trí | C. Nghi lễ tôn giáo | D. Thương mại
+   -> Đáp án: A. Huấn luyện quân sự | Giải thích: Vì: Chủ yếu nhằm huấn luyện quân sự.
+134. Lệnh xuất phát trong chạy ngắn:
+   A. Chuẩn bị – chạy | B. Vào chỗ – chạy | C. Vào chỗ – sẵn sàng – chạy | D. Sẵn sàng – chạy
+   -> Đáp án: D. Vào chỗ – sẵn sàng – chạy | Giải thích: Vì: Lệnh đủ 3 bước: vào chỗ – sẵn sàng – chạy.
+135. Sự chuyên nghiệp hóa vận động viên điền kinh diễn ra mạnh từ:
+   A. Đầu TK XX | B. Giữa TK XX | C. Cuối TK XX | D. TK XXI
+   -> Đáp án: C. Cuối TK XX | Giải thích: Vì: Chuyên nghiệp hóa mạnh cuối TK XX.
+136. Khu vực trao – nhận gậy tiếp sức dài:
+   A. 30m | B. 20m | C. 40m | D. 10m
+   -> Đáp án: A. 30m | Giải thích: Vì: Khu vực trao – nhận dài 30 mét.
+137. Đi bộ thể thao xuất hiện tại Olympic từ năm:
+   A. 1920 | B. 1908 | C. 1904 | D. 1896
+   -> Đáp án: B. 1908 | Giải thích: Vì: Đi bộ thể thao có từ 1908.
+138. Nước đăng cai Olympic 1908 chuẩn hóa marathon là:
+   A. Mỹ | B. Pháp | C. Hy Lạp | D. Anh
+   -> Đáp án: D. Anh | Giải thích: Vì: Olympic 1908 tổ chức tại Anh.
+139. Môn thi điền kinh đầu tiên được ghi nhận tại Olympic cổ đại là?
+   A. Chạy stadion (192 m) | B. Chạy cự ly ngắn | C. Ném lao | D. Nhảy xa
+   -> Đáp án: A. Chạy stadion (192 m) | Giải thích: Vì: Chạy stadion là nội dung đầu tiên.
+140. Sân vận động Olympia xây dựng chủ yếu để phục vụ:
+   A. Các môn điền kinh | B. Đua xe ngựa | C. Võ thuật | D. Đấu vật
+   -> Đáp án: A. Các môn điền kinh | Giải thích: Vì: Sân chủ yếu phục vụ điền kinh.
+141. Luật áp dụng GDTC nhằm:
+   A. Giải trí | B. Giảng dạy đúng | C. Đánh giá | D. Thi đấu
+   -> Đáp án: B. Giảng dạy đúng | Giải thích: Vì: Giúp dạy kỹ thuật, động tác chuẩn xác.
+142. Khối xã hội chủ nghĩa nổi bật điền kinh nhờ:
+   A. Thời tiết | B. Thể hình di truyền | C. Hệ thống đào tạo tập trung | D. Công nghệ giày
+   -> Đáp án: C. Hệ thống đào tạo tập trung | Giải thích: Vì: Nổi bật với đào tạo tập trung.
+143. Động tác đầu tiên trong bài thể dục tay không là gì?
+   A. Tay | B. Bụng | C. Chân | D. Vươn thở
+   -> Đáp án: D. Vươn thở | Giải thích: Vì: Bắt đầu bằng vươn thở
+144. Nhảy xa 8,90m của Bob Beamon được lập tại:
+   A. Montreal 1976 | B. Munich 1972 | C. Tokyo 1964 | D. Mexico 1968
+   -> Đáp án: D. Mexico 1968 | Giải thích: Vì: Kỷ lục nhảy xa Olympic Mexico 1968.
+145. Vận động viên giành 4 Huy Chương Vàng điền kinh Olympic 1936 là:
+   A. Carl Lewis | B. Jesse Owens | C. Emil Zátopek | D. Paavo Nurmi
+   -> Đáp án: B. Jesse Owens | Giải thích: Vì: Jesse Owens giành 4 Huy Chương Vàng Berlin 1936.
+146. Olympic 1968 kỷ lục nhảy xa nổi tiếng của:
+   A. Ivana Vuleta | B. Carl Lewis | C. Mike Powell | D. Bob Beamon
+   -> Đáp án: D. Bob Beamon | Giải thích: Vì: Bob Beamon lập kỷ lục nhảy xa tại đây.
+147. Mike Powell phá kỷ lục nhảy xa Bob Beamon tại:
+   A. Olympic | B. SEA Games | C. ASIAD | D. Giải vô địch thế giới
+   -> Đáp án: D. Giải vô địch thế giới | Giải thích: Vì: Powell phá kỷ lục tại giải vô địch thế giới.
+148. Tay trong chạy cự ly ngắn có vai trò gì?
+   A. Giữ thăng bằng | B. Không quan trọng | C. Để vẫy | D. Chỉ để đẹp
+   -> Đáp án: A. Giữ thăng bằng | Giải thích: Hỗ trợ lực chạy
+149. ASIAD giúp đánh giá trình độ điền kinh của:
+   A. Châu lục | B. Quốc gia | C. Khu vực | D. Thế giới
+   -> Đáp án: A. Châu lục | Giải thích: Đánh giá mạnh/yếu cấp châu lục.
+150. Thành tích đại hội là căn cứ để:
+   A. Tuyển chọn vận động viên | B. Đầu tư huấn luyện | C. Tuyển chọn Vận động viên, đầu tư huấn luyện và đánh giá phong trào | D. Đánh giá phong trào
+   -> Đáp án: D. Tuyển chọn Vận động viên, đầu tư huấn luyện và đánh giá phong trào | Giải thích: Dùng cho tuyển chọn, đánh giá, đầu tư.
+151. Xu hướng các đại hội hiện nay là:
+   A. Thi đấu cá nhân | B. Loại điền kinh | C. Tăng nội dung hỗn hợp | D. Giảm thi đấu
+   -> Đáp án: C. Tăng nội dung hỗn hợp | Giải thích: Tăng các nội dung hỗn hợp tính mới.
+152. Điền kinh chiếm huy chương lớn SEA Games vì:
+   A. Truyền thống | B. Dễ tổ chức | C. Nhiều nội dung thi đấu | D. Ít tốn kinh phí
+   -> Đáp án: C. Nhiều nội dung thi đấu | Giải thích: Có nhiều nội dung thi đấu được tổ chức.
+153. Điền kinh Việt Nam thường giành thành tích tốt nhất tại:
+   A. SEA Games | B. Giải Vô địch Thế giới | C. Olympic | D. ASIAD
+   -> Đáp án: A. SEA Games | Giải thích: Thành tích tốt nhất ở SEA Games.
+154. Olympic tổ chức chu kỳ:
+   A. 4 năm | B. 2 năm | C. 3 năm | D. 5 năm
+   -> Đáp án: A. 4 năm | Giải thích: Cứ 4 năm tổ chức một lần.
+155. Vận động viên đạt chuẩn Olympic phải:
+   A. Đạt chuẩn thành tích | B. Tuân thủ luật doping | C. Quốc tịch, đạt chuẩn thành tích và tuân thủ luật doping | D. Quốc tịch
+   -> Đáp án: D. Quốc tịch, đạt chuẩn thành tích và tuân thủ luật doping | Giải thích: Đủ quốc tịch, thành tích và chống doping.
+156. Quốc gia thống trị điền kinh SEA Games là:
+   A. Việt Nam | B. Singapore | C. Thái Lan | D. Indonesia
+   -> Đáp án: C. Thái Lan | Giải thích: Thái Lan thống trị điền kinh SEA Games.
+157. Điền kinh quyết định vị trí toàn đoàn vì:
+   A. Ít quốc gia mạnh | B. Ít môn | C. Dễ thắng | D. Nhiều huy chương
+   -> Đáp án: D. Nhiều huy chương | Giải thích: Vì có nhiều bộ huy chương nhất.
+158. Khi chạy trung bình, nhịp thở nên như thế nào?
+   A. Nín thở | B. Nhanh, gấp | C. Không cần chú ý | D. Đều và nhịp nhàng
+   -> Đáp án: D. Đều và nhịp nhàng | Giải thích: Giữ nhịp thở ổn định
+159. Điền kinh Việt Nam phát triển mạnh nhóm vận động viên:
+   A. Nam | B. Cao tuổi | C. Nữ | D. Trẻ em
+   -> Đáp án: C. Nữ | Giải thích: Đội nữ phát triển mạnh hơn nam.
+160. Trong chạy 1500m, số vòng sân chuẩn là bao nhiêu?
+   A. 3.75 vòng | B. 2 vòng | C. 1 vòng | D. 5 vòng
+   -> Đáp án: D. 3.75 vòng | Giải thích: 1500m ≈ 3.75 vòng sân 400m
+161. Tiếp sức 4×400m nữ Việt Nam từng đạt:
+   A. Huy Chương Vàng SEA Games | B. Huy Chương Bạc ASIAD | C. Chuẩn Olympic | D. Kỷ lục thế giới
+   -> Đáp án: B. Huy Chương Bạc ASIAD | Giải thích: Đội nữ đạt Huy Chương Bạc ASIAD tiếp sức 4×400m.
+162. Nguyễn Văn Lai nhiều lần vô địch SEA Games nội dung:
+   A. Marathon | B. 5000m | C. 1500m | D. 800m
+   -> Đáp án: B. 5000m | Giải thích: Vì: Vô địch nhiều lần ở 5000m.
+163. Nam đầu tiên của Việt Nam giành Huy Chương Vàng marathon SEA Games:
+   A. Nguyễn Văn Lai | B. Hoàng Nguyên Thanh | C. Lê Văn Phúc | D. Trịnh Quốc Lượng
+   -> Đáp án: B. Hoàng Nguyên Thanh | Giải thích: Vì: Hoàng Nguyên Thanh là nam đầu tiên vô địch marathon.
+164. Điều kiện giúp nữ Việt Nam đạt thành tích:
+   A. Tâm lý | B. Thể hình | C. Phù hợp sinh lý | D. Thể hình, tâm lý và phù hợp sinh lý
+   -> Đáp án: D. Thể hình, tâm lý và phù hợp sinh lý | Giải thích: Vì: Đầy đủ cả thể hình, tâm lý, sinh lý.
+165. Thành tích cao nhất của Việt Nam tại ASIAD điền kinh là:
+   A. Huy Chương Bạc | B. Huy Chương Đồng | C. Không huy chương | D. Huy Chương Vàng
+   -> Đáp án: A. Huy Chương Bạc | Giải thích: Vì: Cao nhất tại ASIAD là Huy Chương Bạc
+166. Điền kinh là môn mang về nhiều Huy Chương Vàng nhất cho Việt Nam tại SEA Games vì:
+   A. Nhiều nội dung | B. Thi đấu dễ | C. Luật đơn giản | D. Ít đối thủ
+   -> Đáp án: A. Nhiều nội dung | Giải thích: Vì: Có nhiều nội dung thi đấu, tăng cơ hội Huy Chương Vàng.
+167. Nguyễn Thị Oanh giành 4 Huy Chương Vàng SEA Games 32 ở các nội dung:
+   A. 800–1500–3000–5000m | B. 400–800–1500–3000m | C. 1500–3000–5000–marathon | D. 400–800–1500–5000m
+   -> Đáp án: A. 800–1500–3000–5000m | Giải thích: Vì: 800m, 1500m, 3000m, 5000m là thế mạnh của Oanh.
+168. Nguyễn Thị Oanh nổi bật ở các cự ly:
+   A. Marathon | B. 100m–200m | C. 400m–800m | D. 800m–1500m–3000m
+   -> Đáp án: D. 800m–1500m–3000m | Giải thích: Vì: 800m, 1500m, 3000m là sở trường của Oanh.
+169. Lê Tú Chinh nổi nhất ở nội dung nào?
+   A. 100m | B. 200m | C. 400m | D. 800m
+   -> Đáp án: A. 100m | Giải thích: Vì: Lê Tú Chinh nhanh nhất 100m nữ.
+170. Điền kinh Việt Nam bắt đầu phát triển có hệ thống mạnh mẽ từ giai đoạn:
+   A. 1945–1954 | B. Sau năm 1975 | C. Trước năm 1945 | D. 1954–1975
+   -> Đáp án: B. Sau năm 1975 | Giải thích: Vì: Sau 1975 điền kinh phát triển mạnh.
+171. Vận động viên điền kinh Việt Nam đầu tiên giành Huy Chương Vàng SEA Games là:
+   A. Nguyễn Thị Oanh | B. Vũ Bích Hường | C. Trương Thanh Hằng | D. Nguyễn Tiến Cường
+   -> Đáp án: D. Nguyễn Tiến Cường | Giải thích: Vì: Nguyễn Tiến Cường giành Huy Chương Vàng đầu tiên.
+172. Thế mạnh truyền thống điền kinh Việt Nam:
+   A. Sức mạnh | B. Sức bền | C. Tốc độ | D. Linh hoạt
+   -> Đáp án: B. Sức bền | Giải thích: Vì: Sức bền là thế mạnh.
+173. Thành tích điền kinh Việt Nam phản ánh rõ nhất:
+   A. Phong trào cơ sở | B. Trình độ huấn luyện | C. Trình độ huấn luyện, đầu tư thể thao và phong trào cơ sở | D. Đầu tư thể thao
+   -> Đáp án: D. Trình độ huấn luyện, đầu tư thể thao và phong trào cơ sở | Giải thích: Vì: Đánh giá toàn diện phong trào, huấn luyện, đầu tư.
+174. Nam vận động viên nổi bật cự ly trung bình của Việt Nam là:
+   A. Lê Tiến Long | B. Trần Văn Lâm | C. Bùi Văn Hiếu | D. Nguyễn Văn Lai
+   -> Đáp án: D. Nguyễn Văn Lai | Giải thích: Vì: Nguyễn Văn Lai nổi bật trung bình.
+175. Nam vận động viên marathon nổi bật của Việt Nam là:
+   A. Hoàng Nguyên Thanh | B. Lê Văn Phúc | C. Nguyễn Văn Long | D. Bùi Văn Hiếu
+   -> Đáp án: A. Hoàng Nguyên Thanh | Giải thích: Vì: Hoàng Nguyên Thanh nổi bật marathon.
+176. Yếu tố nào ảnh hưởng lớn đến thành tích chạy trung bình?
+   A. Khán giả | B. Sức bền và VO2max | C. Màu giày | D. Thời tiết nhẹ
+   -> Đáp án: B. Sức bền và VO2max | Giải thích: Vì: Sức bền quyết định
+177. Nội dung đưa Việt Nam lần đầu vào chung kết ASIAD:
+   A. 400m rào | B. Nhảy cao | C. 200m | D. 100m
+   -> Đáp án: A. 400m rào | Giải thích: Vì: 400m rào là lần đầu vào chung kết.
+178. Xuất phát trong chạy trung bình thường là gì?
+   A. Xuất phát ngồi | B. Xuất phát cao | C. Không xuất phát | D. Xuất phát thấp
+   -> Đáp án: B. Xuất phát cao | Giải thích: Vì: Dùng xuất phát cao
+179. Vận động viên Việt Nam nào đã dự Olympic điền kinh:
+   A. Trương Thanh Hằng | B. Lê Tú Chinh | C. Quách Thị Lan | D. Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan
+   -> Đáp án: D. Trương Thanh Hằng, Lê Tú Chinh và Quách Thị Lan | Giải thích: Vì: Cả ba đều từng dự Olympic.
+180. Nội dung điền kinh Việt Nam gặp khó nhất:
+   A. Đi bộ | B. Chạy ngắn | C. Chạy dài | D. Nhảy
+   -> Đáp án: B. Chạy ngắn | Giải thích: Vì: Yếu ở các nội dung chạy tốc độ.
+181. Vũ Bích Hường nổi bật ở nội dung nào?
+   A. Nhảy sào | B. Nhảy cao | C. Nhảy ba bước | D. Nhảy xa
+   -> Đáp án: A. Nhảy sào | Giải thích: Vì: Hường mạnh ở nhảy sào.
+182. Luật yêu cầu vận động viên thi với tinh thần:
+   A. Trung thực và fair-play | B. Fair-play | C. Trung thực | D. Quyết liệt
+   -> Đáp án: C. Trung thực và fair-play | Giải thích: Trung thực, fair‑play là nguyên tắc thi đấu.
+183. Châu lục thống trị cự ly trung bình, dài từ TK XX?
+   A. Châu Âu | B. Châu Phi | C. Châu Á | D. Châu Mỹ
+   -> Đáp án: B. Châu Phi | Giải thích: Châu Phi với thế mạnh đường trường.
+184. Quyết định cuối trong điền kinh thuộc về:
+   A. HLV | B. Ban huấn luyện | C. Vận động viên | D. Trọng tài trưởng
+   -> Đáp án: D. Trọng tài trưởng | Giải thích: Trọng tài trưởng quyết định cuối cùng.
+185. Sau Thế chiến II, điền kinh phát triển mạnh nhờ:
+   A. May mắn | B. Truyền thông xã hội | C. Khoa học huấn luyện | D. Tài trợ cá nhân
+   -> Đáp án: C. Khoa học huấn luyện | Giải thích: Phát triển mạnh nhờ khoa học huấn luyện.
+186. Ở Việt Nam, điền kinh du nhập mạnh mẽ từ:
+   A. 1954–1975 | B. 1945–1954 | C. Sau 1975 | D. Trước 1945
+   -> Đáp án: C. Sau 1975 | Giải thích: Phát triển mạnh từ sau 1975.
+187. Trong chạy 800m, vận động viên nhập làn sau đoạn quy định:
+   A. Theo bốc thăm | B. Chạy tự do | C. Chạy theo làn suốt | D. Nhập làn sau đoạn quy định
+   -> Đáp án: D. Nhập làn sau đoạn quy định | Giải thích: Sau một đoạn, vận động viên được nhập làn.
+188. Vận động viên xuất phát sớm sẽ bị:
+   A. Trừ điểm | B. Chạy lại | C. Loại trực tiếp | D. Nhắc nhở
+   -> Đáp án: C. Loại trực tiếp | Giải thích: Phạm quy xuất phát sẽ bị loại ngay.
+189. Xuất phát sớm xác định khi vận động viên phản ứng dưới:
+   A. 0,20 giây | B. 0,10 giây | C. 0,15 giây | D. 0,05 giây
+   -> Đáp án: B. 0,10 giây | Giải thích: Dưới 0,10 giây là phạm quy.
+190. Tên gọi mới của IAAF từ năm 2019 là:
+   A. International Athletics | B. Athletics World | C. Global Athletics | D. World Athletics
+   -> Đáp án: D. World Athletics | Giải thích: Đổi tên thành World Athletics.
+191. Bolt giành Huy Chương Vàng 100m Olympic các năm:
+   A. 2012–2016–2021 | B. 2008–2012–2016 | C. 2004–2008–2012 | D. 2000–2004–2008
+   -> Đáp án: B. 2008–2012–2016 | Giải thích: Huy Chương Vàng Olympic 2008, 2012, 2016.
+192. Giải Vô địch Thế giới điền kinh tổ chức chu kỳ:
+   A. 4 năm | B. 1 năm | C. 2 năm | D. 3 năm
+   -> Đáp án: C. 2 năm | Giải thích: Mỗi 2 năm tổ chức 1 lần.
+193. Olympic 1968 tại Mexico City nổi bật vì độ cao:
+   A. Sân cỏ tự nhiên | B. Thời tiết lạnh | C. Ít kỷ lục | D. Độ cao ảnh hưởng thành tích
+   -> Đáp án: D. Độ cao ảnh hưởng thành tích | Giải thích: Độ cao Mexico City ảnh hưởng mạnh thành tích.
+194. Điền kinh chiếm huy chương lớn SEA Games vì nội dung:
+   A. Dễ tổ chức | B. Ít tốn kinh phí | C. Truyền thống | D. Nhiều nội dung thi đấu
+   -> Đáp án: D. Nhiều nội dung thi đấu | Giải thích: Có nhiều nội dung thi đấu được tổ chức.
+195. Thành tích tại Olympic chịu ảnh hưởng lớn của các yếu tố:
+   A. Tâm lý | B. Điều kiện sân bãi | C. Tâm lý, thời tiết và điều kiện sân bãi | D. Thời tiết
+   -> Đáp án: D. Tâm lý, thời tiết và điều kiện sân bãi | Giải thích: Ảnh hưởng nhiều yếu tố: tâm lý, thời tiết, sân bãi.
+196. Thành tích điền kinh đại hội có ý nghĩa:
+   A. Xã hội | B. Thể thao, giáo dục và xã hội | C. Thể thao | D. Giáo dục
+   -> Đáp án: D. Thể thao, giáo dục và xã hội | Giải thích: Ý nghĩa toàn diện: thể thao, xã hội, giáo dục.
+197. Thành tích giải Vô địch Thế giới có giá trị so Olympic là:
+   A. Thử nghiệm | B. Thấp hơn nhiều | C. Không đáng kể | D. Ngang bằng chuyên môn
+   -> Đáp án: D. Ngang bằng chuyên môn | Giải thích: Chuyên môn gần ngang Olympic.
+198. Điền kinh là môn trọng điểm mọi đại hội vì:
+   A. Nền tảng | B. Dễ tổ chức | C. Nền tảng và nhiều nội dung | D. Nhiều nội dung
+   -> Đáp án: D. Nền tảng và nhiều nội dung | Giải thích: Là môn nền tảng, nhiều nội dung.
+199. Tư thế xuất phát của chạy cự ly ngắn là gì?
+   A. Xuất phát đứng | B. Xuất phát tự do | C. Xuất phát cao | D. Xuất phát thấp
+   -> Đáp án: D. Xuất phát thấp | Giải thích: Xuất phát thấp giúp tăng tốc nhanh
+200. ASIAD có vai trò gì với điền kinh châu Á?
+   A. Đỉnh cao cấp châu lục | B. Giải phong trào | C. Giao lưu | D. Giải thử nghiệm
+   -> Đáp án: A. Đỉnh cao cấp châu lục | Giải thích: ASIAD là đỉnh cao châu lục điền kinh.
+201. Nội dung điền kinh có Huy Chương Vàng nhiều nhất Olympic?
+   A. Chạy | B. Ném | C. Đi bộ | D. Nhảy
+   -> Đáp án: A. Chạy | Giải thích: Các nội dung chạy chiếm nhiều Huy Chương Vàng nhất.
+202. Vận động viên thành công SEA Games tiến lên đâu?
+   A. ASIAD | B. Olympic | C. ASIAD, Olympic và giải thế giới | D. Giải thế giới
+   -> Đáp án: D. ASIAD, Olympic và giải thế giới | Giải thích: Có thể tiến lên ASIAD, Olympic, thế giới.
+203. Giai đoạn nào quan trọng nhất trong chạy cự ly ngắn?
+   A. Về đích | B. Nghỉ | C. Giữa quãng | D. Xuất phát và tăng tốc
+   -> Đáp án: D. Xuất phát và tăng tốc | Giải thích: Quyết định thành tích
+204. Các đại hội tạo điều kiện cho vận động viên:
+   A. Tích lũy kinh nghiệm | B. Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý | C. Phát triển tâm lý | D. Cọ xát
+   -> Đáp án: D. Cọ xát, tích lũy kinh nghiệm và phát triển tâm lý | Giải thích: Giúp học hỏi, rèn luyện, trưởng thành.
+205. Olympic là giấc mơ của vận động viên điền kinh vì:
+   A. Mức cạnh tranh cao | B. Ghi dấu lịch sử | C. Danh hiệu | D. Danh hiệu, mức cạnh tranh cao và ghi dấu lịch sử
+   -> Đáp án: D. Danh hiệu, mức cạnh tranh cao và ghi dấu lịch sử | Giải thích: Đỉnh cao mơ ước, danh giá, khó đạt.
+206. Điền kinh xuất hiện ngay từ kỳ Olympic hiện đại đầu tiên 1896 tại:
+   A. Athens | B. Paris | C. London | D. Rome
+   -> Đáp án: A. Athens | Giải thích: Athens là nơi xuất hiện điền kinh Olympic hiện đại đầu.

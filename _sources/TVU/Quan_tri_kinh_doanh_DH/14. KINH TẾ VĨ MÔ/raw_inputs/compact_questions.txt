@@ -1,0 +1,456 @@
+1. Kinh tế vĩ mô ít đề cập đến:
+   A. Thất nghiệp | B. Sự thay đổi giá cả tương đối | C. Mức sống | D. Sự thay đổi mức giá chung
+   -> Đáp án: B. Sự thay đổi giá cả tương đối | Giải thích: Giá cả tương đối của từng mặt hàng cụ thể thuộc phạm vi nghiên cứu của Kinh tế vi mô.
+2. Tất cả những yếu tố dưới đây là bộ phận của thu nhập quốc dân, trừ:
+   A. Tiền trả tù nhân cho công việc họ làm trong tù. | B. Trợ cấp ốm đau. | C. Tiền lương cảnh sát. | D. Lương của những người làm trong các tổ chức từ thiện.
+   -> Đáp án: B. Trợ cấp ốm đau. | Giải thích: Trợ cấp (Transfer payments) là khoản tiền chuyển giao một chiều, không phát sinh từ việc sản xuất hàng hoá dịch vụ nên không tính vào thu nhập quốc dân.
+3. Tại Việt Nam nếu GDP lớn hơn GNP thì:
+   A. Người nước ngoài đang sản xuất ở Việt Nam nhiều hơn so với người Việt Nam đang sản xuất ở nước ngoài. | B. Người Việt Nam đang sản xuất ở nước ngoài nhiều hơn so với người nước ngoài đang sản xuất ở Việt Nam. | C. GDP thực tế lớn hơn GDP danh nghĩa. | D. GNP thực tế lớn hơn GNP danh nghĩa.
+   -> Đáp án: A. Người nước ngoài đang sản xuất ở Việt Nam nhiều hơn so với người Việt Nam đang sản xuất ở nước ngoài. | Giải thích: GDP = GNP - NFA. GDP > GNP tức NFA (Thu nhập ròng từ nước ngoài) < 0. Nghĩa là thu nhập của người nước ngoài tạo ra tại VN lớn hơn thu nhập của người VN tạo ra ở nước ngoài.
+4. Khoản chi tiêu 40.000$ mua một chiếc xe BMW được sản xuất tại Đức của bạn được tính vào GDP của Việt Nam như thế nào?
+   A. Xuất khẩu ròng tăng 40.000$ | B. Xuất khẩu ròng giảm 40.000$ | C. Đầu tư tăng 40.000$ và xuất khẩu ròng tăng 40.000$ | D. Tiêu dùng tăng 40.000$ và xuất khẩu ròng giảm 40.000$
+   -> Đáp án: D. Tiêu dùng tăng 40.000$ và xuất khẩu ròng giảm 40.000$ | Giải thích: Xe nhập khẩu làm Tiêu dùng (C) tăng, đồng thời Nhập khẩu (IM) tăng làm Xuất khẩu ròng (NX = EX - IM) giảm một khoản tương ứng. Tổng GDP không đổi.
+5. "Chỉ số giá hàng tiêu dùng ở Việt Nam tăng khoảng 12% mỗi năm trong giai đoạn 2007-2010" câu nói này thuộc:
+   A. Kinh tế vi mô và thực chứng | B. Kinh tế vi mô và chuẩn tắc | C. Kinh tế vĩ mô và chuẩn tắc | D. Kinh tế vĩ mô và thực chứng
+   -> Đáp án: D. Kinh tế vĩ mô và thực chứng | Giải thích: "Chỉ số giá" (lạm phát) là vấn đề vĩ mô. Câu nói mô tả một sự thật khách quan đã xảy ra (số liệu 12%) nên là nhận định thực chứng.
+6. Chủ đề nào dưới đây được kinh tế vĩ mô quan tâm?
+   A. Chính sách tiền tệ, chính sách tài khóa, lạm phát và thất nghiệp | B. Lạm phát và thất nghiệp | C. Chính sách tài khóa | D. Chính sách tiền tệ
+   -> Đáp án: D. Chính sách tiền tệ, chính sách tài khóa, lạm phát và thất nghiệp | Giải thích: Vĩ mô nghiên cứu tổng thể nền kinh tế thông qua các chính sách lớn và các chỉ tiêu tổng hợp như lạm phát, thất nghiệp. Phương án A bao hàm đầy đủ nhất.
+7. Theo lý thuyết của Keynes kết hợp chính sách nào trong các chính sách sau đây thích hợp nhất đối với một Chính phủ đang cắt giảm thất nghiệp?
+   A. Phá giá, tăng thuế và cắt giảm chi tiêu của Chính phủ. | B. Tăng thuế thu nhập và tăng chi tiêu của Chính phủ. | C. Phá giá, giảm thuế và giảm chi tiêu của Chính phủ. | D. Cắt giảm thuế và tăng chi tiêu của Chính phủ.
+   -> Đáp án: D. Cắt giảm thuế và tăng chi tiêu của Chính phủ. | Giải thích: Để giảm thất nghiệp cần kích cầu bằng chính sách tài khóa mở rộng: Tăng chi tiêu chính phủ (G) và Giảm thuế (T).
+8. Phát biểu nào sau đây KHÔNG đúng?
+   A. Thất nghiệp là tình trạng mà những người trong độ tuổi lao động có đăng ký tìm việc nhưng chưa có việc làm hoặc chờ được gọi đi làm việc. | B. Tổng cầu dịch chuyển là do chịu tác động của các nhân tố ngoài mức giá chung trong nền kinh tế. | C. Sản lượng tiềm năng là mức sản lượng thực cao nhất mà một quốc gia đạt được. | D. Lạm phát là tình trạng mức giá chung trong nền kinh tế tăng lên cao trong một khoảng thời gian nào đó.
+   -> Đáp án: C. Sản lượng tiềm năng là mức sản lượng thực cao nhất mà một quốc gia đạt được. | Giải thích: Sản lượng tiềm năng (Y*) là mức sản lượng đạt được khi nền kinh tế sử dụng hợp lý các nguồn lực (không phải cao nhất tuyệt đối), tại đó lạm phát ổn định và thất nghiệp ở mức tự nhiên.
+9. Trong nền kinh tế mở, phát biểu nào sau đây đúng?
+   A. Tổng sản phẩm quốc dân nhỏ hơn tổng sản phẩm quốc nội | B. Tổng sản phẩm quốc dân bằng tổng sản phẩm quốc nội | C. Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội khác nhau ở phần thu nhập yếu tố ròng | D. Tổng sản phẩm quốc dân lớn hơn tổng sản phẩm quốc nội
+   -> Đáp án: C. Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội khác nhau ở phần thu nhập yếu tố ròng | Giải thích: GNP = GDP + NIA (Thu nhập yếu tố ròng từ nước ngoài). Nền kinh tế mở có giao thương và dòng vốn quốc tế nên xuất hiện NIA.
+10. Có các chỉ tiêu như sau: GNP = 5000; DI = 4100; B = -200; C = 3800; NX = -100. Giả sử khấu hao, lợi nhuận nộp và không chia, NIA đều bằng không. Chi tiêu của Chính phủ về hàng hóa và dịch vụ là:
+   A. G = 900 | B. G = 800 | C. G = 1000 | D. G = 1100
+   -> Đáp án: D. G = 1100 | Giải thích: Vì De=0, NIA=0 nên Y = GDP = GNP = 5000.Thu nhập khả dụng DI = Y - T ➔ T = 5000 - 4100 = 900.Cán cân ngân sách B = T - G ➔ -200 = 900 - G ➔ G = 1100.
+11. Sản phẩm trung gian có thể được định nghĩa là sản phẩm:
+   A. Được sử dụng và sản xuất ra hàng hóa và dịch vụ khác | B. Được tính trực tiếp vào GDP | C. Được mua trong năm nay, nhưng được sử dụng trong năm sau đó | D. Được bán cho người sử dụng cuối cùng
+   -> Đáp án: A. Được sử dụng và sản xuất ra hàng hóa và dịch vụ khác | Giải thích: Sản phẩm trung gian là nguyên vật liệu đầu vào bị tiêu hao hoàn toàn trong quá trình sản xuất ra sản phẩm cuối cùng.
+12. Những khoản mục nào sau đây sẽ được tính vào GDP năm nay?
+   A. Chính phủ chi trợ cấp cho đồng bào bị lũ năm nay. | B. Máy in mới sản xuất trong năm nay được công ty xuất bản mua. | C. Máy tính cá nhân được sản xuất năm trước, được một sinh viên mua để chuẩn bị thi học kỳ trong năm nay. | D. Một chiếc ô tô mới được nhập khẩu từ nước ngoài.
+   -> Đáp án: B. Máy in mới sản xuất trong năm nay được công ty xuất bản mua. | Giải thích: Máy in mới mua bởi doanh nghiệp là hàng hóa cuối cùng (đầu tư tư nhân - I). Trợ cấp (A) không tính, máy năm trước (C) không tính, xe nhập (D) không tính.
+13. Giả sử GDP danh nghĩa năm 2011 là 20 tỷ và năm 2012 là 25,3 tỷ. Biết chỉ số giá năm 2011 là 100% và năm 2012 là 115%. Tốc độ tăng trưởng kinh tế năm 2012 là:
+   A. 20,9% | B. 10% | C. 15% | D. 26,5%
+   -> Đáp án: B. 10% | Giải thích: GDP thực 2011 = 20 / 1.0 = 20.GDP thực 2012 = 25.3 / 1.15 = 22.Tốc độ tăng trưởng = ((22 - 20) / 20) * 100% = 10%.
+14. Trong nền kinh tế giản đơn và nền kinh tế đóng có Chính phủ, phát biểu nào sau đây đúng?
+   A. Tổng sản phẩm quốc dân nhỏ hơn tổng sản phẩm quốc nội | B. Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội không có mối quan hệ với nhau | C. Tổng sản phẩm quốc dân bằng tổng sản phẩm quốc nội | D. Tổng sản phẩm quốc dân lớn hơn tổng sản phẩm quốc nội
+   -> Đáp án: C. Tổng sản phẩm quốc dân bằng tổng sản phẩm quốc nội | Giải thích: Kinh tế đóng tức là không có giao thương quốc tế (NFA = 0) nên GDP = GNP.
+15. Nếu tính theo phương pháp giá trị gia tăng thì GDP bằng:
+   A. Tổng thu nhập gia tăng của các nhân tố sản xuất trong nước | B. Tổng giá trị gia tăng của tất cả các ngành trong nền kinh tế | C. Tổng giá trị hàng hoá và dịch vụ trừ khấu hao | D. Tổng chi phí tăng thêm phát sinh từ việc sử dụng các nhân tố sản xuất như lao động, vốn, đất đai và năng lực kinh doanh
+   -> Đáp án: B. Tổng giá trị gia tăng của tất cả các ngành trong nền kinh tế | Giải thích: Theo phương pháp sản xuất, GDP = Tổng VA (Value Added) của toàn bộ các doanh nghiệp trong nền kinh tế.
+16. Tỉ lệ lạm phát năm 2002 bằng 9% có nghĩa là:
+   A. Chỉ số giá hàng tiêu dùng năm 2002 tăng thêm 9% so với năm 2001. | B. Giá hàng tiêu dùng năm 2002 tăng thêm 9% so với năm 2001. | C. Giá hàng tiêu dùng năm 2002 tăng thêm 9% so với năm gốc. | D. Chỉ số giá hàng tiêu dùng năm 2002 tăng thêm 9% so với năm gốc.
+   -> Đáp án: B. Chỉ số giá hàng tiêu dùng năm 2002 tăng thêm 9% so với năm 2001. | Giải thích: Tỷ lệ lạm phát năm t đo lường mức độ tăng phần trăm của mức giá chung (CPI) năm t so với năm trước đó (t-1).
+17. Do sự gia tăng giá xăng khiến cho người tiêu dùng đi xe đạp nhiều hơn và đi xe hơi ít hơn, nên CPI có xu hướng ước tính không đầy đủ chi phí sinh hoạt.
+   A. Có thể thay thể sản phẩm khác khi tính CPI | B. Sai | C. Đúng | D. Không thể kết luận
+   -> Đáp án: B. Sai | Giải thích: Sai, vì CPI sử dụng một giỏ hàng hóa cố định nên nó bỏ qua sự thay thế của người tiêu dùng sang các mặt hàng rẻ hơn. Do đó CPI có xu hướng phóng đại (ước tính quá cao) chi phí sinh hoạt chứ không phải ước tính không đầy đủ.
+18. GDP thực và GDP danh nghĩa của một năm bằng nhau nếu:
+   A. Tỷ lệ lạm phát của năm hiện hành bằng tỷ lệ lạm phát của năm trước. | B. Chỉ số giá của năm hiện hành bằng chỉ số giá của năm gốc. | C. Chỉ số giá của năm hiện hành bằng chỉ số giá của năm trước. | D. Tỷ lệ lạm phát của năm hiện hành bằng tỷ lệ lạm phát của năm gốc.
+   -> Đáp án: B. Chỉ số giá của năm hiện hành bằng chỉ số giá của năm gốc. | Giải thích: GDP thực = GDP danh nghĩa / Chỉ số giá. Do đó GDP thực = GDP danh nghĩa khi Chỉ số giá = 1 (hoặc 100%), tức là bằng mức giá của năm gốc.
+19. Nếu mức giá tăng gấp đôi, phát biểu nào sau đây đúng?
+   A. Thu nhập danh nghĩa không bị ảnh hưởng | B. Lượng cầu tiền giảm một nửa | C. Giá trị của tiền bị cắt giảm một nửa | D. Cung tiền bị cắt giảm một nửa
+   -> Đáp án: C. Giá trị của tiền bị cắt giảm một nửa | Giải thích: Giá trị của tiền (sức mua) tỷ lệ nghịch với mức giá chung (V = 1/P). Mức giá tăng gấp đôi thì sức mua giảm một nửa.
+20. Lạm phát có thể được đo lường bằng tất cả các chỉ số sau đây ngoại trừ:
+   A. Chỉ số giá hàng hóa thành phẩm | B. Chỉ số giá tiêu dùng | C. Chỉ số giá sản xuất | D. Chỉ số điều chỉnh GDP
+   -> Đáp án: A. Chỉ số giá hàng hóa thành phẩm | Giải thích: Lạm phát thường được đo lường bằng CPI, PPI (sản xuất) hoặc GDP Deflator. Không có thước đo chung nào mang tên 'Chỉ số giá hàng hóa thành phẩm' riêng biệt để đo lạm phát.
+21. Theo số liệu của Tổng cục Thống kê tỉ lệ lạm phát của Việt Nam năm 2006 là 6,6%. Điều đó có nghĩa là:
+   A. Chỉ số giá tiêu dùng của năm 2006 tăng 6,6% so với năm gốc. | B. Chỉ số điều chỉnh GDP của năm 2006 tăng 6,6% so với năm gốc. | C. Chỉ số điều chỉnh GDP của năm 2006 tăng 6,6% so với năm 2005. | D. Chỉ số giá tiêu dùng của năm 2006 tăng 6,6% so với năm 2005.
+   -> Đáp án: D. Chỉ số giá tiêu dùng của năm 2006 tăng 6,6% so với năm 2005. | Giải thích: Tỷ lệ lạm phát được công bố rộng rãi thường dựa vào Chỉ số giá tiêu dùng (CPI). Mức tăng 6,6% là so sánh mức giá của năm 2006 so với năm liền trước là 2005.
+22. Trong một nền kinh tế, khi có đầu tư và chi tiêu quá mức của tư nhân, của Chính phủ hoặc xuất khẩu tăng mạnh sẽ dẫn đến tình trạng:
+   A. Lạm phát do cầu kéo | B. Lạm phat do chi phí đẩy | C. Lạm phát do phát hành tiền | D. Lạm phát do giá yếu tố sản xuất tăng lên
+   -> Đáp án: A. Lạm phát do cầu kéo | Giải thích: Việc tăng mạnh các thành phần của tổng cầu (C, I, G, NX) khiến tổng cầu vượt quá khả năng cung ứng của nền kinh tế (cầu kéo), làm mức giá chung tăng cao.
+23. Sản phẩm trung gian và sản phẩm cuối cùng khác nhau ở:
+   A. Độ bền trong quá trình sử dụng | B. Chất lượng | C. Mục đích sử dụng | D. Thời gian tiêu thụ
+   -> Đáp án: C. Mục đích sử dụng | Giải thích: Cùng một sản phẩm (ví dụ: bột mì) có thể là trung gian nếu doanh nghiệp mua về làm bánh bán, nhưng lại là cuối cùng nếu hộ gia đình mua về tự nấu ăn. Sự khác biệt nằm ở mục đích sử dụng.
+24. Nếu đầu tư gia tăng 15 và xu hướng tiêu dùng biên là 0,8, khuynh hướng đầu tư biên = 0. Mức sản lượng sẽ:
+   A. Gia tăng thêm là 75 | B. Gia tăng thêm là 57 | C. Gia tăng thêm là 27 | D. Gia tăng thêm là 19
+   -> Đáp án: A. Gia tăng thêm là 75 | Giải thích: Số nhân chi tiêu k = 1 / (1 - MPC) = 1 / (1 - 0.8) = 5.Sản lượng gia tăng = k * ΔI = 5 * 15 = 75.
+25. Giả sử ta có mức sản lượng cân bằng là Y = 850. Biết Yp = 1000 và Un = 5%. Tỷ lệ thất nghiệp tại mức sản lượng cân bằng:
+   A. 12,5% | B. 15,2% | C. 13,8% | D. 20%
+   -> Đáp án: A. 12,5% | Giải thích: Theo Định luật Okun: u = Un + 50 * (Yp - Y)/Yp.u = 5% + 50 * (1000 - 850) / 1000 = 5% + 50 * 0.15 = 5% + 7.5% = 12.5%.
+26. Số nhân của nền kinh tế giản đơn trong trường hợp đầu tư thay đổi theo sản lượng là:
+   A. k = 1 / (1 - MPC) | B. k = 1 / (1 - MPC - MPI) | C. k = 1 / MPS | D. k = 1 / (1 - MPC + MPI)
+   -> Đáp án: B. k = 1 / (1 - MPC - MPI) | Giải thích: Nền kinh tế giản đơn có AD = C + I. Khi đầu tư phụ thuộc sản lượng (MPI > 0), số nhân tổng quát k = 1 / (1 - MPC - MPI). (Chú thích: Câu gốc thiếu nội dung option, Agent tự động khôi phục cấu trúc chuẩn).
+27. Tìm câu SAI trong các câu sau đây?
+   A. MPS = 1- MPC | B. MPS = ΔYd / ΔS | C. MPC = 1- MPS | D. MPC + MPS = 1
+   -> Đáp án: B. MPS = ΔYd / ΔS | Giải thích: Theo lý thuyết, khuynh hướng tiết kiệm biên MPS = ΔS / ΔYd. Phương án B đã đảo ngược tử số và mẫu số nên đây là câu sai.
+28. Giả sử M0 = 6; MPM = 0,1; MPS = 0,2; MPT = 0,1 và mức sản lượng là Y = 450. Vậy giá trị hàng hóa nhập tại mức sản lượng trên sẽ là
+   A. M = 39 | B. M = 40 | C. M = 45 | D. M = 51
+   -> Đáp án: D. M = 51 | Giải thích: Hàm nhập khẩu: M = M0 + MPM * Y = 6 + 0.1 * 450 = 51. Các số liệu MPS và MPT được đưa vào để gây nhiễu.
+29. Giả sử ta có: Cm =0,55, Im=0,14, Tm=0,2, Mm =0,08, C0 =38, Io=100, T0=20, M0=38, G=120, X= 40. Tình trạng ngân sách tại điểm cân bằng:
+   A. Thặng dư | B. Thâm hụt | C. Thiếu thông tin để kết luận | D. Cân bằng
+   -> Đáp án: B. Thâm hụt | Giải thích: Thiết lập phương trình AD = C + I + G + X - M = 249 + 0.5Y. Tại Y=AD, tìm được Y = 498.Thu ngân sách T = T0 + Tm*Y = 20 + 0.2*498 = 119.6.Cán cân B = T - G = 119.6 - 120 = -0.4 < 0. Ngân sách thâm hụt.
+30. Giả sử (số liệu bài trên)... Chính phủ tăng chi tiêu thêm 20 và đầu tư tư nhân tăng thêm 5. Mức sản lượng cân bằng mới:
+   A. Y = 600 | B. Y = 448 | C. Y = 548 | D. Y = 500
+   -> Đáp án: C. Y = 548 | Giải thích: Từ bài trước, số nhân k = 1/(1 - 0.5) = 2. Sản lượng ban đầu = 498.Tổng cầu tự định tăng thêm ΔAD = ΔG + ΔI = 20 + 5 = 25.Sản lượng tăng thêm ΔY = k * ΔAD = 2 * 25 = 50. Y mới = 498 + 50 = 548.
+31. Khi Y < YP, khi nào nền kinh tế quốc gia tái thiết lập được cân đối bên trong?
+   A. Khi giá cả và tiền lương linh hoạt | B. Khi giá cả và tiền lương cứng nhắc | C. Trong ngắn hạn, cân đối bên trong được tái thiết lập và tổng cầu (sản lượng) giảm. | D. Trong dài hạn, nền kinh tế sẽ không tái thiết lập được cân đối bên trong
+   -> Đáp án: A. Khi giá cả và tiền lương linh hoạt | Giải thích: Khi suy thoái (Y < YP), thị trường lao động dư thừa. Nếu lương và giá linh hoạt, chi phí sản xuất sẽ giảm dần, làm dịch chuyển đường tổng cung ngắn hạn (SRAS) sang phải, đưa nền kinh tế về mức toàn dụng YP trong dài hạn.
+32. Nếu khuynh hướng tiêu dùng biên (Cm) là 0,8, đầu tư biên (Im) là 0,2, thuế biên (Tm) là 0,2, nhập khẩu biên (Mm) là 0,14. Số nhân của thuế là:
+   A. -2,67 | B. 3,33 | C. -3,33 | D. 2,67
+   -> Đáp án: D. -2,67 | Giải thích: Số nhân tổng cầu k = 1 / [1 - Cm(1-Tm) - Im + Mm] = 1 / [1 - 0.8(0.8) - 0.2 + 0.14] = 1 / 0.3 = 3.333.Số nhân của thuế kT = -Cm * k = -0.8 * 3.333 = -2.67.
+33. Với số nhân tổng quát K = 4, tổng cầu tăng thêm 100 thì sản lượng tăng thêm:
+   A. 300 | B. 250 | C. 400 | D. 100
+   -> Đáp án: C. 400 | Giải thích: ΔY = K * ΔAD = 4 * 100 = 400. (Chú thích: Câu gốc thiếu giá trị 100 ở tổng cầu tăng thêm, Agent đã tự bù dựa trên đáp án để đề bài hợp logic).
+34. Hàm số tiêu dùng: C = 20 + 0,9 Yd (Yd: thu nhập khả dụng). Tiết kiệm S ở mức thu nhập khả dụng 100 là:
+   A. S=10 | B. S= -10 | C. S= 5 | D. S= 0
+   -> Đáp án: B. S= -10 | Giải thích: Tại Yd = 100, mức tiêu dùng C = 20 + 0.9*100 = 110.Mức tiết kiệm S = Yd - C = 100 - 110 = -10.
+35. Thu nhập kỳ vọng trong tương lai tăng khiến cho:
+   A. lượng tổng cầu giảm | B. tổng cầu giảm | C. lượng tổng cầu tăng | D. Tổng cầu tăng
+   -> Đáp án: D. Tổng cầu tăng | Giải thích: Sự lạc quan về thu nhập tương lai khuyến khích người dân tăng tiêu dùng ngay ở hiện tại, dẫn đến đường tổng cầu dịch chuyển sang phải (tổng cầu tăng).
+36. Khoản mục nào sau đây KHÔNG được tính vào GDP của năm 2015?
+   A. Doanh thu dịch vụ của nhà môi giới bất động sản năm 2015 | B. Một ngôi nhà được xây dựng năm 2014 và được bán lần đầu tiên trong năm 2015 | C. Doanh thu của dịch vụ cắt tóc năm 2015 | D. Doanh thu của một chiếc xe Honda sản xuất năm 2015 ở Tennessee
+   -> Đáp án: B. Một ngôi nhà được xây dựng năm 2014 và được bán lần đầu tiên trong năm 2015 | Giải thích: GDP chỉ tính giá trị hàng hóa dịch vụ sản xuất ra TRONG NĂM hiện tại. Nhà xây năm 2014 đã được tính vào GDP 2014 dưới dạng đầu tư, không tính lại vào 2015.
+37. Vấn đề nào sau đây KHÔNG được các nhà kinh tế vĩ mô quan tâm nghiên cứu?
+   A. Các yếu tố quyết định lạm phát. | B. Thị phần tương đối giữa Vietcombank và Sacombank. | C. Tăng trưởng GDP thực tế của Việt Nam. | D. Các cân thương mại của Việt Nam.
+   -> Đáp án: B. Thị phần tương đối giữa Vietcombank và Sacombank. | Giải thích: Vĩ mô nghiên cứu tổng thể nền kinh tế. Sự cạnh tranh thị phần giữa các doanh nghiệp hoặc ngân hàng cụ thể là đối tượng nghiên cứu của Kinh tế vi mô.
+38. Nếu hai nước cùng khởi đầu với mức GDP bình quân đầu người như nhau, và một nước tăng trưởng 2%/năm còn nước kia tăng trưởng 4%/năm, thì kết luận gì?
+   A. GDP bình quân của một nước sẽ luôn lớn hơn GDP bình quân của nước còn lại 2%. | B. Mức sống của hai nước sẽ gặp nhau do quy luật lợi suất giảm dần đối với tư bản. | C. Mức sống của nước có tốc độ tăng trưởng 4% sẽ tăng dần khoảng cách với mức sống của nước tăng trưởng chậm hơn do tăng trưởng kép. | D. Năm sau, kinh tế của nước tăng trưởng 4% sẽ lớn gấp hai lần nước tăng trưởng 2%.
+   -> Đáp án: C. Mức sống của nước có tốc độ tăng trưởng 4% sẽ tăng dần khoảng cách với mức sống của nước tăng trưởng chậm hơn do tăng trưởng kép. | Giải thích: Sự tăng trưởng liên tục tạo ra hiệu ứng lãi kép (tăng trưởng kép), làm cho khoảng cách giữa hai nước nới rộng rất lớn theo thời gian, không dừng lại ở mức 2%.
+39. Hạng mục nào dưới đây KHÔNG nằm trong cách tính GNP?
+   A. Chi tiêu trợ cấp xã hội và giá trị thỏa mãn của việc giải trí nghỉ ngơi | B. Lương giáo viên phổ thông | C. Công việc nội trợ được chi trả trong nước | D. Chi tiêu của Chính phủ về hàng hóa và dịch vụ
+   -> Đáp án: A. Chi tiêu trợ cấp xã hội và giá trị thỏa mãn của việc giải trí nghỉ ngơi | Giải thích: Trợ cấp xã hội là chuyển giao một chiều, không tạo ra hàng hóa. Giá trị giải trí vô hình không có giao dịch trên thị trường nên cũng bị loại khỏi GNP.
+40. Tốc độ tăng GDP thực tế của Việt Nam năm 2006 là 8,2%. Điều đó có nghĩa là:
+   A. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm gốc. | B. GDP danh nghĩa của năm 2006 bằng 108,2% so với năm gốc. | C. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm 2005. | D. GDP danh nghĩa của năm 2006 bằng 108,2% so với năm 2005.
+   -> Đáp án: C. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm 2005. | Giải thích: Tăng trưởng luôn dựa vào GDP thực (tính theo giá cố định). Tăng 8,2% nghĩa là GDP thực bằng 108,2% so với năm liền kề trước đó (2005).
+41. Trong nền kinh tế mở, GDP tính theo phương pháp chi tiêu và theo luồng sản phẩm cuối cùng đều bằng:
+   A. GDP = C + I + G + X – M | B. GDP = C + I + G + Te | C. GDP = C + I + G + X + M | D. GDP = C + I + G + D.
+   -> Đáp án: A. GDP = C + I + G + X – M | Giải thích: Đây là công thức chuẩn đo lường Tổng sản phẩm quốc nội theo chi tiêu tổng cầu, với X - M là xuất khẩu ròng (NX).
+42. Thu nhập khả dụng là
+   A. Thu nhập của công chúng bao gồm cả thuế thu nhập cá nhân. | B. Thu nhập được quyền dùng tự do theo ý muốn dân chúng. | C. Tiết kiệm còn lại sau khi đã tiêu dùng. | D. Thu nhập tài sản ròng từ nước ngoài.
+   -> Đáp án: B. Thu nhập được quyền dùng tự do theo ý muốn dân chúng. | Giải thích: Thu nhập khả dụng (Yd) là thu nhập còn lại của dân cư sau khi nộp thuế trực thu, họ có toàn quyền quyết định đem đi tiêu dùng (C) hay tiết kiệm (S).
+43. Lợi nhuận do một công ty Việt Nam tạo ra tại Mátxcơva sẽ được tính vào:
+   A. cả GDP và GNP của Nga | B. cả GDP và GNP của Việt Nam | C. GDP của Việt Nam và GNP của Nga | D. GNP của Việt Nam và GDP của Nga
+   -> Đáp án: D. GNP của Việt Nam và GDP của Nga | Giải thích: GDP tính theo lãnh thổ (tại Nga -> GDP Nga). GNP tính theo quốc tịch (do công ty Việt Nam sở hữu -> GNP Việt Nam).
+44. Chính sách nào sau đây của chính phủ thất bại đối với việc giảm tỷ lệ thất nghiệp?
+   A. Thiết lập các cơ quan việc làm | B. Tăng tiền lương tối thiểu | C. Thiết lập chương trình đào tạo công nhân | D. Giảm trợ cấp thất nghiệp
+   -> Đáp án: B. Tăng tiền lương tối thiểu | Giải thích: Việc ép tiền lương tối thiểu cao hơn mức cân bằng thị trường sẽ khiến doanh nghiệp cắt giảm nhân công, gây dư thừa lao động, làm TĂNG thất nghiệp cơ cấu chứ không phải giảm.
+45. Thành phần nào sau đây thuộc lực lượng lao động của quốc gia?
+   A. Học sinh trường trung học chuyên nghiệp | B. Sinh viên năm cuối | C. Bộ đội xuất ngũ | D. Người nội trợ
+   -> Đáp án: C. Bộ đội xuất ngũ | Giải thích: Bộ đội xuất ngũ trong độ tuổi lao động có nhu cầu việc làm được xếp vào lực lượng lao động. Học sinh, sinh viên, và người nội trợ toàn thời gian thuộc nhóm dân số không tham gia LLLĐ.
+46. Yếu tố nào sau đây là nguyên nhân của lạm phát cao?
+   A. Ngân sách chính phủ bội chi và được tài trợ bằng nợ vay nước ngoài. | B. Ngân sách chính phủ bội chi bất luận nó được tài trợ thế nào. | C. Ngân sách chính phủ bội chi và được tài trợ bằng phát hành tín phiếu kho bạc. | D. Ngân sách chính phủ bội chi và được tài trợ bằng phát hành tiền giấy.
+   -> Đáp án: D. Ngân sách chính phủ bội chi và được tài trợ bằng phát hành tiền giấy. | Giải thích: Việc Chính phủ bù đắp thâm hụt bằng cách in thêm tiền (tài trợ bằng tiền giấy) sẽ làm cung tiền (M) tăng đột biến, gây ra lạm phát rất cao (siêu lạm phát).
+47. Nền kinh tế giản đơn có: C = 120 + 0,7Yd; I = 50 + 0,1Y; Yp = 1000. Sản lượng cần phải thay đổi là bao nhiêu để đạt được mức sản lượng tiềm năng?
+   A. 150 | B. 140 | C. 120 | D. 130
+   -> Đáp án: A. 150 | Giải thích: Tổng cầu AD = C + I = 170 + 0.8Y. Tại Y = AD ➔ Y = 850.Mức Yp = 1000. Lượng cần thay đổi = Yp - Y = 1000 - 850 = 150.
+48. Trong nền kinh tế giản đơn giả sử có hai khu vực sau: C = 120 + 0,7Yd; I = 50 + 0,1Y. Mức sản lượng cân bằng là:
+   A. 1000 | B. 600 | C. 850 | D. 750
+   -> Đáp án: C. 850 | Giải thích: AD = C + I = 170 + 0.8Y. Tại điểm cân bằng Y = AD ➔ Y = 170 / (1 - 0.8) = 850.
+49. Giả sử M0 = 6; MPM = 0,1; MPS = 0,2; MPT = 0,1 và mức sản lượng là 450. Vậy giá trị hàng hóa nhập tại mức sản lượng trên sẽ là
+   A. M = 51 | B. M = 39 | C. M = 40 | D. M = 45
+   -> Đáp án: A. M = 51 | Giải thích: Hàm nhập khẩu M = M0 + MPM * Y = 6 + 0.1 * 450 = 51.
+50. Số nhân chi tiêu của Chính phủ về hàng hóa và dịch vụ:
+   A. Một trừ số nhân đầu tư | B. Bằng với số nhân của đầu tư | C. Bằng với số nhân chi chuyển nhượng | D. Nghịch đảo số nhân đầu tư
+   -> Đáp án: B. Bằng với số nhân của đầu tư | Giải thích: Chi tiêu của CP (G) và Đầu tư tư nhân (I) đều tác động trực tiếp và toàn phần vào tổng cầu (ΔAD = ΔG hoặc ΔI), do đó số nhân của chúng (k) luôn bằng nhau.
+51. Chi chuyển nhượng của chính phủ giảm khiến cho:
+   A. tổng cầu tăng | B. tổng cầu giảm | C. lượng tổng cầu tăng | D. lượng tổng cầu giảm
+   -> Đáp án: D. tổng cầu giảm | Giải thích: Chi chuyển nhượng (Tr) giảm làm thu nhập khả dụng (Yd) của dân giảm ➔ Tiêu dùng (C) giảm ➔ Dẫn đến đường tổng cầu dịch sang trái (Tổng cầu giảm).
+52. Yếu tố nào sau đây thay đổi khi di chuyển dọc theo đường tổng cầu?
+   A. Lợi nhuận trong tương lai của các dự án đầu tư. | B. Thu nhập trong tương lai của hộ gia đình. | C. Khối lượng tiền trong nền kinh tế. | D. Mức giá chung
+   -> Đáp án: D. Mức giá chung | Giải thích: Đường tổng cầu biểu diễn mối quan hệ giữa Mức giá (P) và Sản lượng (Y). Chỉ có sự thay đổi của Mức giá chung (biến nội sinh trên trục tung) mới làm trượt/di chuyển dọc theo đường tổng cầu.
+53. Khi cung tiền và cầu tiền được biểu diễn bằng một đồ thị với trục tung là lãi suất và trục hoành là lượng tiền, mức giá tăng:
+   A. Dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng | B. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | C. Dịch chuyển đường cầu tiền sang trái và làm tăng lãi suất cân bằng | D. Dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng
+   -> Đáp án: B. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | Giải thích: Khi thu nhập giảm, cầu tiền giao dịch giảm dẫn tới đường cầu tiền (MD) dịch chuyển sang trái. Với cung tiền không đổi, điểm cân bằng mới sẽ nằm ở mức lãi suất thấp hơn.
+54. Hoạt động nào sau đây của ngân hàng trung ương sẽ làm tăng cơ sở tiền tệ?
+   A. Bán ngoại tệ trên thị trường ngoại hối | B. Hạ tỷ lệ dự trữ bắt buộc đối với các ngân hàng thương mại | C. Tăng lãi suất chiết khấu | D. Cho các ngân hàng thương mại vay
+   -> Đáp án: D. Cho các ngân hàng thương mại vay | Giải thích: Cơ sở tiền tệ (MB) = Tiền mặt + Dự trữ. Khi NHTW cho NHTM vay, khoản dự trữ của NHTM tăng lên làm MB tăng trực tiếp. Việc hạ dự trữ bắt buộc chỉ tăng số nhân tiền tệ m chứ không tăng MB.
+55. Nếu lạm phát trong thực tế lớn hơn so với mức mà mọi người kỳ vọng, thì phát biểu nào sau đây đúng?
+   A. Lãi suất thực tế không bị ảnh hưởng | B. Của cải được tái phân phối từ người đi vay sang người cho vay | C. Của cải được tái phân phối từ người cho vay sang người đi vay | D. Không có sự tái phân phối nào xảy ra
+   -> Đáp án: C. Của cải được tái phân phối từ người cho vay sang người đi vay | Giải thích: Lãi suất thực = Lãi suất danh nghĩa - Lạm phát thực tế. Lạm phát bất ngờ tăng cao làm lãi suất thực giảm, tiền mất giá nên người đi vay hưởng lợi vì trả nợ bằng đồng tiền rẻ hơn, người cho vay bị thiệt.
+56. Lãi suất danh nghĩa 7%, cung tiền tăng 5%/năm. Nếu chính phủ tăng tốc độ tăng tiền từ 5% lên đến 9%, hiệu ứng Fisher cho thấy rằng trong dài hạn, lãi suất danh nghĩa sẽ là:
+   A. 9% | B. 12% | C. 11% | D. 4%
+   -> Đáp án: C. 11% | Giải thích: Tăng trưởng cung tiền tăng thêm 4% (từ 5% lên 9%) làm lạm phát cũng tăng thêm 4%. Theo hiệu ứng Fisher (lãi suất danh nghĩa điều chỉnh 1:1 với lạm phát), lãi suất danh nghĩa mới = 7% + 4% = 11%.
+57. Để thúc đẩy tăng trưởng, Chính phủ KHÔNG nên làm gì sau đây?
+   A. Quốc hữu hóa các ngành quan trọng | B. Kiểm soát sự gia tăng dân số | C. Thúc đẩy thương mại tự do | D. Khuyến khích tiết kiệm và đầu tư
+   -> Đáp án: A. Quốc hữu hóa các ngành quan trọng | Giải thích: Các chính sách mở cửa thương mại, thu hút đầu tư, tiết kiệm và quản lý dân số đều là những biện pháp truyền thống tốt để tăng trưởng (mô hình Solow). Quốc hữu hóa thường dập tắt động lực cạnh tranh.
+58. Ngân hàng thương mại tạo tiền bằng cách
+   A. Cho khách hàng vay tiền | B. Bán trái phiếu cho ngân hàng trung ương | C. Nhận tiền gửi của khách hàng | D. Bán trái phiếu cho công chúng
+   -> Đáp án: A. Cho khách hàng vay tiền | Giải thích: Bản chất của quá trình tạo tiền của NHTM là thông qua việc cho vay lại các khoản tiền gửi dư thừa (sau khi trích lập dự trữ bắt buộc) để tạo ra các khoản tiền gửi phái sinh mới.
+59. Mở rộng tiền tệ (hoặc nới lỏng tiền tệ):
+   A. Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách hạ lãi suất chiết khấu, giảm dự trữ bắt buộc, hoặc mua trái phiếu chính phủ | B. Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách tăng lãi suất chiết khấu, tăng tỷ lệ dự trữ bắt buộc, hoặc bán ra chứng khoán nhà nước | C. Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách phát hành trái phiếu chính phủ. | D. Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách giảm thuế, tăng trợ cấp xã hội, hoặc tăng chi tiêu ngân sách
+   -> Đáp án: A. Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách hạ lãi suất chiết khấu, giảm dự trữ bắt buộc, hoặc mua trái phiếu chính phủ | Giải thích: Đáp án B là thắt chặt tiền tệ. Đáp án D là chính sách tài khóa. Chỉ có A là mô tả đầy đủ 3 công cụ nới lỏng tiền tệ.
+60. Tác động ngắn hạn của chính sách nới lỏng tiền tệ trong nền kinh tế mở với cơ chế tỷ giá hối đoái thả nổi là:
+   A. Đồng nội tệ tăng giá | B. Thặng dư hoặc tăng thâm hụt cán cân thương mại | C. Đồng nội tệ giảm giá | D. Sản lượng giảm
+   -> Đáp án: C. Đồng nội tệ giảm giá | Giải thích: Nới lỏng tiền tệ ➔ Lãi suất giảm ➔ Vốn chảy ra nước ngoài ➔ Cầu ngoại tệ tăng, Cung ngoại tệ giảm ➔ Tỷ giá E tăng, tức là Đồng nội tệ bị giảm giá (mất giá) so với ngoại tệ.
+61. Trong cơ chế tỷ giá hối đoái thả nổi hoàn toàn, phát biểu nào sau đây đúng?
+   A. Dự trữ ngoại tệ của quốc gia không thay đổi, bất luận diễn biến trên thị trường ngoại hối | B. Dự trữ ngoại tệ của quốc gia tăng khi tỷ giá hối đoái giảm | C. Dự trữ ngoại tệ của quốc gia thay đổi tùy theo diễn biến trên thị trường ngoại hối | D. Dự trữ ngoại tệ của quốc gia giảm khi tỷ giá hối đoái tăng
+   -> Đáp án: A. Dự trữ ngoại tệ của quốc gia không thay đổi, bất luận diễn biến trên thị trường ngoại hối | Giải thích: Thả nổi hoàn toàn nghĩa là tỷ giá được xác định duy nhất bởi quy luật cung - cầu thị trường, Ngân hàng Trung ương tuyệt đối không can thiệp mua bán, nên Quỹ dự trữ ngoại hối quốc gia không thay đổi.
+62. Giả sử: C = 100 + 0,8Yd ; I = 240 + 0,16Y – 80r; X = 210; M = 50 + 0,2Y; G = 500; T = 50 + 0,2Y. Phương trình đường IS có dạng?
+   A. Y = 2400 - 320r | B. Y = 2400 + 320r | C. Y = 2400 + 200r | D. Y = 2400 – 200r
+   -> Đáp án: D. Y = 2400 – 200r | Giải thích: C = 100 + 0.8(Y - 50 - 0.2Y) = 60 + 0.64Y.Cân bằng Y = AD = C + I + G + X - M ➔ Y = (60+0.64Y) + (240+0.16Y-80r) + 500 + 210 - (50+0.2Y).➔ 0.4Y = 960 - 80r ➔ Y = 2400 - 200r.
+63. Nếu gia tăng chi tiêu 10 tỷ dẫn đến đường IS dịch chuyển 40 tỷ, có thể kết luận rằng số nhân tồng cầu là:
+   A. 4 | B. 10 | C. 40 | D. 0,2
+   -> Đáp án: C. 4 | Giải thích: Khoảng cách dịch chuyển ngang của đường IS do G thay đổi chính bằng: ΔIS = k * ΔG. Ta có 40 = k * 10 ➔ Số nhân k = 4.
+64. Các điểm nằm trên đường IS thỏa mãn điều kiện:
+   A. Thị trường tiền tệ cân bằng | B. Thị trường chứng khoán cân bằng | C. Thị trường hàng hóa cân bằng | D. Thị trường ngoại hối cân bằng.
+   -> Đáp án: C. Thị trường hàng hóa cân bằng | Giải thích: Đường IS (Investment = Savings) tập hợp các điểm phối hợp giữa Lãi suất (r) và Sản lượng (Y) sao cho thị trường hàng hóa (cầu hàng hóa) cân bằng.
+65. Giả sử đường IS: Y = 2400 – 200r và LM: r = -6 + 0,005Y. Sản lượng và lãi suất cân bằng sẽ là:
+   A. r = 3%, Y = 3600 | B. r = 5%, Y =1800 | C. r = 4%, Y =1800 | D. r = 3%, Y =1800
+   -> Đáp án: D. r = 3%, Y =1800 | Giải thích: Giải hệ PT: Thay LM vào IS ➔ Y = 2400 - 200(-6 + 0.005Y) = 3600 - Y ➔ 2Y = 3600 ➔ Y = 1800.Thế ngược lại r = -6 + 0.005(1800) = 3 (tức 3%).
+66. Trên đồ thị, trục hoành ghi sản lượng, trục tung ghi mức giá chung, đường tổng cung AS dịch chuyển khi:
+   A. Mức giá chung thay đổi | B. Công nghệ sản xuất có những thay đổi đáng kể | C. Thu nhập quốc gia không đổi | D. Chính phủ thay đổi các khoản chi ngân sách
+   -> Đáp án: B. Công nghệ sản xuất có những thay đổi đáng kể | Giải thích: Mức giá (trục tung) thay đổi sẽ gây ra sự trượt (di chuyển dọc) đường AS. Chính phủ chi ngân sách làm dịch chuyển AD. Tiến bộ công nghệ làm dịch chuyển (Shift) nguyên đường AS.
+67. Các nhà kinh tế học cổ điển cho rằng đường tổng cung AS:
+   A. AS nằm ngang | B. AS nằm ngang khi Y<YP và thẳng đứng khi Y=YP | C. Thẳng đứng tại mức sản lượng tiềm năng | D. AS dốc lên
+   -> Đáp án: C. Thẳng đứng tại mức sản lượng tiềm năng | Giải thích: Trường phái Cổ điển tin vào sự linh hoạt hoàn toàn của giá và lương, cho rằng nền kinh tế luôn tự điều chỉnh ở mức toàn dụng, do đó AS luôn thẳng đứng (đường dài hạn).
+68. Đường tổng cung ngắn hạn:
+   A. có độ dốc là số dương. | B. là đường thẳng đứng. | C. có độ dốc là số âm. | D. là đường nằm ngang.
+   -> Đáp án: A. có độ dốc là số dương. | Giải thích: Trong ngắn hạn, khi mức giá chung tăng, tiền lương danh nghĩa thường cứng nhắc, lợi nhuận thực doanh nghiệp tăng nên họ mở rộng quy mô, tạo ra đường SRAS dốc lên (độ dốc dương).
+69. Tiến bộ công nghệ sẽ:
+   A. làm đường SAS dịch chuyển sang phải và không làm đường LAS dịch chuyển. | B. không làm dịch chuyển đường LAS và đường SAS. | C. làm đường LAS dịch chuyển sang phải và không làm đường SAS dịch chuyển. | D. làm cả đường LAS và đường SAS dịch chuyển sang phải.
+   -> Đáp án: D. làm cả đường LAS và đường SAS dịch chuyển sang phải. | Giải thích: Tiến bộ công nghệ làm tăng năng lực cốt lõi của nền kinh tế, qua đó đẩy mức sản lượng tiềm năng lên, làm dịch chuyển cả Tổng cung dài hạn (LAS) và Tổng cung ngắn hạn (SAS) sang phải.
+70. Đường tổng cầu (AD) dịch chuyển là do:
+   A. Các nhân tố tác động đến C, I, G, X, M thay đổi | B. Mức giá chung | C. Năng lực sản xuất của quốc gia thay đổi | D. Mức giá chung trong nền kinh tế thay đổi
+   -> Đáp án: A. Các nhân tố tác động đến C, I, G, X, M thay đổi | Giải thích: Sự thay đổi của mức giá chỉ gây trượt dọc trên AD. Tổng cầu AD = C+I+G+X-M, sự kiện phi giá nào thay đổi cấu thành này sẽ làm dịch chuyển đường AD.
+71. Tiền lương danh nghĩa giảm, thì:
+   A. làm tăng lượng tổng cung dài hạn. | B. làm giảm lượng tổng cung dài hạn. | C. làm tăng lượng tổng cung ngắn hạn. | D. làm giảm lượng tổng cung ngắn hạn.
+   -> Đáp án: C. làm tăng lượng tổng cung ngắn hạn. | Giải thích: Tiền lương danh nghĩa giảm làm giảm chi phí đầu vào, khiến đường cung ngắn hạn (SRAS) dịch sang phải, tức là tăng lượng tổng cung trong ngắn hạn. (Tổng cung dài hạn phụ thuộc nguồn lực chứ không phụ thuộc tiền lương).
+72. Trong ngắn hạn đường tổng cung có dạng:
+   A. thể hiện mức sản lượng thực tiềm năng. | B. thẳng đứng. | C. dịch chuyển khi mức giá chung thay đổi. | D. thể hiện tác động của mức giá chung lên sản lượng thực khi giá và các yếu tố khác không đổi.
+   -> Đáp án: D. thể hiện tác động của mức giá chung lên sản lượng thực khi giá và các yếu tố khác không đổi. | Giải thích: Đường AS dốc lên trong ngắn hạn mô tả quan hệ thuận chiều: Mức giá chung (P) thay đổi (tác động) sẽ làm thay đổi sản lượng cung cấp (Y) trong điều kiện giá yếu tố đầu vào (như lương) chưa kịp thay đổi (cứng nhắc).
+73. Để tính tốc độ tăng trưởng kinh tế giữa các thời kỳ, người ta sử dụng:
+   A. Chỉ tiêu danh nghĩa | B. Chỉ tiêu thực | C. Chỉ tiêu sản xuất | D. Chỉ tiêu theo giá thị trường
+   -> Đáp án: B. Chỉ tiêu thực | Giải thích: Tốc độ tăng trưởng kinh tế được tính dựa trên GDP thực để loại trừ sự ảnh hưởng của lạm phát (sự thay đổi giá cả).
+74. Theo cách tiếp cận chi tiêu trong việc tính GDP, khoản mục chi trả lương cho công nhân viên chức làm việc cho bộ máy quản lý nhà nước được tính là:
+   A. Tiêu dùng | B. Không tính vào GDP | C. Mua hàng của Chính phủ | D. Đầu tư
+   -> Đáp án: C. Mua hàng của Chính phủ | Giải thích: Chi trả lương cho cán bộ, công chức nhà nước được xem là khoản Chính phủ mua dịch vụ sức lao động, tính vào G (Mua hàng của Chính phủ).
+75. Thu nhập được tạo ra từ một công ty liên doanh (giữa Việt Nam và Nhật Bản) tại Việt Nam sẽ được tính vào:
+   A. Cả GDP và GNP của hai nước | B. GDP của Việt Nam và GNP của Nhật Bản | C. GNP của Việt Nam và GDP của Nhật Bản | D. Cả GDP và GNP của Việt Nam; GNP của Nhật Bản
+   -> Đáp án: B. GDP của Việt Nam và GNP của Nhật Bản | Giải thích: Sản xuất "tại Việt Nam" nên tính vào GDP của Việt Nam. Doanh nghiệp Nhật Bản nên thu nhập này thuộc sở hữu của công dân Nhật Bản, tính vào GNP của Nhật Bản.
+76. Có số liệu thống kê như sau (Năm 2010: P gạo 10, thịt 20, xăng 40; Q lần lượt 2, 3, 4. Năm 2011: P gạo 11, thịt 22, xăng 42). Tính tỷ lệ lạm phát (theo CPI) của năm 2011 so với năm 2010. Biết năm gốc là năm 2010.
+   A. If = 10% | B. If = 7,7% | C. If = 10,7% | D. If = 6,7%
+   -> Đáp án: D. If = 6,7% | Giải thích: Chi phí giỏ hàng năm 2010 (năm gốc cố định Q) = 10*2 + 20*3 + 40*4 = 240. Chi phí giỏ hàng năm 2011 = 11*2 + 22*3 + 42*4 = 256. CPI 2011 = (256/240)*100 = 106.67. Tỷ lệ lạm phát = 6.67%.
+77. Nếu đầu tư gia tăng thêm 15 và xu hướng tiêu dùng biên là 0,8, khuynh hướng đầu tư biên = 0. Mức sản lượng sẽ:
+   A. Gia tăng thêm là 75 | B. Gia tăng thêm là 57 | C. Gia tăng thêm là 19 | D. Gia tăng thêm là 27
+   -> Đáp án: A. Gia tăng thêm là 75 | Giải thích: Số nhân tổng cầu k = 1 / (1 - MPC) = 1 / (1 - 0.8) = 5. Mức sản lượng gia tăng: ΔY = k * ΔI = 5 * 15 = 75.
+78. Tỷ giá hối đoái tăng khiến cho:
+   A. lượng tổng cầu giảm | B. tổng cầu giảm | C. lượng tổng cầu tăng | D. tổng cầu tăng
+   -> Đáp án: D. tổng cầu tăng | Giải thích: Tỷ giá hối đoái tăng (nội tệ giảm giá) làm hàng hóa trong nước rẻ hơn so với nước ngoài, từ đó xuất khẩu tăng và nhập khẩu giảm (NX tăng), kéo theo tổng cầu (AD) tăng.
+79. Giả sử sản lượng cân bằng ở mức thất nghiệp tự nhiên, chính phủ muốn tăng chi tiêu thêm 5 tỷ đồng mà không muốn lạm phát cao xảy ra thì Chính phủ nên:
+   A. Tăng thuế ít hơn 5 tỷ | B. Tăng thuế hơn 5 tỷ | C. Giảm thuế 5 tỷ | D. Tăng thuế 5 tỷ
+   -> Đáp án: B. Tăng thuế hơn 5 tỷ | Giải thích: Để giữ sản lượng không đổi (tránh lạm phát do vượt mức Yp), tổng tác động phải bằng 0. Do số nhân của thuế nhỏ hơn số nhân chi tiêu Chính phủ (|kT| 5 tỷ) để bù trừ hoàn toàn.
+80. Chính sách gia tăng thuế của Chính phủ sẽ:
+   A. Dẫn đến đường IS dịch chuyển sang trái | B. Có sự di chuyển dọc trên đường IS | C. Không ảnh hưởng gì trên đường IS | D. Dẫn đến đường IS dịch chuyển sang phải
+   -> Đáp án: A. Dẫn đến đường IS dịch chuyển sang trái | Giải thích: Thuế tăng làm giảm thu nhập khả dụng, từ đó làm giảm tiêu dùng và tổng cầu, dẫn đến mức thu nhập cân bằng giảm ở mọi mức lãi suất, đường IS dịch sang trái.
+81. Trong điều kiện các yếu tố khác không đổi, chi tiêu tự định giảm khiến cho:
+   A. Đường LM dịch chuyển sang phải | B. Đường IS dịch chuyển sang trái | C. Đường LM dịch chuyển sang trái | D. Đường IS dịch chuyển sang phải
+   -> Đáp án: B. Đường IS dịch chuyển sang trái | Giải thích: Chi tiêu tự định giảm làm giảm tổng cầu, mức sản lượng cân bằng giảm ở mọi mức lãi suất, khiến đường IS dịch sang trái.
+82. Biến số nào sau đây KHÔNG trực tiếp ảnh hưởng đến tổng cung?
+   A. Lực lượng lao động. | B. Lượng vốn | C. Trình độ công nghệ | D. Lượng cầu
+   -> Đáp án: D. Lượng cầu | Giải thích: Tổng cung phụ thuộc vào năng lực sản xuất của nền kinh tế (vốn, lao động, công nghệ, tài nguyên). Lượng cầu là biến số bên phía tổng cầu, không quyết định năng lực sản xuất.
+83. Khi cán cân thanh toán thặng dư, trong cơ chế tỷ giá hối đoái thả nổi thì
+   A. Tỷ giá hối đoái có xu hướng giảm xuống | B. Tỷ giá hối đoái có xu hướng không đổi | C. Tỷ giá hối đoái cân bằng | D. Tỷ giá hối đoái có xu hướng tăng lên
+   -> Đáp án: A. Tỷ giá hối đoái có xu hướng giảm xuống | Giải thích: Thặng dư cán cân thanh toán nghĩa là dòng ngoại tệ chảy vào nhiều hơn chảy ra, làm cung ngoại tệ tăng, khiến giá của ngoại tệ (tỷ giá hối đoái) giảm xuống.
+84. Chính phủ trong một nền kinh tế chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp ở mức đến 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. Thâm hụt hay thặng dư của Chính phủ là bao nhiêu, nếu thu nhập tại điểm cân bằng là 400 triệu USD?
+   A. Thâm hụt 20 triệu USD | B. Thặng dư 20 triệu USD | C. Thăng dư 100 triệu USD | D. Thâm hụt 100 triệu USD
+   -> Đáp án: A. Thâm hụt 20 triệu USD | Giải thích: Thuế thu được: T = 30% * 400 = 120. Trợ cấp: Tr = 10% * 400 = 40. Ngân sách: B = T - Tr - G = 120 - 40 - 100 = -20 (Thâm hụt 20 triệu USD).
+85. Chính phủ trong một nền kinh tế chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp ở mức đến 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. Trong khung thu nhập nào, Chính phủ bị thâm hụt ngân sách?
+   A. 500 triệu USD | B. > 300 triệu USD | C. < 480 triệu USD | D. < 500 triệu USD
+   -> Đáp án: C. < 500 triệu USD | Giải thích: Thâm hụt ngân sách xảy ra khi: T - Tr - G < 0 ➔ 0.3Y - 0.1Y - 100 < 0 ➔ 0.2Y < 100 ➔ Y < 500 triệu USD.
+86. Cho các hàm số sau: tài khoản vốn K= -1.000 +200r; xuất khẩu X =200; nhập khẩu Z= 100+0,2 Y. Đường BP có dạng:
+   A. Y= -450 +100r | B. Y = -4.500 + 1.000r | C. Y = -4.500 +100r | D. Y= -450 + 1.000r
+   -> Đáp án: B. Y = -4.500 + 1.000r | Giải thích: Phương trình đường cán cân thanh toán (BP = 0): NX + K = 0 ➔ (X - Z) + K = 0 ➔ 200 - (100 + 0.2Y) - 1000 + 200r = 0 ➔ -900 - 0.2Y + 200r = 0 ➔ 0.2Y = 200r - 900 ➔ Y = 1000r - 4500.
+87. Câu nào nói về tiền lương hiệu quả là đúng?
+   A. Việc trả trên mức lương cân bằng cạnh tranh tạo ra rủi ro về đạo đức vì nó làm cho công nhân vô trách nhiệm | B. Việc trả trên mức lương cân bằng cạnh tranh có thể cải thiện sức khoẻ công nhân, giảm bớt tốc độ thay thế công nhân, cải tiến chất lượng công nhân, và nâng cao nỗ lực công nhân. | C. Việc trả lương ở mức thấp nhất có thể luôn luôn đạt hiệu quả nhất | D. Doanh nghiệp không có sự lựa chọn nào về việc trả tiền lương hiệu quả hay không bởi vì tiền lương này được xác định bởi luật.
+   -> Đáp án: B. Việc trả trên mức lương cân bằng cạnh tranh có thể cải thiện sức khoẻ công nhân, giảm bớt tốc độ thay thế công nhân, cải tiến chất lượng công nhân, và nâng cao nỗ lực công nhân. | Giải thích: Lý thuyết tiền lương hiệu quả cho rằng trả lương cao hơn mức cân bằng thị trường có thể tăng năng suất nhờ cải thiện sức khỏe, giảm nghỉ việc, thu hút nhân tài và tăng động lực làm việc.
+88. Nhiều nước Đông Á đang tăng trưởng rất nhanh vì sao?
+   A. Họ đã giành một tỷ lệ rất lớn của GDP cho tiết kiệm và đầu tư | B. Họ là các nước đế quốc và đã vơ vét được của cải từ chiến thắng trước đây trong chiến tranh | C. Họ đã luôn luôn giàu có và sẽ tiếp tục giàu có, điều này vẫn được biết đến như là “nước chảy chỗ trũng” | D. Họ có nguồntài nguyên dồi dào
+   -> Đáp án: A. Họ đã giành một tỷ lệ rất lớn của GDP cho tiết kiệm và đầu tư | Giải thích: Sự thần kỳ kinh tế của Đông Á (như Hàn Quốc, Đài Loan, Singapore) chủ yếu dựa trên tỷ lệ tiết kiệm và đầu tư rất cao, thúc đẩy tích lũy vốn và tăng trưởng nhanh chóng.
+89. Nước nào sau đây có thể được sử dụng như ví dụ chứng tỏ rằng một nền kinh tế không cần sự phong phú tài nguyên thiên nhiên để thành công?
+   A. Hoa Kỳ | B. Úc | C. Nga | D. Nhật Bản
+   -> Đáp án: D. Nhật Bản | Giải thích: Nhật Bản là quốc gia rất nghèo tài nguyên thiên nhiên nhưng đã đạt được sự thành công và phát triển kinh tế vượt bậc thông qua vốn nhân lực và công nghệ.
+90. Tìm câu SAI trong các câu sau đây?
+   A. MPC + MPS = 1 | B. MPS = 1 - MPC | C. \(MPS = \frac{\Delta Y_d}{\Delta S}\) | D. MPC = 1 - MPS
+   -> Đáp án: C. \(MPS = \frac{\Delta Y_d}{\Delta S}\) | Giải thích: Công thức đúng của Khuynh hướng tiết kiệm biên là \(MPS = \frac{\Delta S}{\Delta Y_d}\) (mức thay đổi của tiết kiệm chia cho mức thay đổi của thu nhập khả dụng). Công thức ở đáp án C bị đảo ngược tử và mẫu nên là phát biểu sai.
+91. Nhận định nào sau đây KHÔNG là vấn đề quan tâm của kinh tế vĩ mô?
+   A. Giảm lãi suất sẽ khuyến khích gia tăng đầu tư. | B. Đánh thuế cao và các mặt hàng tiêu dùng xa xỉ sẽ hạn chế tiêu dùng những mặt hàng này. | C. Tỷ lệ lạm phát của Việt Nam năm 2015 ở mức vừa phải. | D. Sự kiện Brexit đã làm thị trường vàng và thị trường chứng khoán biến động mạnh.
+   -> Đáp án: B. Đánh thuế cao và các mặt hàng tiêu dùng xa xỉ sẽ hạn chế tiêu dùng những mặt hàng này.
+92. Giả sử rằng khối lượng tư bản trong năm của một nền kinh tế tăng lên. Điều gì đã xảy ra?
+   A. Khấu hao lớn hơn đầu tư ròng | B. Khấu hao không đổi so với đầu tư ròng | C. Đầu tư ròng lớn hơn không | D. Đầu tư ròng lớn hơn tổng đầu tư
+   -> Đáp án: C. Đầu tư ròng lớn hơn không
+93. Mức sống của chúng ta liên quan nhiều nhất đến:
+   A. Nguồn tài nguyên thiên nhiên của chúng ta, vì chúng giới hạn sản xuất. | B. Nguồn cung tư bản của chúng ta, vì tất cả những gì có giá trị đều do máy móc sản xuất ra. | C. Mức độ làm việc chăm chỉ của chúng ta. | D. Năng suất của chúng ta, vì thu nhập của chúng ta bằng chính những gì chúng ta sản xuất ra.
+   -> Đáp án: D. Năng suất của chúng ta, vì thu nhập của chúng ta bằng chính những gì chúng ta sản xuất ra.
+94. Trong một nền kinh tế, khi có sự đầu tư và chi tiêu quá mức của tư nhân, của Chính phủ hoặc xuất khẩu tăng mạnh sẽ dẫn đến tình trạng:
+   A. Lạm phat do chi phí đẩy | B. Lạm phát do phát hành tiền | C. Lạm phát do giá yếu tố sản xuất tăng lên | D. Lạm phát do cầu kéo
+   -> Đáp án: D. Lạm phát do cầu kéo
+95. Nếu có một sự giảm sút trong đầu tư của tư nhân 10 tỷ và MPC = 0,75 mức sản lượng cân bằng sẽ là:
+   A. Tăng lên 13,33 tỷ | B. Tăng 40 tỷ | C. Giảm xuống 40 tỷ | D. Giảm xuống 13,33 tỷ
+   -> Đáp án: C. Giảm xuống 40 tỷ
+96. Giả sử ta có mức sản lượng cân bằng là 850. Biết Yp = 1000 và Un = 5%. Tỷ lệ thất nghiệp tại mức sản lượng cân bằng:
+   A. 12,5% | B. 13,8% | C. 20% | D. 15,2%
+   -> Đáp án: A. 12,5%
+97. Trên đồ thị, trục hoành ghi sản lượng quốc gia, trục tung ghi mức giá chung, đường tổng cầu AD dịch sang phải khi:
+   A. Chính phủ tăng chi tiêu cho quốc phòng | B. Nhập khẩu và xuất khẩu tăng | C. Nhập khẩu và xuất khẩu giảm | D. Chính phủ cắt giảm các khoản trợ cấp và giảm thuế
+   -> Đáp án: A. Chính phủ tăng chi tiêu cho quốc phòng
+98. Khi cung tiền và cầu tiền được biểu diễn bằng một đồ thị với trục tung là lãi suất và trục hoành là lượng tiền, mức giá tăng:
+   A. Làm dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng | B. Làm dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng | C. Làm dịch chuyền đường cầu tiền sang trái và làm tăng lãi suất cân bằng | D. Làm dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng
+   -> Đáp án: A. Làm dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng
+99. Nếu tỷ giá hối đoái danh nghĩa không thay đổi đáng kể, tốc độ tăng giá trong nước tăng nhanh hơn giá thế giới, sức cạnh tranh của hàng hóa trong nước sẽ:
+   A. Không thể kết luận | B. Không đổi | C. Tăng | D. Giảm
+   -> Đáp án: D. Giảm
+100. Nếu lãi suất danh nghĩa là 6% và tỷ lệ lạm phát là 3 %. Thì lãi suất thực bao nhiêu?
+   A. 18% | B. 9% | C. 3% | D. 2%
+   -> Đáp án: C. 3%
+101. Chính sách nào của Chính phủ sẽ làm kinh tế tăng trưởng nhiều nhất?
+   A. Tăng thuế thu nhập từ tiết kiệm, cung cấp tín dụng thuế đầu tư, và giảm thâm hụt | B. Giảm thuế thu nhập từ tiết kiệm, cung cấp tín dụng thuế đầu tư, và giảm thâm hụt | C. Tăng thuế thu nhập từ tiết kiệm, cung cấp tín dụng thuế đầu tư, và tăng thâm hụt | D. Giảm thuế thu nhập từ tiết kiệm, cung cấp tín dụng thuế đầu tư, và tăng thâm hụt
+   -> Đáp án: C. Tăng thuế thu nhập từ tiết kiệm, cung cấp tín dụng thuế đầu tư, và tăng thâm hụt
+102. Nếu ngân hàng Trung ương làm cho lượng cung tiền gia tăng:
+   A. Đường LM dịch chuyển sang phải | B. Chỉ có sự di chuyển dọc trên đường LM | C. Đường LM dịch chuyển sang trái | D. Đường IS dịch chuyển sang phải
+   -> Đáp án: A. Đường LM dịch chuyển sang phải
+103. Đối với nền kinh tế nhỏ có vốn tự do luân chuyển hoàn toàn, thì:
+   A. Đường BP nằm ngang | B. Đường BP dốc xuống | C. Đường BP thẳng đứng | D. Đường BP dốc lên
+   -> Đáp án: A. Đường BP nằm ngang
+104. Đường BP được định nghĩa là một đường tập hợp những phối hợp giữa lãi suất và sản lượng mà ở đó:
+   A. Cán cân thương mại cân bằng | B. Cán cân thanh toán cân bằng | C. Thị trường tiền tệ cân bằng | D. Thị trường hàng hóa cân bằng
+   -> Đáp án: B. Cán cân thanh toán cân bằng
+105. ViệtNamtăng thuế nhập khẩu vàng từ 0,5% lên 1% và bỏ khung lãi suất trần VNĐ 12%/năm khiến cho:
+   A. Giá vàng trong nước giảm | B. Giá vàng trong nước tăng | C. Giá USD giảm | D. Tổng cầu sẽ tăng do mọi người kỳ vọng giá vàng sẽ tăng nên chi tiêu cho việc mua vàng tích trữ nhiều hơn.
+   -> Đáp án: B. Giá vàng trong nước tăng
+106. Khi OPEC tăng giá dầu thì:
+   A. Tỷ lệ lạm phát ở các nước nhập khẩu dầu mỏ giảm | B. GDP thực tế ở các nước nhập khẩu dầu mỏ tăng | C. Không bị tác động | D. Thu nhập quốc dân được phân phối lại từ các nước nhập khẩu dầu sang các nước xuất khẩu dầu
+   -> Đáp án: D. Thu nhập quốc dân được phân phối lại từ các nước nhập khẩu dầu sang các nước xuất khẩu dầu
+107. Khoản mục nào sau đây được tính một cách trực tiếp trong GDP theo tiếp cận chi tiêu?
+   A. Công việc nội trợ | B. Giá trị hàng hóa trung gian | C. Dịch vụ tư vấn | D. Hoạt động mua bán ma túy bất hợp pháp
+   -> Đáp án: C. Dịch vụ tư vấn | Giải thích: Dịch vụ tư vấn là sản phẩm cuối cùng và hợp pháp, được giao dịch trên thị trường nên được tính vào GDP. Nội trợ, hàng trung gian và các hoạt động bất hợp pháp không được tính.
+108. Theo tiếp cận chi tiêu trong việc tính GDP, khoản mục chi trả lương cho công nhân viên chức làm việc cho bộ máy quản lý nhà nước được tính là:
+   A. Đầu tư | B. Tiêu dùng | C. Không tính vào GDP | D. Mua hàng của Chính phủ
+   -> Đáp án: D. Mua hàng của Chính phủ | Giải thích: Tiền lương trả cho công nhân viên chức nhà nước được coi là khoản chi tiêu của Chính phủ để mua dịch vụ công cộng.
+109. Theo lý thuyết của Keynes, những chính sách nào sau đây thích hợp nhất nhằm giảm thất nghiệp?
+   A. Tăng thuế và giảm số mua hàng hóa của Chính phủ. | B. Phá giá, giảm thuế và giảm số mua hàng hóa của Chính phủ. | C. Tăng thuế thu nhập và tăng số mua hàng hóa của Chính phủ. | D. Giảm thuế và gia tăng số mua hàng hóa của Chính phủ.
+   -> Đáp án: D. Giảm thuế và gia tăng số mua hàng hóa của Chính phủ. | Giải thích: Để giảm thất nghiệp cần thực hiện chính sách tài khóa mở rộng để kích cầu, bao gồm việc giảm thuế và tăng số lượng mua hàng hóa của Chính phủ.
+110. Giả sử năm 2010 (năm gốc) có giá và lượng của gạo (10; 2), thịt (20; 3), xăng (40; 4). Năm 2011 có giá và lượng tương ứng là gạo (11; 3), thịt (22; 4), xăng (42; 5). Tính tỷ lệ lạm phát (theo CPI) của năm 2011 so với 2010.
+   A. If = 10% | B. If = 10,7% | C. If = 7,7% | D. If = 6,7%
+   -> Đáp án: D. If = 6,7% | Giải thích: Chi phí giỏ hàng năm 2010 = 10x2 + 20x3 + 40x4 = 240. Chi phí giỏ hàng năm 2011 (cố định lượng 2010) = 11x2 + 22x3 + 42x4 = 256. CPI 2011 = (256/240)x100 = 106,67. Lạm phát = 6,67%.
+111. Nếu đầu tư tăng thêm một lượng là 15 và khuynh hướng tiêu dùng biên là 0,8, khuynh hướng đầu tư biên là 0. Mức sản lượng sẽ là:
+   A. Tăng thêm 40 | B. Tăng thêm 19 | C. Tăng thêm 27 | D. Tăng thêm 75
+   -> Đáp án: D. Tăng thêm 75 | Giải thích: Số nhân tổng cầu k = 1 / (1 - 0.8) = 5. Mức sản lượng tăng thêm = k x 15 = 75.
+112. Để tăng lượng tiền mạnh (tiền cơ sở) ngân hàng trung ương sẽ:
+   A. Bán trái phiếu chính phủ trên thị trường mở | B. Mua ngoại tệ để duy trì tỷ giá không đổi | C. Tăng lãi suất chiết khấu | D. Tăng tỷ lệ dự trữ bắt buộc
+   -> Đáp án: B. Mua ngoại tệ để duy trì tỷ giá không đổi | Giải thích: Khi NHTW mua ngoại tệ, họ sẽ bơm nội tệ ra thị trường, trực tiếp làm tăng lượng tiền cơ sở (tiền mạnh). Các phương án còn lại đều làm giảm hoặc không tăng cơ sở tiền tệ.
+113. Nếu sự gia tăng chi tiêu của Chính phủ về hàng hóa và dịch vụ là 10 tỷ dẫn đến đường IS dịch chuyển 40 tỷ, có thể kết luận rằng số nhân tồng cầu là:
+   A. 0,2 | B. 40 | C. 10 | D. 4
+   -> Đáp án: D. 4 | Giải thích: Khoảng dịch chuyển của đường IS (theo trục hoành) đúng bằng sự thay đổi của sản lượng khi lãi suất không đổi, tức là ΔY = k * ΔG. Suy ra số nhân tổng cầu k = ΔY / ΔG = 40 / 10 = 4.
+114. Câu nhận định nào trong số các câu sau là đúng?
+   A. Các nước đều có tốc độ tăng trưởng và mức sản lượng như nhau vì mỗi nước đều có được các nhân tố sản xuất giống nhau. | B. Mức GDP bình quân cũng như tốc độ tăng trưởng của các nước có sự khác nhau lớn, và theo thời gian, các nước nghèo có thể trở nên giàu một cách tương đối. | C. Các nước có thể có mức GDP bình quân khác nhau nhưng đều tăng trưởng với tỷ lệ như nhau | D. Các nước có thể có tỷ lệ tăng trưởng khác nhau nhưng mức GDP bình quân của mỗi nước là như nhau
+   -> Đáp án: B. Mức GDP bình quân cũng như tốc độ tăng trưởng của các nước có sự khác nhau lớn, và theo thời gian, các nước nghèo có thể trở nên giàu một cách tương đối. | Giải thích: Thực tế chứng minh các quốc gia có sự khác biệt rất lớn về mức sống và tốc độ tăng trưởng. Các nước nghèo có thể đạt tốc độ tăng trưởng cao để thu hẹp khoảng cách.
+115. Xét nền kinh tế nhỏ có vốn tự do luân chuyển, để cố định tỷ giá hối đoái, chính sách tài khóa thu hẹp thì:
+   A. Sẽ làm tăng lãi suất, tăng sản lượng. | B. Phải được phối hợp với chính sách tiền tệ thu hẹp. | C. Sẽ làm giảm lãi suất, tăng sản lượng. | D. Phải được phối hợp với chính sách tiền tệ mở rộng.
+   -> Đáp án: B. Phải được phối hợp với chính sách tiền tệ thu hẹp. | Giải thích: Trong mô hình Mundell-Fleming, khi áp dụng tỷ giá cố định, chính sách tài khóa thu hẹp làm giảm lãi suất, gây áp lực giảm giá nội tệ. Để duy trì tỷ giá, ngân hàng trung ương phải bán ngoại tệ, mua nội tệ vào, làm giảm cung tiền (chính sách tiền tệ thu hẹp).
+116. Chính phủ chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. Trong khung thu nhập nào, Chính phủ có thặng dư ngân sách?
+   A. > 500 triệu USD | B. > 300 triệu USD | C. > 480 triệu USD | D. < 500 triệu USD
+   -> Đáp án: A. > 500 triệu USD | Giải thích: Thu ngân sách T = 0,3Y. Chi ngân sách = G + Tr = 100 + 0,1Y. Để thặng dư thì T > G + Tr nên 0,3Y > 100 + 0,1Y, tương đương 0,2Y > 100, do đó Y > 500.
+117. Cắt giảm các khoản chi ngân sách của Chính phủ là một trong những biện pháp để:
+   A. Hạn chế lạm phát | B. Giảm thuế | C. Giảm tỷ lệ thất nghiệp | D. Tăng đầu tư cho giáo dục
+   -> Đáp án: A. Hạn chế lạm phát | Giải thích: Cắt giảm chi tiêu của Chính phủ (G) làm giảm tổng cầu, đây là chính sách tài khóa thu hẹp giúp kiểm soát lạm phát do cầu kéo.
+118. Việt Nam tăng thuế nhập khẩu vàng từ 0,5% lên 1% và bỏ khung lãi suất trần VNĐ 12%/năm khiến cho:
+   A. Giá vàng trong nước giảm | B. Giá USD giảm | C. Tổng cầu sẽ tăng do mọi người kỳ vọng giá vàng sẽ tăng nên chi tiêu cho việc mua vàng tích trữ nhiều hơn. | D. Giá vàng trong nước tăng
+   -> Đáp án: D. Giá vàng trong nước tăng | Giải thích: Việc tăng thuế nhập khẩu khiến chi phí nhập vàng tăng lên, từ đó đẩy giá vàng bán ra trong nước tăng.
+119. Nước nào sau đây có thể được sử dụng như ví dụ chứng tỏ rằng một nền kinh tế không cần phải có sự phong phú tài nguyên thiên nhiên để thành công?
+   A. Nga | B. Úc | C. Nhật Bản | D. Hoa Kỳ
+   -> Đáp án: C. Nhật Bản | Giải thích: Nhật Bản là một quốc đảo nghèo tài nguyên thiên nhiên nhưng lại đạt được mức tăng trưởng kinh tế thần kỳ nhờ vào công nghệ, giáo dục và vốn con người.
+120. Nếu GDP bình quân thực tế năm 2000 là 18,073$ và năm 2001 là 18,635$ thì tỷ lệ tăng trưởng là bao nhiêu?
+   A. 18.6% | B. 5.63% | C. 3.0% | D. 3.1%
+   -> Đáp án: D. 3.1% | Giải thích: Tỷ lệ tăng trưởng = (18,635 - 18,073) / 18,073 * 100% ≈ 3.1%.
+121. Khoản mục nào sau đây được tính trực tiếp trong GDP theo cách tiếp cận chi tiêu?
+   A. Giá trị hàng hóa trung gian | B. Công việc nội trợ | C. Hoạt động mua bán ma túy bất hợp pháp | D. Dịch vụ tư vấn
+   -> Đáp án: D. Dịch vụ tư vấn | Giải thích: Theo cách tiếp cận chi tiêu, GDP đo lường tổng chi tiêu cho hàng hóa và dịch vụ cuối cùng. Dịch vụ tư vấn là dịch vụ cuối cùng hợp pháp. Hàng hóa trung gian, công việc nội trợ, và hoạt động phi pháp không được tính vào GDP.
+122. Theo lý thuyết của Keynes, những chính sách nào sau đây thích hợp nhất nhằm giảm tỷ lệ thất nghiệp?
+   A. Tăng thuế thu nhập và tăng số mua hàng hóa của Chính phủ. | B. Tăng thuế và giảm số mua hàng hóa của Chính phủ. | C. Phá giá, giảm thuế và giảm số mua hàng hóa của Chính phủ. | D. Giảm thuế và gia tăng số mua hàng hóa của Chính phủ.
+   -> Đáp án: D. Giảm thuế và gia tăng số mua hàng hóa của Chính phủ. | Giải thích: Để giảm thất nghiệp, cần kích thích tổng cầu (mở rộng tài khóa) bằng cách giảm thuế để tăng tiêu dùng và đầu tư, đồng thời tăng chi tiêu (số mua hàng hóa) của Chính phủ.
+123. Trên đồ thị cung cầu tiền tệ (trục tung là lãi suất, trục hoành là lượng tiền), sự cắt giảm thu nhập làm:
+   A. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | B. Dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng | C. Dịch chuyển đường cầu tiền sang trái và làm tăng lãi suất cân bằng | D. Dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng
+   -> Đáp án: A. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | Giải thích: Khi thu nhập giảm, nhu cầu giữ tiền để giao dịch giảm xuống, làm đường cầu tiền dịch chuyển sang trái. Cung tiền không đổi, dẫn đến lãi suất cân bằng giảm.
+124. Giả sử phương trình đường IS là: Y = 2400 – 200r và LM: r = -6 + 0,005Y. Sản lượng và lãi suất cân bằng sẽ là:
+   A. r = 3%, Y = 3600 | B. r = 3%, Y = 1800 | C. r = 5%, Y = 1800 | D. r = 4%, Y = 1800
+   -> Đáp án: B. r = 3%, Y = 1800 | Giải thích: Thế r từ LM vào IS: Y = 2400 - 200(-6 + 0.005Y) = 2400 + 1200 - 1Y. Giải ra 2Y = 3600 ➔ Y = 1800. Suy ra r = -6 + 0.005*1800 = 3%.
+125. Với các hàm số: C = 100 + 0,8Yd; I = 240 + 0,16Y – 80r; X = 210; M = 50 + 0,2Y; G = 500; T = 50 + 0,2Y. Phương trình đường IS có dạng?
+   A. Y = 2400 + 320r | B. Y = 2400 - 320r | C. Y = 2400 + 200r | D. Y = 2400 – 200r
+   -> Đáp án: D. Y = 2400 – 200r | Giải thích: Yd = Y - T = Y - 50 - 0.2Y = 0.8Y - 50. Tổng cầu AD = C + I + G + X - M = 100 + 0.8(0.8Y - 50) + 240 + 0.16Y - 80r + 500 + 210 - (50 + 0.2Y). AD = 960 + 0.6Y - 80r. Đường IS khi Y = AD ➔ Y = 960 + 0.6Y - 80r ➔ 0.4Y = 960 - 80r ➔ Y = 2400 - 200r.
+126. Câu nhận định nào về tốc độ tăng trưởng và GDP bình quân là đúng?
+   A. Các nước có thể có mức GDP bình quân khác nhau nhưng đều tăng trưởng với tỷ lệ như nhau. | B. Các nước đều có tốc độ tăng trưởng và mức sản lượng như nhau vì mỗi nước đều có được các nhân tố sản xuất giống nhau. | C. Mức GDP bình quân cũng như tốc độ tăng trưởng có sự khác nhau lớn, và theo thời gian, các nước nghèo có thể trở nên giàu một cách tương đối. | D. Các nước có thể có tỷ lệ tăng trưởng khác nhau nhưng mức GDP bình quân của mỗi nước là như nhau.
+   -> Đáp án: C. Mức GDP bình quân cũng như tốc độ tăng trưởng có sự khác nhau lớn, và theo thời gian, các nước nghèo có thể trở nên giàu một cách tương đối. | Giải thích: Thực tế cho thấy GDP bình quân và tốc độ tăng trưởng của các quốc gia rất khác biệt. Nhờ hiệu ứng bắt kịp (catch-up effect), các nước nghèo có khả năng tăng trưởng nhanh hơn để dần thu hẹp khoảng cách.
+127. Một nền kinh tế trong trạng thái toàn dụng nhân công có nghĩa là:
+   A. Không còn thất nghiệp và không còn lạm phát | B. Không còn thất nghiệp nhưng có thể còn lạm phát | C. Không còn lạm phát nhưng có thể còn thất nghiệp | D. Vẫn còn một tỷ lệ lạm phát và tỷ lệ thất nghiệp nhất định
+   -> Đáp án: D. Vẫn còn một tỷ lệ lạm phát và tỷ lệ thất nghiệp nhất định | Giải thích: Trạng thái toàn dụng nhân công (hay sản lượng tiềm năng) là khi nền kinh tế chỉ còn thất nghiệp tự nhiên (không bằng 0) và vẫn tồn tại một mức lạm phát ổn định.
+128. Điểm nào dưới đây KHÔNG đẩy cán cân thanh toán của Việt Nam đến thặng dư trong tài khoản giao dịch?
+   A. Thuê ít phim Mỹ hơn để chiếu ở Việt Nam, chi phí cho mỗi cuốn phim giữ nguyên | B. Bán những khoản đầu tư của Việt Nam ở ngành công nghiệp Campuchia | C. Tăng cổ tức đầu tư của Việt Nam vào Lào | D. Tăng thu nhập từ xuất khẩu nhờ bán đồ cổ sang Mỹ
+   -> Đáp án: B. Bán những khoản đầu tư của Việt Nam ở ngành công nghiệp Campuchia | Giải thích: Bán khoản đầu tư (tài sản) ở nước ngoài thuộc về Tài khoản Vốn (Capital Account), không thuộc Tài khoản Giao dịch vãng lai (Current Account), do đó không làm tăng thặng dư của tài khoản giao dịch.
+129. Theo số liệu của Tổng cục Thống kê tốc độ tăng GDP thực tế của Việt Nam năm 2006 là 8,2%. Điều đó có nghĩa là:
+   A. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm gốc. | B. GDP danh nghĩa của năm 2006 bằng 108,2% so với năm 2005. | C. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm 2005. | D. GDP danh nghĩa của năm 2006 bằng 108,2% so với năm gốc.
+   -> Đáp án: C. GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm 2005. | Giải thích: Tốc độ tăng trưởng GDP thực tế đo lường dựa trên GDP thực tế (tính theo giá cố định). Tăng 8,2% nghĩa là GDP thực tế năm 2006 bằng 108,2% (100% + 8,2%) so với năm liền kề trước đó (2005).
+130. Nếu khuynh hướng tiêu dùng biên theo thu nhập khả dụng là 0,8, đầu tư biên theo sản lượng là 0,2, thuế biên là 0,2, nhập khẩu biên là 0,14. Số nhân của thuế là:
+   A. -2,67 | B. 3,33 | C. 2,67 | D. -3,33
+   -> Đáp án: C. -2,67 | Giải thích: Số nhân tổng cầu k = 1 / [1 - Cm(1 - Tm) - Im + Mm] = 1 / [1 - 0.8*(1 - 0.2) - 0.2 + 0.14] = 1 / [1 - 0.64 - 0.2 + 0.14] = 1 / 0.3 = 3.33. Số nhân của thuế (mt) = -Cm * k = -0.8 * 3.33 = -2.664 ≈ -2.67.
+131. Đường BP được định nghĩa là một đường tập hợp những phối hợp giữa lãi suất và sản lượng mà ở đó:
+   A. Thị trường hàng hóa cân bằng | B. Cán cân thanh toán cân bằng | C. Thị trường tiền tệ cân bằng | D. Cán cân thương mại cân bằng
+   -> Đáp án: B. Cán cân thanh toán cân bằng | Giải thích: Đường BP (Balance of Payments) là tập hợp các điểm phối hợp giữa lãi suất và sản lượng mà tại đó cán cân thanh toán quốc tế của một quốc gia đạt trạng thái cân bằng.
+132. Khi chính phủ tăng thuế đánh vào hàng tiêu dùng nhập khẩu:
+   A. Đường tổng cầu dịch chuyển sang phải | B. Đường tổng cầu dịch chuyển sang trái | C. Đường tổng cung dịch chuyển sang phải | D. Đường tổng cung dịch chuyển sang trái
+   -> Đáp án: A. Đường tổng cầu dịch chuyển sang phải | Giải thích: Tăng thuế hàng nhập khẩu làm giảm nhập khẩu, khuyến khích tiêu dùng hàng nội địa. Khối lượng xuất khẩu ròng (NX = X - M) tăng lên, làm tổng cầu AD tăng và đường AD dịch chuyển sang phải.
+133. Xét nền kinh tế nhỏ có vốn chu chuyển hoàn hảo, để cố định tỷ giá hối đoái, chính sách tài khóa thu hẹp thì:
+   A. Phải được phối hợp với chính sách tiền tệ mở rộng. | B. Sẽ làm giảm lãi suất, tăng sản lượng. | C. Phải được phối hợp với chính sách tiền tệ thu hẹp. | D. Sẽ làm tăng lãi suất, tăng sản lượng.
+   -> Đáp án: C. Phải được phối hợp với chính sách tiền tệ thu hẹp. | Giải thích: Trong mô hình Mundell-Fleming (vốn luân chuyển hoàn hảo, tỷ giá cố định), tài khóa thu hẹp làm giảm lãi suất trong nước, gây áp lực dòng vốn chảy ra và làm giảm giá đồng nội tệ. Để giữ tỷ giá cố định, NHTW phải bán ngoại tệ, mua nội tệ vào, tức là thực hiện chính sách tiền tệ thu hẹp.
+134. Thành phần nào của tổng chi tiêu thay đổi nhiều hơn trong một chu kỳ kinh doanh (xét trên góc độ tỷ lệ)?
+   A. Chi tiêu của doanh nghiệp về tiền công và các loại tiền thưởng | B. Chi tiêu của doanh nghiệp về hàng hóa tư bản | C. Chi tiêu ngân sách nhà nước trung ương và địa phương | D. Chi tiêu cho tiêu dùng hàng hóa và dịch vụ
+   -> Đáp án: B. Chi tiêu của doanh nghiệp về hàng hóa tư bản | Giải thích: Đầu tư (chi tiêu của doanh nghiệp về hàng hóa tư bản, máy móc, thiết bị) là thành phần nhạy cảm và biến động mạnh nhất (theo tỷ lệ phần trăm) trong suốt một chu kỳ kinh doanh so với tiêu dùng hay chi tiêu chính phủ.
+135. Khi cung tiền và cầu tiền được biểu diễn bằng một đồ thị với trục tung là lãi suất và trục hoành là lượng tiền, sự cắt giảm thu nhập làm:
+   A. Dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng | B. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | C. Dịch chuyển đường cầu tiền sang trái và làm tăng lãi suất cân bằng | D. Dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng
+   -> Đáp án: B. Dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng | Giải thích: Cầu tiền phụ thuộc tỷ lệ thuận với thu nhập (Y). Khi thu nhập giảm, người dân cần ít tiền hơn để giao dịch, làm đường cầu tiền dịch sang trái, dẫn đến lãi suất cân bằng giảm xuống.
+136. Giả sử lãi suất danh nghĩa là 7% trong khi đó cung tiền tăng với tốc độ 5%/năm. Nếu chính phủ tăng tốc độ tăng tiền từ 5% lên đến 9%, hiệu ứng Fisher cho thấy rằng trong dài hạn, lãi suất danh nghĩa sẽ là:
+   A. 9% | B. 12% | C. 11% | D. 4%
+   -> Đáp án: C. 11% | Giải thích: Theo phương trình số lượng tiền, cung tiền tăng thêm 4% (từ 5% lên 9%) sẽ làm lạm phát tăng thêm 4%. Theo hiệu ứng Fisher (Lãi suất danh nghĩa = Lãi suất thực + Lạm phát kỳ vọng), khi lạm phát tăng thêm 4% thì lãi suất danh nghĩa cũng phải tăng thêm một mức tương ứng 4% (từ 7% lên 11%).
+137. Tác động ngắn hạn của chính sách nới lỏng tiền tệ trong nền kinh tế mở với cơ chế tỷ giá hối đoái thả nổi là:
+   A. Đồng nội tệ tăng giá | B. Thặng dư hoặc tăng thâm hụt cán cân thương mại | C. Đồng nội tệ giảm giá | D. Sản lượng giảm
+   -> Đáp án: C. Đồng nội tệ giảm giá | Giải thích: Nới lỏng tiền tệ làm giảm lãi suất trong nước. Dòng vốn có xu hướng chảy ra nước ngoài để tìm kiếm mức sinh lời cao hơn, làm tăng nguồn cung nội tệ trên thị trường ngoại hối, qua đó dẫn đến việc đồng nội tệ bị mất giá (giảm giá).
+138. Giả sử có các hàm số như sau: C = 100 + 0,8Yd ; I = 240 + 0,16Y – 80r; X = 210; M = 50 + 0,2Y; G = 500; T = 50 + 0,2Y. Phương trình đường IS có dạng?
+   A. Y = 2400 - 320r | B. Y = 2400 + 320r | C. Y = 2400 + 200r | D. Y = 2400 – 200r
+   -> Đáp án: D. Y = 2400 – 200r | Giải thích: Đường IS được xác định từ trạng thái cân bằng: Y = C + I + G + X - M. Thu nhập khả dụng Yd = Y - T = Y - (50 + 0.2Y). Cứ thế biến đổi gộp các hệ số của Y lại về 1 vế và giải ra, ta sẽ rút ra được phương trình Y theo r là Y = 2400 - 200r.
+139. Giả sử ta có phương trình đường IS là: Y = 2400 – 200r và LM: r = -6 + 0,005Y. Sản lượng và lãi suất cân bằng sẽ là:
+   A. r = 3%, Y = 3600 | B. r = 5%, Y = 1800 | C. r = 4%, Y = 1800 | D. r = 3%, Y = 1800
+   -> Đáp án: D. r = 3%, Y = 1800 | Giải thích: Thay trực tiếp r từ phương trình LM vào IS: Y = 2400 - 200(-6 + 0.005Y) ➔ Y = 2400 + 1200 - 1Y ➔ 2Y = 3600 ➔ Y = 1800. Sau đó thế Y = 1800 ngược lại vào phương trình LM: r = -6 + 0.005(1800) = -6 + 9 = 3%.
+140. Trên đồ thị, trục hoành ghi sản lượng quốc gia, trục tung ghi mức giá chung, đường tổng cung AS dịch chuyển khi:
+   A. Mức giá chung thay đổi | B. Công nghệ sản xuất có những thay đổi đáng kể | C. Thu nhập quốc gia không đổi | D. Chính phủ thay đổi các khoản chi ngân sách
+   -> Đáp án: B. Công nghệ sản xuất có những thay đổi đáng kể | Giải thích: Mức giá chung (trục tung) thay đổi thì chỉ gây ra sự TRƯỢT DỌC trên đường AS. Để đường AS thực sự DỊCH CHUYỂN, bắt buộc phải có các cú sốc từ phía cung như: thay đổi đột phá về công nghệ, lượng vốn, lao động hoặc chi phí nguyên vật liệu đầu vào.
+141. Giả định lãi suất là 8%. Nếu phải lựa chọn giữa 100$ ngày hôm nay, bạn sẽ chọn phương án nào?
+   A. 116$ ngày này 2 năm sau | B. 100$ ngày hôm nay | C. 116,46 $ ngày này 2 năm sau | D. 116,56$ ngày này 2 năm sau
+   -> Đáp án: B. 100$ ngày hôm nay | Giải thích: Giá trị tương lai của 100$ sau 2 năm với lãi suất 8% là FV = 100 * (1 + 0.08)^2 = 116.64$. Do đó, việc nhận 100$ ngay hôm nay có giá trị cao hơn bất kỳ phương án nào đưa ra ở tương lai (cao nhất trong các đáp án chỉ là 116.56$).
+142. Yếu tố nào sau đây KHÔNG phải là công cụ của chính sách tiền tệ?
+   A. Trái phiếu chính phủ | B. Cổ phiếu của công ty | C. Tỷ lệ dự trữ bắt buộc | D. Lãi suất chiết khấu
+   -> Đáp án: B. Cổ phiếu của công ty | Giải thích: Chính sách tiền tệ do Ngân hàng Trung ương thực hiện bằng 3 công cụ vĩ mô chính: (1) Tỷ lệ dự trữ bắt buộc, (2) Lãi suất chiết khấu, (3) Nghiệp vụ thị trường mở (mua bán trái phiếu chính phủ). Cổ phiếu công ty thuộc thị trường vốn doanh nghiệp tư nhân, không liên quan đến điều tiết cung tiền.
+143. Giả sử tỷ lệ tiền mặt ngoài ngân hàng so với tiền ký gửi là 80%, tỷ lệ dự trữ chung là 10%. Số nhân tiền là:
+   A. 2 | B. 4 | C. 3 | D. 1,5
+   -> Đáp án: A. 2 | Giải thích: Công thức Số nhân tiền tệ (mM) = (cr + 1) / (cr + rr). Trong đó tỷ lệ tiền mặt so với tiền gửi cr = 80% = 0.8; tỷ lệ dự trữ chung rr = 10% = 0.1. Suy ra mM = (0.8 + 1) / (0.8 + 0.1) = 1.8 / 0.9 = 2.
+144. Một sự gia tăng trong nhập khẩu tự định sẽ:
+   A. Dịch chuyển đường IS sang phải | B. Dịch chuyển đường LM sang phải | C. Không ảnh hưởng đến đường IS | D. Dịch chuyển đường IS sang trái
+   -> Đáp án: D. Dịch chuyển đường IS sang trái | Giải thích: Nhập khẩu tự định (Mo) tăng làm cho Xuất khẩu ròng (NX = X - M) giảm, kéo theo Tổng cầu (AD) sụt giảm. Khi AD giảm, đường IS sẽ lập tức dịch chuyển sang trái (thu nhập cân bằng Y giảm tại mọi mức lãi suất).
+145. Mối quan hệ nghịch biến giữa đầu tư và lãi suất khiến cho:
+   A. Đường LM dốc lên | B. Đường LM dốc xuống | C. Đường IS dốc xuống | D. Đường IS dốc lên
+   -> Đáp án: C. Đường IS dốc xuống | Giải thích: Khi lãi suất (r) tăng, chi phí đi vay trở nên đắt đỏ hơn dẫn đến đầu tư (I) giảm. Đầu tư giảm kéo theo Tổng cầu (AD) và Thu nhập (Y) giảm. Mối liên hệ "r tăng ➔ Y giảm" chính là nguyên nhân tạo ra độ dốc âm (dốc xuống) của đường IS.
+146. Khi thu nhập tăng, đường IS cho biết:
+   A. lãi suất phải tăng để đảm bảo sự cân bằng trên thị trường hàng hóa. | B. lãi suất phải tăng để đảm bảo sự cân bằng trên thị trường tài sản. | C. lãi suất phải giảm để đảm bảo sự cân bằng trên thị trường hàng hóa. | D. lãi suất phải giảm để đảm bảo sự cân bằng trên thị trường tài sản.
+   -> Đáp án: C. lãi suất phải giảm để đảm bảo sự cân bằng trên thị trường hàng hóa. | Giải thích: Đường IS (Investment = Saving) tập hợp các phối hợp (r, Y) để đảm bảo thị trường HÀNG HÓA cân bằng (Y = AD). Do đường IS có độ dốc âm, khi thu nhập Y tăng (dịch sang phải) thì mức lãi suất tương ứng r bắt buộc phải giảm xuống để duy trì trạng thái cân bằng.
+147. Khi đầu tư làm tăng khối lượng tư bản trong nền kinh tế, đầu tư sẽ:
+   A. Không gây ra tác động gì tới mức tổng cung ngắn hạn, nhưng làm thay đổi mức sản lượng tiềm năng, qua đó làm dịch chuyển đường tổng cung dài hạn sang phải. | B. Làm cho đường tổng cung ngắn hạn dịch chuyển sang phải và đường tổng cung dài hạn dịch chuyển sang trái. | C. Làm cho đường tổng cung ngắn hạn dịch chuyển sang trái và đường tổng cung dài hạn dịch chuyển sang phải. | D. Gây ra tác động như một cú sốc cung thuận lợi và làm dịch chuyển đường tổng cung sang phải, qua đó làm tăng cả mức tổng cung và tổng cầu.
+   -> Đáp án: A. Không gây ra tác động gì tới mức tổng cung ngắn hạn, nhưng làm thay đổi mức sản lượng tiềm năng, qua đó làm dịch chuyển đường tổng cung dài hạn sang phải. | Giải thích: Gia tăng khối lượng tư bản (K) làm bành trướng năng lực sản xuất cốt lõi của quốc gia, qua đó làm tăng trực tiếp sản lượng tiềm năng (Yp). Việc Yp tăng sẽ trực tiếp đẩy đường Tổng cung dài hạn (LRAS) dịch chuyển sang phải. Mức độ tác động lên SRAS tùy thuộc quan điểm học phái nhưng nền tảng là sự dịch chuyển của LRAS.
+148. Sự gia tăng nhân tố nào sau đây không làm tăng năng suất của một quốc gia?
+   A. Tài nguyên thiên nhiên/ công nhân | B. Tư bản vật chất/ công nhân | C. Lao động | D. Vốn nhân lực/ công nhân
+   -> Đáp án: C. Lao động | Giải thích: Năng suất (Productivity) được định nghĩa là lượng hàng hóa sản xuất ra TÍNH TRÊN MỖI ĐƠN VỊ LAO ĐỘNG (Y/L). Việc đơn thuần tăng số lượng lao động (L) chỉ làm tăng tổng sản lượng (Y) chứ không hề cải thiện năng suất bình quân của từng cá nhân. Năng suất chỉ tăng khi nâng cấp vốn nhân lực, tư bản vật chất hoặc công nghệ.
+149. Đường tổng cung thể hiện mối quan hệ giữa:
+   A. mức giá chung và lượng tổng cung. | B. chi tiêu và thu nhập của hộ gia đình. | C. mức giá chung và lượng tổng cầu. | D. mức giá chung và GDP danh nghĩa.
+   -> Đáp án: A. mức giá chung và lượng tổng cung. | Giải thích: Đường Tổng cung (AS - Aggregate Supply) là đường biểu diễn lượng hàng hóa và dịch vụ mà các doanh nghiệp sẵn sàng sản xuất (Lượng tổng cung - nằm ở trục hoành) tương ứng tại mỗi mức giá chung (Trục tung) trong nền kinh tế.
+150. Đường BP được định nghĩa là một đường tập hợp những phối hợp giữa lãi suất và sản lượng mà ở đó:
+   A. Thị trường hàng hóa cân bằng | B. Cán cân thanh toán cân bằng | C. Thị trường tiền tệ cân bằng | D. Cán cân thương mại cân bằng
+   -> Đáp án: B. Cán cân thanh toán cân bằng | Giải thích: Đường BP (Balance of Payments) tập hợp các phối hợp (r, Y) để Cán cân thanh toán quốc gia đạt trạng thái cân bằng (BP = 0). Nếu nằm trên đường BP thì thặng dư/thâm hụt tài khoản vãng lai (NX) sẽ được bù đắp vừa khít bởi thâm hụt/thặng dư của tài khoản vốn (F).
+151. Xét nền kinh tế nhỏ có vốn luân chuyển tự do, để cố định tỷ giá hối đoái, chính sách tài khóa thu hẹp thì:
+   A. Phải được phối hợp với chính sách tiền tệ mở rộng. | B. Sẽ làm giảm lãi suất, tăng sản lượng. | C. Phải được phối hợp với chính sách tiền tệ thu hẹp. | D. Sẽ làm tăng lãi suất, tăng sản lượng.
+   -> Đáp án: C. Phải được phối hợp với chính sách tiền tệ thu hẹp. | Giải thích: Trong mô hình Mundell-Fleming (vốn luân chuyển hoàn hảo), chính sách tài khóa thu hẹp làm giảm lãi suất trong nước. Dòng vốn lập tức chảy ra ngoài làm đồng nội tệ có áp lực mất giá. Để CỐ ĐỊNH tỷ giá, NHTW bắt buộc phải can thiệp bằng cách bán ngoại tệ/rút nội tệ về, tức là bị động thực hiện chính sách tiền tệ THU HẸP.
+152. Thành phần nào của tổng chi tiêu thay đổi nhiều hơn trong một chu kỳ kinh doanh (xét trên góc độ tỷ lệ)?
+   A. Chi tiêu của doanh nghiệp về tiền công và các loại tiền thưởng | B. Chi tiêu của doanh nghiệp về hàng hóa tư bản | C. Chi tiêu ngân sách nhà nước trung ương và địa phương | D. Chi tiêu cho tiêu dùng hàng hóa và dịch vụ
+   -> Đáp án: B. Chi tiêu của doanh nghiệp về hàng hóa tư bản | Giải thích: Chi tiêu cho hàng hóa tư bản (đầu tư của doanh nghiệp) là thành phần biến động mạnh nhất và nhạy cảm nhất theo chu kỳ kinh doanh. Trong khi đó, tiêu dùng của hộ gia đình (C) hoặc chi tiêu chính phủ (G) thường ổn định hơn nhiều nhờ xu hướng duy trì mức sống và các cam kết ngân sách dài hạn.

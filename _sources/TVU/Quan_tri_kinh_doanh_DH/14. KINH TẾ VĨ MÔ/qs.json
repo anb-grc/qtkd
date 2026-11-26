@@ -28,7 +28,8 @@
       "Tiền lương cảnh sát.",
       "Lương của những người làm trong các tổ chức từ thiện."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trợ cấp</span> ốm đau. <div class=\"note\">Trợ cấp (Transfer payments) là khoản tiền chuyển giao một chiều, không phát sinh từ việc sản xuất hàng hoá dịch vụ nên không tính vào thu nhập quốc dân.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Trợ cấp</span> ốm đau. <div class=\"note\">Trợ cấp (Transfer payments) là khoản tiền chuyển giao một chiều, không phát sinh từ việc sản xuất hàng hoá dịch vụ nên không tính vào thu nhập quốc dân.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -43,7 +44,8 @@
       "GDP thực tế lớn hơn GDP danh nghĩa.",
       "GNP thực tế lớn hơn GNP danh nghĩa."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Người nước ngoài</span> đang sản xuất ở Việt Nam <span class=\"answer-keyword\">nhiều hơn</span> so với người Việt Nam đang sản xuất ở nước ngoài. <div class=\"note\">GDP = GNP - NFA. GDP > GNP tức NFA (Thu nhập ròng từ nước ngoài) < 0. Nghĩa là thu nhập của người nước ngoài tạo ra tại VN lớn hơn thu nhập của người VN tạo ra ở nước ngoài.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Người nước ngoài</span> đang sản xuất ở Việt Nam <span class=\"answer-keyword\">nhiều hơn</span> so với người Việt Nam đang sản xuất ở nước ngoài. <div class=\"note\">GDP = GNP - NFA. GDP > GNP tức NFA (Thu nhập ròng từ nước ngoài) < 0. Nghĩa là thu nhập của người nước ngoài tạo ra tại VN lớn hơn thu nhập của người VN tạo ra ở nước ngoài.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -58,7 +60,8 @@
       "Đầu tư tăng 40.000$ và xuất khẩu ròng tăng 40.000$",
       "<span class=\"answer-keyword\">Tiêu dùng tăng</span> 40.000$ và <span class=\"answer-keyword\">xuất khẩu ròng giảm</span> 40.000$"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tiêu dùng tăng</span> 40.000$ và <span class=\"answer-keyword\">xuất khẩu ròng giảm</span> 40.000$ <div class=\"note\">Xe nhập khẩu làm Tiêu dùng (C) tăng, đồng thời Nhập khẩu (IM) tăng làm Xuất khẩu ròng (NX = EX - IM) giảm một khoản tương ứng. Tổng GDP không đổi.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tiêu dùng tăng</span> 40.000$ và <span class=\"answer-keyword\">xuất khẩu ròng giảm</span> 40.000$ <div class=\"note\">Xe nhập khẩu làm Tiêu dùng (C) tăng, đồng thời Nhập khẩu (IM) tăng làm Xuất khẩu ròng (NX = EX - IM) giảm một khoản tương ứng. Tổng GDP không đổi.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -73,7 +76,8 @@
       "Kinh tế vĩ mô và chuẩn tắc",
       "<span class=\"answer-keyword\">Kinh tế vĩ mô</span> và <span class=\"answer-keyword\">thực chứng</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Kinh tế vĩ mô</span> và <span class=\"answer-keyword\">thực chứng</span> <div class=\"note\">\"Chỉ số giá\" (lạm phát) là vấn đề vĩ mô. Câu nói mô tả một sự thật khách quan đã xảy ra (số liệu 12%) nên là nhận định thực chứng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Kinh tế vĩ mô</span> và <span class=\"answer-keyword\">thực chứng</span> <div class=\"note\">\"Chỉ số giá\" (lạm phát) là vấn đề vĩ mô. Câu nói mô tả một sự thật khách quan đã xảy ra (số liệu 12%) nên là nhận định thực chứng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -104,7 +108,8 @@
       "Phá giá, giảm thuế và giảm chi tiêu của Chính phủ.",
       "<span class=\"answer-keyword\">Cắt giảm thuế</span> và <span class=\"answer-keyword\">tăng chi tiêu</span> của Chính phủ."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cắt giảm thuế</span> và <span class=\"answer-keyword\">tăng chi tiêu</span> của Chính phủ. <div class=\"note\">Để giảm thất nghiệp cần kích cầu bằng chính sách tài khóa mở rộng: Tăng chi tiêu chính phủ (G) và Giảm thuế (T).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cắt giảm thuế</span> và <span class=\"answer-keyword\">tăng chi tiêu</span> của Chính phủ. <div class=\"note\">Để giảm thất nghiệp cần kích cầu bằng chính sách tài khóa mở rộng: Tăng chi tiêu chính phủ (G) và Giảm thuế (T).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -119,7 +124,8 @@
       "<span class=\"answer-keyword\">Sản lượng tiềm năng</span> là mức sản lượng thực <span class=\"answer-keyword\">cao nhất</span> mà một quốc gia đạt được.",
       "Lạm phát là tình trạng mức giá chung trong nền kinh tế tăng lên cao trong một khoảng thời gian nào đó."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sản lượng tiềm năng</span> là mức sản lượng thực <span class=\"answer-keyword\">cao nhất</span> mà một quốc gia đạt được. <div class=\"note\">Sản lượng tiềm năng (Y*) là mức sản lượng đạt được khi nền kinh tế sử dụng hợp lý các nguồn lực (không phải cao nhất tuyệt đối), tại đó lạm phát ổn định và thất nghiệp ở mức tự nhiên.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sản lượng tiềm năng</span> là mức sản lượng thực <span class=\"answer-keyword\">cao nhất</span> mà một quốc gia đạt được. <div class=\"note\">Sản lượng tiềm năng (Y*) là mức sản lượng đạt được khi nền kinh tế sử dụng hợp lý các nguồn lực (không phải cao nhất tuyệt đối), tại đó lạm phát ổn định và thất nghiệp ở mức tự nhiên.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -134,7 +140,8 @@
       "Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội <span class=\"answer-keyword\">khác nhau</span> ở phần <span class=\"answer-keyword\">thu nhập yếu</span> tố ròng",
       "Tổng sản phẩm quốc dân lớn hơn tổng sản phẩm quốc nội"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội <span class=\"answer-keyword\">khác nhau</span> ở phần <span class=\"answer-keyword\">thu nhập yếu</span> tố ròng <div class=\"note\">GNP = GDP + NIA (Thu nhập yếu tố ròng từ nước ngoài). Nền kinh tế mở có giao thương và dòng vốn quốc tế nên xuất hiện NIA.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tổng sản phẩm quốc dân và tổng sản phẩm quốc nội <span class=\"answer-keyword\">khác nhau</span> ở phần <span class=\"answer-keyword\">thu nhập yếu</span> tố ròng <div class=\"note\">GNP = GDP + NIA (Thu nhập yếu tố ròng từ nước ngoài). Nền kinh tế mở có giao thương và dòng vốn quốc tế nên xuất hiện NIA.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -149,7 +156,8 @@
       "G = 1000",
       "<span class=\"answer-keyword\">G = 1100</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">G = 1100</span> <div class=\"note\">Vì De=0, NIA=0 nên Y = GDP = GNP = 5000.<br>Thu nhập khả dụng DI = Y - T ➔ T = 5000 - 4100 = 900.<br>Cán cân ngân sách B = T - G ➔ -200 = 900 - G ➔ G = 1100.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">G = 1100</span> <div class=\"note\">Vì De=0, NIA=0 nên Y = GDP = GNP = 5000.<br>Thu nhập khả dụng DI = Y - T ➔ T = 5000 - 4100 = 900.<br>Cán cân ngân sách B = T - G ➔ -200 = 900 - G ➔ G = 1100.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -180,7 +188,8 @@
       "Máy tính cá nhân được sản xuất năm trước, được một sinh viên mua để chuẩn bị thi học kỳ trong năm nay.",
       "Một chiếc ô tô mới được nhập khẩu từ nước ngoài."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Máy in mới</span> sản xuất trong năm nay được công ty <span class=\"answer-keyword\">xuất bản mua</span>. <div class=\"note\">Máy in mới mua bởi doanh nghiệp là hàng hóa cuối cùng (đầu tư tư nhân - I). Trợ cấp (A) không tính, máy năm trước (C) không tính, xe nhập (D) không tính.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Máy in mới</span> sản xuất trong năm nay được công ty <span class=\"answer-keyword\">xuất bản mua</span>. <div class=\"note\">Máy in mới mua bởi doanh nghiệp là hàng hóa cuối cùng (đầu tư tư nhân - I). Trợ cấp (A) không tính, máy năm trước (C) không tính, xe nhập (D) không tính.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -195,7 +204,8 @@
       "15%",
       "26,5%"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">10%</span> <div class=\"note\">GDP thực 2011 = 20 / 1.0 = 20.<br>GDP thực 2012 = 25.3 / 1.15 = 22.<br>Tốc độ tăng trưởng = ((22 - 20) / 20) * 100% = 10%.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">10%</span> <div class=\"note\">GDP thực 2011 = 20 / 1.0 = 20.<br>GDP thực 2012 = 25.3 / 1.15 = 22.<br>Tốc độ tăng trưởng = ((22 - 20) / 20) * 100% = 10%.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -210,7 +220,8 @@
       "Tổng sản phẩm quốc dân <span class=\"answer-keyword\">bằng</span> tổng sản phẩm quốc nội",
       "Tổng sản phẩm quốc dân lớn hơn tổng sản phẩm quốc nội"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tổng sản phẩm quốc dân <span class=\"answer-keyword\">bằng</span> tổng sản phẩm quốc nội <div class=\"note\">Kinh tế đóng tức là không có giao thương quốc tế (NFA = 0) nên GDP = GNP.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Tổng sản phẩm quốc dân <span class=\"answer-keyword\">bằng</span> tổng sản phẩm quốc nội <div class=\"note\">Kinh tế đóng tức là không có giao thương quốc tế (NFA = 0) nên GDP = GNP.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -225,7 +236,8 @@
       "Tổng giá trị hàng hoá và dịch vụ trừ khấu hao",
       "Tổng chi phí tăng thêm phát sinh từ việc sử dụng các nhân tố sản xuất như lao động, vốn, đất đai và năng lực kinh doanh"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng giá trị</span> gia tăng của tất cả các ngành trong nền kinh tế <div class=\"note\">Theo phương pháp sản xuất, GDP = Tổng VA (Value Added) của toàn bộ các doanh nghiệp trong nền kinh tế.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng giá trị</span> gia tăng của tất cả các ngành trong nền kinh tế <div class=\"note\">Theo phương pháp sản xuất, GDP = Tổng VA (Value Added) của toàn bộ các doanh nghiệp trong nền kinh tế.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -256,7 +268,8 @@
       "Đúng",
       "Không thể kết luận"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sai</span> <div class=\"note\">Sai, vì CPI sử dụng một giỏ hàng hóa cố định nên nó bỏ qua sự thay thế của người tiêu dùng sang các mặt hàng rẻ hơn. Do đó CPI có xu hướng <b>phóng đại</b> (ước tính quá cao) chi phí sinh hoạt chứ không phải ước tính không đầy đủ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Sai</span> <div class=\"note\">Sai, vì CPI sử dụng một giỏ hàng hóa cố định nên nó bỏ qua sự thay thế của người tiêu dùng sang các mặt hàng rẻ hơn. Do đó CPI có xu hướng <b>phóng đại</b> (ước tính quá cao) chi phí sinh hoạt chứ không phải ước tính không đầy đủ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -271,7 +284,8 @@
       "Chỉ số giá của năm hiện hành bằng chỉ số giá của năm trước.",
       "Tỷ lệ lạm phát của năm hiện hành bằng tỷ lệ lạm phát của năm gốc."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chỉ số giá</span> của năm hiện hành bằng chỉ số giá của <span class=\"answer-keyword\">năm gốc</span>. <div class=\"note\">GDP thực = GDP danh nghĩa / Chỉ số giá. Do đó GDP thực = GDP danh nghĩa khi Chỉ số giá = 1 (hoặc 100%), tức là bằng mức giá của năm gốc.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chỉ số giá</span> của năm hiện hành bằng chỉ số giá của <span class=\"answer-keyword\">năm gốc</span>. <div class=\"note\">GDP thực = GDP danh nghĩa / Chỉ số giá. Do đó GDP thực = GDP danh nghĩa khi Chỉ số giá = 1 (hoặc 100%), tức là bằng mức giá của năm gốc.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -286,7 +300,8 @@
       "<span class=\"answer-keyword\">Giá trị của tiền</span> bị cắt giảm <span class=\"answer-keyword\">một nửa</span>",
       "Cung tiền bị cắt giảm một nửa"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giá trị của tiền</span> bị cắt giảm <span class=\"answer-keyword\">một nửa</span> <div class=\"note\">Giá trị của tiền (sức mua) tỷ lệ nghịch với mức giá chung (V = 1/P). Mức giá tăng gấp đôi thì sức mua giảm một nửa.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giá trị của tiền</span> bị cắt giảm <span class=\"answer-keyword\">một nửa</span> <div class=\"note\">Giá trị của tiền (sức mua) tỷ lệ nghịch với mức giá chung (V = 1/P). Mức giá tăng gấp đôi thì sức mua giảm một nửa.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -301,7 +316,8 @@
       "Chỉ số giá sản xuất",
       "Chỉ số điều chỉnh GDP"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chỉ số giá <span class=\"answer-keyword\">hàng hóa thành phẩm</span> <div class=\"note\">Lạm phát thường được đo lường bằng CPI, PPI (sản xuất) hoặc GDP Deflator. Không có thước đo chung nào mang tên 'Chỉ số giá hàng hóa thành phẩm' riêng biệt để đo lạm phát.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chỉ số giá <span class=\"answer-keyword\">hàng hóa thành phẩm</span> <div class=\"note\">Lạm phát thường được đo lường bằng CPI, PPI (sản xuất) hoặc GDP Deflator. Không có thước đo chung nào mang tên 'Chỉ số giá hàng hóa thành phẩm' riêng biệt để đo lạm phát.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -332,7 +348,8 @@
       "Lạm phát do phát hành tiền",
       "Lạm phát do giá yếu tố sản xuất tăng lên"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lạm phát</span> do <span class=\"answer-keyword\">cầu kéo</span> <div class=\"note\">Việc tăng mạnh các thành phần của tổng cầu (C, I, G, NX) khiến tổng cầu vượt quá khả năng cung ứng của nền kinh tế (cầu kéo), làm mức giá chung tăng cao.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lạm phát</span> do <span class=\"answer-keyword\">cầu kéo</span> <div class=\"note\">Việc tăng mạnh các thành phần của tổng cầu (C, I, G, NX) khiến tổng cầu vượt quá khả năng cung ứng của nền kinh tế (cầu kéo), làm mức giá chung tăng cao.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -347,7 +364,8 @@
       "<span class=\"answer-keyword\">Mục đích</span> sử dụng",
       "Thời gian tiêu thụ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mục đích</span> sử dụng <div class=\"note\">Cùng một sản phẩm (ví dụ: bột mì) có thể là trung gian nếu doanh nghiệp mua về làm bánh bán, nhưng lại là cuối cùng nếu hộ gia đình mua về tự nấu ăn. Sự khác biệt nằm ở mục đích sử dụng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mục đích</span> sử dụng <div class=\"note\">Cùng một sản phẩm (ví dụ: bột mì) có thể là trung gian nếu doanh nghiệp mua về làm bánh bán, nhưng lại là cuối cùng nếu hộ gia đình mua về tự nấu ăn. Sự khác biệt nằm ở mục đích sử dụng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -362,7 +380,8 @@
       "Gia tăng thêm là 27",
       "Gia tăng thêm là 19"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Gia tăng <span class=\"answer-keyword\">thêm là 75</span> <div class=\"note\">Số nhân chi tiêu k = 1 / (1 - MPC) = 1 / (1 - 0.8) = 5.<br>Sản lượng gia tăng = k * ΔI = 5 * 15 = 75.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Gia tăng <span class=\"answer-keyword\">thêm là 75</span> <div class=\"note\">Số nhân chi tiêu k = 1 / (1 - MPC) = 1 / (1 - 0.8) = 5.<br>Sản lượng gia tăng = k * ΔI = 5 * 15 = 75.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -377,7 +396,8 @@
       "13,8%",
       "20%"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">12,5%</span> <div class=\"note\">Theo Định luật Okun: u = Un + 50 * (Yp - Y)/Yp.<br>u = 5% + 50 * (1000 - 850) / 1000 = 5% + 50 * 0.15 = 5% + 7.5% = 12.5%.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">12,5%</span> <div class=\"note\">Theo Định luật Okun: u = Un + 50 * (Yp - Y)/Yp.<br>u = 5% + 50 * (1000 - 850) / 1000 = 5% + 50 * 0.15 = 5% + 7.5% = 12.5%.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -408,7 +428,8 @@
       "MPC = 1- MPS",
       "MPC + MPS = 1"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">MPS = ΔYd</span> / ΔS <div class=\"note\">Theo lý thuyết, khuynh hướng tiết kiệm biên MPS = ΔS / ΔYd. Phương án B đã đảo ngược tử số và mẫu số nên đây là câu sai.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">MPS = ΔYd</span> / ΔS <div class=\"note\">Theo lý thuyết, khuynh hướng tiết kiệm biên MPS = ΔS / ΔYd. Phương án B đã đảo ngược tử số và mẫu số nên đây là câu sai.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -423,7 +444,8 @@
       "M = 45",
       "<span class=\"answer-keyword\">M = 51</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">M = 51</span> <div class=\"note\">Hàm nhập khẩu: M = M0 + MPM * Y = 6 + 0.1 * 450 = 51. Các số liệu MPS và MPT được đưa vào để gây nhiễu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">M = 51</span> <div class=\"note\">Hàm nhập khẩu: M = M0 + MPM * Y = 6 + 0.1 * 450 = 51. Các số liệu MPS và MPT được đưa vào để gây nhiễu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -438,7 +460,8 @@
       "Thiếu thông tin để kết luận",
       "Cân bằng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thâm hụt</span> <div class=\"note\">Thiết lập phương trình AD = C + I + G + X - M = 249 + 0.5Y. Tại Y=AD, tìm được Y = 498.<br>Thu ngân sách T = T0 + Tm*Y = 20 + 0.2*498 = 119.6.<br>Cán cân B = T - G = 119.6 - 120 = -0.4 < 0. Ngân sách thâm hụt.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thâm hụt</span> <div class=\"note\">Thiết lập phương trình AD = C + I + G + X - M = 249 + 0.5Y. Tại Y=AD, tìm được Y = 498.<br>Thu ngân sách T = T0 + Tm*Y = 20 + 0.2*498 = 119.6.<br>Cán cân B = T - G = 119.6 - 120 = -0.4 < 0. Ngân sách thâm hụt.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -453,7 +476,8 @@
       "<span class=\"answer-keyword\">Y = 548</span>",
       "Y = 500"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 548</span> <div class=\"note\">Từ bài trước, số nhân k = 1/(1 - 0.5) = 2. Sản lượng ban đầu = 498.<br>Tổng cầu tự định tăng thêm ΔAD = ΔG + ΔI = 20 + 5 = 25.<br>Sản lượng tăng thêm ΔY = k * ΔAD = 2 * 25 = 50. Y mới = 498 + 50 = 548.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 548</span> <div class=\"note\">Từ bài trước, số nhân k = 1/(1 - 0.5) = 2. Sản lượng ban đầu = 498.<br>Tổng cầu tự định tăng thêm ΔAD = ΔG + ΔI = 20 + 5 = 25.<br>Sản lượng tăng thêm ΔY = k * ΔAD = 2 * 25 = 50. Y mới = 498 + 50 = 548.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -484,7 +508,8 @@
       "-3,33",
       "2,67"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">-2,67</span> <div class=\"note\">Số nhân tổng cầu k = 1 / [1 - Cm(1-Tm) - Im + Mm] = 1 / [1 - 0.8(0.8) - 0.2 + 0.14] = 1 / 0.3 = 3.333.<br>Số nhân của thuế kT = -Cm * k = -0.8 * 3.333 = -2.67.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">-2,67</span> <div class=\"note\">Số nhân tổng cầu k = 1 / [1 - Cm(1-Tm) - Im + Mm] = 1 / [1 - 0.8(0.8) - 0.2 + 0.14] = 1 / 0.3 = 3.333.<br>Số nhân của thuế kT = -Cm * k = -0.8 * 3.333 = -2.67.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -499,7 +524,8 @@
       "<span class=\"answer-keyword\">400</span>",
       "100"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">400</span> <div class=\"note\">ΔY = K * ΔAD = 4 * 100 = 400. <i>(Chú thích: Câu gốc thiếu giá trị 100 ở tổng cầu tăng thêm, Agent đã tự bù dựa trên đáp án để đề bài hợp logic)</i>.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">400</span> <div class=\"note\">ΔY = K * ΔAD = 4 * 100 = 400. <i>(Chú thích: Câu gốc thiếu giá trị 100 ở tổng cầu tăng thêm, Agent đã tự bù dựa trên đáp án để đề bài hợp logic)</i>.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -514,7 +540,8 @@
       "S= 5",
       "S= 0"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">S= -10</span> <div class=\"note\">Tại Yd = 100, mức tiêu dùng C = 20 + 0.9*100 = 110.<br>Mức tiết kiệm S = Yd - C = 100 - 110 = -10.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">S= -10</span> <div class=\"note\">Tại Yd = 100, mức tiêu dùng C = 20 + 0.9*100 = 110.<br>Mức tiết kiệm S = Yd - C = 100 - 110 = -10.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -529,7 +556,8 @@
       "lượng tổng cầu tăng",
       "<span class=\"answer-keyword\">Tổng cầu tăng</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng cầu tăng</span> <div class=\"note\">Sự lạc quan về thu nhập tương lai khuyến khích người dân tăng tiêu dùng ngay ở hiện tại, dẫn đến đường tổng cầu dịch chuyển sang phải (tổng cầu tăng).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tổng cầu tăng</span> <div class=\"note\">Sự lạc quan về thu nhập tương lai khuyến khích người dân tăng tiêu dùng ngay ở hiện tại, dẫn đến đường tổng cầu dịch chuyển sang phải (tổng cầu tăng).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -560,7 +588,8 @@
       "Tăng trưởng GDP thực tế của Việt Nam.",
       "Các cân thương mại của Việt Nam."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thị phần tương đối</span> giữa Vietcombank và Sacombank. <div class=\"note\">Vĩ mô nghiên cứu tổng thể nền kinh tế. Sự cạnh tranh thị phần giữa các doanh nghiệp hoặc ngân hàng cụ thể là đối tượng nghiên cứu của Kinh tế vi mô.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thị phần tương đối</span> giữa Vietcombank và Sacombank. <div class=\"note\">Vĩ mô nghiên cứu tổng thể nền kinh tế. Sự cạnh tranh thị phần giữa các doanh nghiệp hoặc ngân hàng cụ thể là đối tượng nghiên cứu của Kinh tế vi mô.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -575,7 +604,8 @@
       "Mức sống của nước có tốc độ tăng trưởng 4% sẽ <span class=\"answer-keyword\">tăng dần khoảng cách</span> với mức sống của nước tăng trưởng chậm hơn do <span class=\"answer-keyword\">tăng trưởng kép</span>.",
       "Năm sau, kinh tế của nước tăng trưởng 4% sẽ lớn gấp hai lần nước tăng trưởng 2%."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Mức sống của nước có tốc độ tăng trưởng 4% sẽ <span class=\"answer-keyword\">tăng dần khoảng cách</span> với mức sống của nước tăng trưởng chậm hơn do <span class=\"answer-keyword\">tăng trưởng kép</span>. <div class=\"note\">Sự tăng trưởng liên tục tạo ra hiệu ứng lãi kép (tăng trưởng kép), làm cho khoảng cách giữa hai nước nới rộng rất lớn theo thời gian, không dừng lại ở mức 2%.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Mức sống của nước có tốc độ tăng trưởng 4% sẽ <span class=\"answer-keyword\">tăng dần khoảng cách</span> với mức sống của nước tăng trưởng chậm hơn do <span class=\"answer-keyword\">tăng trưởng kép</span>. <div class=\"note\">Sự tăng trưởng liên tục tạo ra hiệu ứng lãi kép (tăng trưởng kép), làm cho khoảng cách giữa hai nước nới rộng rất lớn theo thời gian, không dừng lại ở mức 2%.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -590,7 +620,8 @@
       "Công việc nội trợ được chi trả trong nước",
       "Chi tiêu của Chính phủ về hàng hóa và dịch vụ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chi tiêu <span class=\"answer-keyword\">trợ cấp xã hội</span> và giá trị thỏa mãn của việc <span class=\"answer-keyword\">giải trí nghỉ ngơi</span> <div class=\"note\">Trợ cấp xã hội là chuyển giao một chiều, không tạo ra hàng hóa. Giá trị giải trí vô hình không có giao dịch trên thị trường nên cũng bị loại khỏi GNP.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chi tiêu <span class=\"answer-keyword\">trợ cấp xã hội</span> và giá trị thỏa mãn của việc <span class=\"answer-keyword\">giải trí nghỉ ngơi</span> <div class=\"note\">Trợ cấp xã hội là chuyển giao một chiều, không tạo ra hàng hóa. Giá trị giải trí vô hình không có giao dịch trên thị trường nên cũng bị loại khỏi GNP.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -605,7 +636,8 @@
       "GDP tính theo <span class=\"answer-keyword\">giá cố định</span> của năm 2006 bằng 108,2% <span class=\"answer-keyword\">so với năm 2005</span>.",
       "GDP danh nghĩa của năm 2006 bằng 108,2% so với năm 2005."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>GDP tính theo <span class=\"answer-keyword\">giá cố định</span> của năm 2006 bằng 108,2% <span class=\"answer-keyword\">so với năm 2005</span>. <div class=\"note\">Tăng trưởng luôn dựa vào GDP thực (tính theo giá cố định). Tăng 8,2% nghĩa là GDP thực bằng 108,2% so với năm liền kề trước đó (2005).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>GDP tính theo <span class=\"answer-keyword\">giá cố định</span> của năm 2006 bằng 108,2% <span class=\"answer-keyword\">so với năm 2005</span>. <div class=\"note\">Tăng trưởng luôn dựa vào GDP thực (tính theo giá cố định). Tăng 8,2% nghĩa là GDP thực bằng 108,2% so với năm liền kề trước đó (2005).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -636,7 +668,8 @@
       "Tiết kiệm còn lại sau khi đã tiêu dùng.",
       "Thu nhập tài sản ròng từ nước ngoài."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Thu nhập được quyền <span class=\"answer-keyword\">dùng tự do</span> theo <span class=\"answer-keyword\">ý muốn dân chúng</span>. <div class=\"note\">Thu nhập khả dụng (Yd) là thu nhập còn lại của dân cư sau khi nộp thuế trực thu, họ có toàn quyền quyết định đem đi tiêu dùng (C) hay tiết kiệm (S).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Thu nhập được quyền <span class=\"answer-keyword\">dùng tự do</span> theo <span class=\"answer-keyword\">ý muốn dân chúng</span>. <div class=\"note\">Thu nhập khả dụng (Yd) là thu nhập còn lại của dân cư sau khi nộp thuế trực thu, họ có toàn quyền quyết định đem đi tiêu dùng (C) hay tiết kiệm (S).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -651,7 +684,8 @@
       "GDP của Việt Nam và GNP của Nga",
       "<span class=\"answer-keyword\">GNP của Việt Nam</span> và <span class=\"answer-keyword\">GDP của Nga</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GNP của Việt Nam</span> và <span class=\"answer-keyword\">GDP của Nga</span> <div class=\"note\">GDP tính theo lãnh thổ (tại Nga -> GDP Nga). GNP tính theo quốc tịch (do công ty Việt Nam sở hữu -> GNP Việt Nam).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GNP của Việt Nam</span> và <span class=\"answer-keyword\">GDP của Nga</span> <div class=\"note\">GDP tính theo lãnh thổ (tại Nga -> GDP Nga). GNP tính theo quốc tịch (do công ty Việt Nam sở hữu -> GNP Việt Nam).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -666,7 +700,8 @@
       "Thiết lập chương trình đào tạo công nhân",
       "Giảm trợ cấp thất nghiệp"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tiền lương</span> tối thiểu <div class=\"note\">Việc ép tiền lương tối thiểu cao hơn mức cân bằng thị trường sẽ khiến doanh nghiệp cắt giảm nhân công, gây dư thừa lao động, làm TĂNG thất nghiệp cơ cấu chứ không phải giảm.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng tiền lương</span> tối thiểu <div class=\"note\">Việc ép tiền lương tối thiểu cao hơn mức cân bằng thị trường sẽ khiến doanh nghiệp cắt giảm nhân công, gây dư thừa lao động, làm TĂNG thất nghiệp cơ cấu chứ không phải giảm.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -681,7 +716,8 @@
       "<span class=\"answer-keyword\">Bộ đội xuất ngũ</span>",
       "Người nội trợ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ đội xuất ngũ</span> <div class=\"note\">Bộ đội xuất ngũ trong độ tuổi lao động có nhu cầu việc làm được xếp vào lực lượng lao động. Học sinh, sinh viên, và người nội trợ toàn thời gian thuộc nhóm dân số không tham gia LLLĐ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bộ đội xuất ngũ</span> <div class=\"note\">Bộ đội xuất ngũ trong độ tuổi lao động có nhu cầu việc làm được xếp vào lực lượng lao động. Học sinh, sinh viên, và người nội trợ toàn thời gian thuộc nhóm dân số không tham gia LLLĐ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -712,7 +748,8 @@
       "120",
       "130"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">150</span> <div class=\"note\">Tổng cầu AD = C + I = 170 + 0.8Y. Tại Y = AD ➔ Y = 850.<br>Mức Yp = 1000. Lượng cần thay đổi = Yp - Y = 1000 - 850 = 150.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">150</span> <div class=\"note\">Tổng cầu AD = C + I = 170 + 0.8Y. Tại Y = AD ➔ Y = 850.<br>Mức Yp = 1000. Lượng cần thay đổi = Yp - Y = 1000 - 850 = 150.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -727,7 +764,8 @@
       "<span class=\"answer-keyword\">850</span>",
       "750"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">850</span> <div class=\"note\">AD = C + I = 170 + 0.8Y. Tại điểm cân bằng Y = AD ➔ Y = 170 / (1 - 0.8) = 850.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">850</span> <div class=\"note\">AD = C + I = 170 + 0.8Y. Tại điểm cân bằng Y = AD ➔ Y = 170 / (1 - 0.8) = 850.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -742,7 +780,8 @@
       "M = 40",
       "M = 45"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">M = 51</span> <div class=\"note\">Hàm nhập khẩu M = M0 + MPM * Y = 6 + 0.1 * 450 = 51.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">M = 51</span> <div class=\"note\">Hàm nhập khẩu M = M0 + MPM * Y = 6 + 0.1 * 450 = 51.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -757,7 +796,8 @@
       "Bằng với số nhân chi chuyển nhượng",
       "Nghịch đảo số nhân đầu tư"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bằng</span> với <span class=\"answer-keyword\">số nhân của</span> đầu tư <div class=\"note\">Chi tiêu của CP (G) và Đầu tư tư nhân (I) đều tác động trực tiếp và toàn phần vào tổng cầu (ΔAD = ΔG hoặc ΔI), do đó số nhân của chúng (k) luôn bằng nhau.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bằng</span> với <span class=\"answer-keyword\">số nhân của</span> đầu tư <div class=\"note\">Chi tiêu của CP (G) và Đầu tư tư nhân (I) đều tác động trực tiếp và toàn phần vào tổng cầu (ΔAD = ΔG hoặc ΔI), do đó số nhân của chúng (k) luôn bằng nhau.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -788,7 +828,8 @@
       "Khối lượng tiền trong nền kinh tế.",
       "<span class=\"answer-keyword\">Mức giá chung</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mức giá chung</span> <div class=\"note\">Đường tổng cầu biểu diễn mối quan hệ giữa Mức giá (P) và Sản lượng (Y). Chỉ có sự thay đổi của Mức giá chung (biến nội sinh trên trục tung) mới làm trượt/di chuyển dọc theo đường tổng cầu.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mức giá chung</span> <div class=\"note\">Đường tổng cầu biểu diễn mối quan hệ giữa Mức giá (P) và Sản lượng (Y). Chỉ có sự thay đổi của Mức giá chung (biến nội sinh trên trục tung) mới làm trượt/di chuyển dọc theo đường tổng cầu.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -803,7 +844,8 @@
       "Dịch chuyển đường cầu tiền sang trái và làm tăng lãi suất cân bằng",
       "Dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Dịch chuyển đường cầu tiền <span class=\"answer-keyword\">sang trái</span> và làm <span class=\"answer-keyword\">giảm lãi suất</span> cân bằng <div class=\"note\">Khi thu nhập giảm, cầu tiền giao dịch giảm dẫn tới đường cầu tiền (MD) dịch chuyển sang trái. Với cung tiền không đổi, điểm cân bằng mới sẽ nằm ở mức lãi suất thấp hơn.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Dịch chuyển đường cầu tiền <span class=\"answer-keyword\">sang trái</span> và làm <span class=\"answer-keyword\">giảm lãi suất</span> cân bằng <div class=\"note\">Khi thu nhập giảm, cầu tiền giao dịch giảm dẫn tới đường cầu tiền (MD) dịch chuyển sang trái. Với cung tiền không đổi, điểm cân bằng mới sẽ nằm ở mức lãi suất thấp hơn.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -818,7 +860,8 @@
       "Tăng lãi suất chiết khấu",
       "<span class=\"answer-keyword\">Cho các ngân</span> hàng thương mại vay"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho các ngân</span> hàng thương mại vay <div class=\"note\">Cơ sở tiền tệ (MB) = Tiền mặt + Dự trữ. Khi NHTW cho NHTM vay, khoản dự trữ của NHTM tăng lên làm MB tăng trực tiếp. Việc hạ dự trữ bắt buộc chỉ tăng số nhân tiền tệ m chứ không tăng MB.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho các ngân</span> hàng thương mại vay <div class=\"note\">Cơ sở tiền tệ (MB) = Tiền mặt + Dự trữ. Khi NHTW cho NHTM vay, khoản dự trữ của NHTM tăng lên làm MB tăng trực tiếp. Việc hạ dự trữ bắt buộc chỉ tăng số nhân tiền tệ m chứ không tăng MB.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -833,7 +876,8 @@
       "Của cải được tái phân phối từ <span class=\"answer-keyword\">người cho vay</span> sang người đi vay",
       "Không có sự tái phân phối nào xảy ra"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Của cải được tái phân phối từ <span class=\"answer-keyword\">người cho vay</span> sang người đi vay <div class=\"note\">Lãi suất thực = Lãi suất danh nghĩa - Lạm phát thực tế. Lạm phát bất ngờ tăng cao làm lãi suất thực giảm, tiền mất giá nên người đi vay hưởng lợi vì trả nợ bằng đồng tiền rẻ hơn, người cho vay bị thiệt.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Của cải được tái phân phối từ <span class=\"answer-keyword\">người cho vay</span> sang người đi vay <div class=\"note\">Lãi suất thực = Lãi suất danh nghĩa - Lạm phát thực tế. Lạm phát bất ngờ tăng cao làm lãi suất thực giảm, tiền mất giá nên người đi vay hưởng lợi vì trả nợ bằng đồng tiền rẻ hơn, người cho vay bị thiệt.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -864,7 +908,8 @@
       "Thúc đẩy thương mại tự do",
       "Khuyến khích tiết kiệm và đầu tư"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quốc hữu hóa</span> các ngành quan trọng <div class=\"note\">Các chính sách mở cửa thương mại, thu hút đầu tư, tiết kiệm và quản lý dân số đều là những biện pháp truyền thống tốt để tăng trưởng (mô hình Solow). Quốc hữu hóa thường dập tắt động lực cạnh tranh.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Quốc hữu hóa</span> các ngành quan trọng <div class=\"note\">Các chính sách mở cửa thương mại, thu hút đầu tư, tiết kiệm và quản lý dân số đều là những biện pháp truyền thống tốt để tăng trưởng (mô hình Solow). Quốc hữu hóa thường dập tắt động lực cạnh tranh.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -879,7 +924,8 @@
       "Nhận tiền gửi của khách hàng",
       "Bán trái phiếu cho công chúng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho khách hàng</span> vay tiền <div class=\"note\">Bản chất của quá trình tạo tiền của NHTM là thông qua việc cho vay lại các khoản tiền gửi dư thừa (sau khi trích lập dự trữ bắt buộc) để tạo ra các khoản tiền gửi phái sinh mới.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cho khách hàng</span> vay tiền <div class=\"note\">Bản chất của quá trình tạo tiền của NHTM là thông qua việc cho vay lại các khoản tiền gửi dư thừa (sau khi trích lập dự trữ bắt buộc) để tạo ra các khoản tiền gửi phái sinh mới.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -894,7 +940,8 @@
       "Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách phát hành trái phiếu chính phủ.",
       "Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách giảm thuế, tăng trợ cấp xã hội, hoặc tăng chi tiêu ngân sách"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách <span class=\"answer-keyword\">hạ lãi suất</span> chiết khấu, <span class=\"answer-keyword\">giảm dự trữ</span> bắt buộc, hoặc <span class=\"answer-keyword\">mua trái phiếu</span> chính phủ <div class=\"note\">Đáp án B là thắt chặt tiền tệ. Đáp án D là chính sách tài khóa. Chỉ có A là mô tả đầy đủ 3 công cụ nới lỏng tiền tệ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Là một chính sách do NHTƯ thực hiện để kích cầu bằng cách <span class=\"answer-keyword\">hạ lãi suất</span> chiết khấu, <span class=\"answer-keyword\">giảm dự trữ</span> bắt buộc, hoặc <span class=\"answer-keyword\">mua trái phiếu</span> chính phủ <div class=\"note\">Đáp án B là thắt chặt tiền tệ. Đáp án D là chính sách tài khóa. Chỉ có A là mô tả đầy đủ 3 công cụ nới lỏng tiền tệ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -909,7 +956,8 @@
       "<span class=\"answer-keyword\">Đồng nội tệ</span> giảm giá",
       "Sản lượng giảm"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đồng nội tệ</span> giảm giá <div class=\"note\">Nới lỏng tiền tệ ➔ Lãi suất giảm ➔ Vốn chảy ra nước ngoài ➔ Cầu ngoại tệ tăng, Cung ngoại tệ giảm ➔ Tỷ giá E tăng, tức là Đồng nội tệ bị giảm giá (mất giá) so với ngoại tệ.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đồng nội tệ</span> giảm giá <div class=\"note\">Nới lỏng tiền tệ ➔ Lãi suất giảm ➔ Vốn chảy ra nước ngoài ➔ Cầu ngoại tệ tăng, Cung ngoại tệ giảm ➔ Tỷ giá E tăng, tức là Đồng nội tệ bị giảm giá (mất giá) so với ngoại tệ.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -940,7 +988,8 @@
       "Y = 2400 + 200r",
       "<span class=\"answer-keyword\">Y = 2400</span> – 200r"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 2400</span> – 200r <div class=\"note\">C = 100 + 0.8(Y - 50 - 0.2Y) = 60 + 0.64Y.<br>Cân bằng Y = AD = C + I + G + X - M ➔ Y = (60+0.64Y) + (240+0.16Y-80r) + 500 + 210 - (50+0.2Y).<br>➔ 0.4Y = 960 - 80r ➔ Y = 2400 - 200r.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 2400</span> – 200r <div class=\"note\">C = 100 + 0.8(Y - 50 - 0.2Y) = 60 + 0.64Y.<br>Cân bằng Y = AD = C + I + G + X - M ➔ Y = (60+0.64Y) + (240+0.16Y-80r) + 500 + 210 - (50+0.2Y).<br>➔ 0.4Y = 960 - 80r ➔ Y = 2400 - 200r.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -955,7 +1004,8 @@
       "40",
       "0,2"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">4</span> <div class=\"note\">Khoảng cách dịch chuyển ngang của đường IS do G thay đổi chính bằng: ΔIS = k * ΔG. Ta có 40 = k * 10 ➔ Số nhân k = 4.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">4</span> <div class=\"note\">Khoảng cách dịch chuyển ngang của đường IS do G thay đổi chính bằng: ΔIS = k * ΔG. Ta có 40 = k * 10 ➔ Số nhân k = 4.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -970,7 +1020,8 @@
       "<span class=\"answer-keyword\">Thị trường hàng</span> hóa cân bằng",
       "Thị trường ngoại hối cân bằng."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thị trường hàng</span> hóa cân bằng <div class=\"note\">Đường IS (Investment = Savings) tập hợp các điểm phối hợp giữa Lãi suất (r) và Sản lượng (Y) sao cho thị trường hàng hóa (cầu hàng hóa) cân bằng.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thị trường hàng</span> hóa cân bằng <div class=\"note\">Đường IS (Investment = Savings) tập hợp các điểm phối hợp giữa Lãi suất (r) và Sản lượng (Y) sao cho thị trường hàng hóa (cầu hàng hóa) cân bằng.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -985,7 +1036,8 @@
       "r = 4%, Y =1800",
       "<span class=\"answer-keyword\">r = 3%,</span> Y =1800"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">r = 3%,</span> Y =1800 <div class=\"note\">Giải hệ PT: Thay LM vào IS ➔ Y = 2400 - 200(-6 + 0.005Y) = 3600 - Y ➔ 2Y = 3600 ➔ Y = 1800.<br>Thế ngược lại r = -6 + 0.005(1800) = 3 (tức 3%).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">r = 3%,</span> Y =1800 <div class=\"note\">Giải hệ PT: Thay LM vào IS ➔ Y = 2400 - 200(-6 + 0.005Y) = 3600 - Y ➔ 2Y = 3600 ➔ Y = 1800.<br>Thế ngược lại r = -6 + 0.005(1800) = 3 (tức 3%).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1016,7 +1068,8 @@
       "<span class=\"answer-keyword\">Thẳng đứng</span> tại mức <span class=\"answer-keyword\">sản lượng tiềm năng</span>",
       "AS dốc lên"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẳng đứng</span> tại mức <span class=\"answer-keyword\">sản lượng tiềm năng</span> <div class=\"note\">Trường phái Cổ điển tin vào sự linh hoạt hoàn toàn của giá và lương, cho rằng nền kinh tế luôn tự điều chỉnh ở mức toàn dụng, do đó AS luôn thẳng đứng (đường dài hạn).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thẳng đứng</span> tại mức <span class=\"answer-keyword\">sản lượng tiềm năng</span> <div class=\"note\">Trường phái Cổ điển tin vào sự linh hoạt hoàn toàn của giá và lương, cho rằng nền kinh tế luôn tự điều chỉnh ở mức toàn dụng, do đó AS luôn thẳng đứng (đường dài hạn).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1031,7 +1084,8 @@
       "có độ dốc là số âm.",
       "là đường nằm ngang."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">có độ dốc</span> là <span class=\"answer-keyword\">số dương</span>. <div class=\"note\">Trong ngắn hạn, khi mức giá chung tăng, tiền lương danh nghĩa thường cứng nhắc, lợi nhuận thực doanh nghiệp tăng nên họ mở rộng quy mô, tạo ra đường SRAS dốc lên (độ dốc dương).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">có độ dốc</span> là <span class=\"answer-keyword\">số dương</span>. <div class=\"note\">Trong ngắn hạn, khi mức giá chung tăng, tiền lương danh nghĩa thường cứng nhắc, lợi nhuận thực doanh nghiệp tăng nên họ mở rộng quy mô, tạo ra đường SRAS dốc lên (độ dốc dương).</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1046,7 +1100,8 @@
       "làm đường LAS dịch chuyển sang phải và không làm đường SAS dịch chuyển.",
       "làm <span class=\"answer-keyword\">cả đường LAS</span> và đường SAS dịch chuyển <span class=\"answer-keyword\">sang phải</span>."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>làm <span class=\"answer-keyword\">cả đường LAS</span> và đường SAS dịch chuyển <span class=\"answer-keyword\">sang phải</span>. <div class=\"note\">Tiến bộ công nghệ làm tăng năng lực cốt lõi của nền kinh tế, qua đó đẩy mức sản lượng tiềm năng lên, làm dịch chuyển cả Tổng cung dài hạn (LAS) và Tổng cung ngắn hạn (SAS) sang phải.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>làm <span class=\"answer-keyword\">cả đường LAS</span> và đường SAS dịch chuyển <span class=\"answer-keyword\">sang phải</span>. <div class=\"note\">Tiến bộ công nghệ làm tăng năng lực cốt lõi của nền kinh tế, qua đó đẩy mức sản lượng tiềm năng lên, làm dịch chuyển cả Tổng cung dài hạn (LAS) và Tổng cung ngắn hạn (SAS) sang phải.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1061,7 +1116,8 @@
       "Năng lực sản xuất của quốc gia thay đổi",
       "Mức giá chung trong nền kinh tế thay đổi"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Các nhân tố tác động đến <span class=\"answer-keyword\">C, I, G,</span> X, M thay đổi <div class=\"note\">Sự thay đổi của mức giá chỉ gây trượt dọc trên AD. Tổng cầu AD = C+I+G+X-M, sự kiện phi giá nào thay đổi cấu thành này sẽ làm dịch chuyển đường AD.</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Các nhân tố tác động đến <span class=\"answer-keyword\">C, I, G,</span> X, M thay đổi <div class=\"note\">Sự thay đổi của mức giá chỉ gây trượt dọc trên AD. Tổng cầu AD = C+I+G+X-M, sự kiện phi giá nào thay đổi cấu thành này sẽ làm dịch chuyển đường AD.</div>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1092,9 +1148,15 @@
       "dịch chuyển khi mức giá chung thay đổi.",
       "thể hiện <span class=\"answer-keyword\">tác động của</span> mức giá chung lên sản lượng thực khi giá và các yếu tố khác không đổi."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>thể hiện <span class=\"answer-keyword\">tác động của</span> mức giá chung lên sản lượng thực khi giá và các yếu tố khác không đổi. <div class=\"note\">Đường AS dốc lên trong ngắn hạn mô tả quan hệ thuận chiều: Mức giá chung (P) thay đổi (tác động) sẽ làm thay đổi sản lượng cung cấp (Y) trong điều kiện giá yếu tố đầu vào (như lương) chưa kịp thay đổi (cứng nhắc).</div>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div>thể hiện <span class=\"answer-keyword\">tác động của</span> mức giá chung lên sản lượng thực khi giá và các yếu tố khác không đổi. <div class=\"note\">Đường AS dốc lên trong ngắn hạn mô tả quan hệ thuận chiều: Mức giá chung (P) thay đổi (tác động) sẽ làm thay đổi sản lượng cung cấp (Y) trong điều kiện giá yếu tố đầu vào (như lương) chưa kịp thay đổi (cứng nhắc).</div>",
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Cấu trúc"
+    ],
     "question": "Để tính <span class=\"keyword\">tốc độ tăng trưởng</span> kinh tế giữa các thời kỳ, người ta <span class=\"keyword\">sử dụng</span>:",
     "options": [
       "Chỉ tiêu danh nghĩa",
@@ -1103,13 +1165,14 @@
       "Chỉ tiêu theo giá thị trường"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chỉ tiêu thực</span> <div class=\"note\">Tốc độ tăng trưởng kinh tế được tính dựa trên GDP thực để loại trừ sự ảnh hưởng của lạm phát (sự thay đổi giá cả).</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Cấu trúc"
-    ]
-  },
-  {
+      "Logic & Nguyên tắc"
+    ],
     "question": "Theo cách tiếp cận chi tiêu trong việc tính GDP, khoản mục <span class=\"keyword\">chi trả lương</span> cho công nhân viên chức làm việc cho bộ máy quản lý nhà nước <span class=\"keyword\">được tính là</span>:",
     "options": [
       "Tiêu dùng",
@@ -1118,13 +1181,14 @@
       "Đầu tư"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mua hàng của</span> Chính phủ <div class=\"note\">Chi trả lương cho cán bộ, công chức nhà nước được xem là khoản Chính phủ mua dịch vụ sức lao động, tính vào G (Mua hàng của Chính phủ).</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
       "Logic & Nguyên tắc"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Thu nhập</span> được tạo ra từ một công ty liên doanh (giữa Việt Nam và Nhật Bản) <span class=\"keyword\">tại Việt Nam</span> sẽ được tính vào:",
     "options": [
       "Cả GDP và GNP của hai nước",
@@ -1133,13 +1197,14 @@
       "Cả GDP và GNP của Việt Nam; GNP của Nhật Bản"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GDP của Việt Nam</span> và <span class=\"answer-keyword\">GNP của Nhật Bản</span> <div class=\"note\">Sản xuất \"tại Việt Nam\" nên tính vào GDP của Việt Nam. Doanh nghiệp Nhật Bản nên thu nhập này thuộc sở hữu của công dân Nhật Bản, tính vào GNP của Nhật Bản.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Có số liệu thống kê như sau (Năm 2010: P gạo 10, thịt 20, xăng 40; Q lần lượt 2, 3, 4. Năm 2011: P gạo 11, thịt 22, xăng 42). Tính <span class=\"keyword\">tỷ lệ lạm phát</span> (theo CPI) của năm 2011 so với năm 2010. Biết năm gốc là năm 2010.",
     "options": [
       "If = 10%",
@@ -1148,14 +1213,14 @@
       "<span class=\"answer-keyword\">If = 6,7%</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">If = 6,7%</span> <div class=\"note\">Chi phí giỏ hàng năm 2010 (năm gốc cố định Q) = 10*2 + 20*3 + 40*4 = 240. Chi phí giỏ hàng năm 2011 = 11*2 + 22*3 + 42*4 = 256. CPI 2011 = (256/240)*100 = 106.67. Tỷ lệ lạm phát = 6.67%.</div>",
-    "tags": [
-      "Kiến thức",
-      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
-      "Logic & Nguyên tắc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu <span class=\"keyword\">đầu tư gia</span> tăng thêm 15 và xu hướng tiêu dùng biên là 0,8, khuynh hướng đầu tư biên = 0. <span class=\"keyword\">Mức sản lượng</span> sẽ:",
     "options": [
       "<span class=\"answer-keyword\">Gia tăng thêm</span> là 75",
@@ -1164,13 +1229,14 @@
       "Gia tăng thêm là 27"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Gia tăng thêm</span> là 75 <div class=\"note\">Số nhân tổng cầu k = 1 / (1 - MPC) = 1 / (1 - 0.8) = 5. Mức sản lượng gia tăng: ΔY = k * ΔI = 5 * 15 = 75.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ]
-  },
-  {
+      "Giới hạn & Rủi ro"
+    ],
     "question": "<span class=\"keyword\">Tỷ giá hối</span> đoái tăng <span class=\"keyword\">khiến cho</span>:",
     "options": [
       "lượng tổng cầu giảm",
@@ -1179,13 +1245,14 @@
       "<span class=\"answer-keyword\">tổng cầu tăng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">tổng cầu tăng</span> <div class=\"note\">Tỷ giá hối đoái tăng (nội tệ giảm giá) làm hàng hóa trong nước rẻ hơn so với nước ngoài, từ đó xuất khẩu tăng và nhập khẩu giảm (NX tăng), kéo theo tổng cầu (AD) tăng.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
       "Giới hạn & Rủi ro"
-    ]
-  },
-  {
+    ],
     "question": "Giả sử sản lượng cân bằng ở mức thất nghiệp tự nhiên, chính phủ muốn <span class=\"keyword\">tăng chi tiêu</span> thêm 5 tỷ đồng mà <span class=\"keyword\">không muốn lạm</span> phát cao xảy ra thì Chính phủ nên:",
     "options": [
       "Tăng thuế ít hơn 5 tỷ",
@@ -1194,13 +1261,14 @@
       "Tăng thuế 5 tỷ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng thuế hơn</span> 5 tỷ <div class=\"note\">Để giữ sản lượng không đổi (tránh lạm phát do vượt mức Yp), tổng tác động phải bằng 0. Do số nhân của thuế nhỏ hơn số nhân chi tiêu Chính phủ (|kT| < kG), Chính phủ phải tăng thuế một lượng lớn hơn mức tăng chi tiêu (> 5 tỷ) để bù trừ hoàn toàn.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
       "Giới hạn & Rủi ro"
-    ]
-  },
-  {
+    ],
     "question": "<span class=\"keyword\">Chính sách gia</span> tăng thuế của Chính phủ sẽ:",
     "options": [
       "Dẫn đến <span class=\"answer-keyword\">đường IS dịch</span> chuyển sang trái",
@@ -1209,13 +1277,14 @@
       "Dẫn đến đường IS dịch chuyển sang phải"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Dẫn đến <span class=\"answer-keyword\">đường IS dịch</span> chuyển sang trái <div class=\"note\">Thuế tăng làm giảm thu nhập khả dụng, từ đó làm giảm tiêu dùng và tổng cầu, dẫn đến mức thu nhập cân bằng giảm ở mọi mức lãi suất, đường IS dịch sang trái.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Giới hạn & Rủi ro"
-    ]
-  },
-  {
+      "Hệ thống"
+    ],
     "question": "Trong điều kiện các yếu tố khác không đổi, <span class=\"keyword\">chi tiêu tự</span> định giảm khiến cho:",
     "options": [
       "Đường LM dịch chuyển sang phải",
@@ -1224,14 +1293,14 @@
       "Đường IS dịch chuyển sang phải"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường IS dịch</span> chuyển sang trái <div class=\"note\">Chi tiêu tự định giảm làm giảm tổng cầu, mức sản lượng cân bằng giảm ở mọi mức lãi suất, khiến đường IS dịch sang trái.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Biến số nào</span> sau đây <span class=\"keyword\">KHÔNG trực tiếp</span> ảnh hưởng đến tổng cung?",
     "options": [
       "Lực lượng lao động.",
@@ -1240,13 +1309,14 @@
       "<span class=\"answer-keyword\">Lượng cầu</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lượng cầu</span> <div class=\"note\">Tổng cung phụ thuộc vào năng lực sản xuất của nền kinh tế (vốn, lao động, công nghệ, tài nguyên). Lượng cầu là biến số bên phía tổng cầu, không quyết định năng lực sản xuất.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Hệ thống"
+    ],
     "question": "Khi <span class=\"keyword\">cán cân thanh</span> toán thặng dư, trong cơ chế tỷ giá hối đoái thả nổi thì",
     "options": [
       "<span class=\"answer-keyword\">Tỷ giá hối đoái</span> có xu hướng <span class=\"answer-keyword\">giảm xuống</span>",
@@ -1255,13 +1325,14 @@
       "Tỷ giá hối đoái có xu hướng tăng lên"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tỷ giá hối đoái</span> có xu hướng <span class=\"answer-keyword\">giảm xuống</span> <div class=\"note\">Thặng dư cán cân thanh toán nghĩa là dòng ngoại tệ chảy vào nhiều hơn chảy ra, làm cung ngoại tệ tăng, khiến giá của ngoại tệ (tỷ giá hối đoái) giảm xuống.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Hệ thống"
+    ],
     "question": "Chính phủ trong một nền kinh tế chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp ở mức đến 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. <span class=\"keyword\">Thâm hụt hay thặng dư</span> của Chính phủ là bao nhiêu, nếu thu nhập tại điểm cân bằng là 400 triệu USD?",
     "options": [
       "<span class=\"answer-keyword\">Thâm hụt 20</span> triệu USD",
@@ -1270,13 +1341,14 @@
       "Thâm hụt 100 triệu USD"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Thâm hụt 20</span> triệu USD <div class=\"note\">Thuế thu được: T = 30% * 400 = 120. Trợ cấp: Tr = 10% * 400 = 40. Ngân sách: B = T - Tr - G = 120 - 40 - 100 = -20 (Thâm hụt 20 triệu USD).</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
       "Hệ thống"
-    ]
-  },
-  {
+    ],
     "question": "Chính phủ trong một nền kinh tế chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp ở mức đến 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. Trong khung thu nhập nào, Chính phủ bị <span class=\"keyword\">thâm hụt ngân sách</span>?",
     "options": [
       "500 triệu USD",
@@ -1285,13 +1357,14 @@
       "<span class=\"answer-keyword\">< 500 triệu USD</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">< 500 triệu USD</span> <div class=\"note\">Thâm hụt ngân sách xảy ra khi: T - Tr - G < 0 ➔ 0.3Y - 0.1Y - 100 < 0 ➔ 0.2Y < 100 ➔ Y < 500 triệu USD.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Nền tảng"
+    ],
     "question": "Cho các hàm số sau: <span class=\"keyword\">tài khoản vốn</span> K= -1.000 +200r; xuất khẩu X =200; nhập khẩu Z= 100+0,2 Y. <span class=\"keyword\">Đường BP</span> có dạng:",
     "options": [
       "Y= -450 +100r",
@@ -1300,14 +1373,14 @@
       "Y= -450 + 1.000r"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = -4.500 + 1.000r</span> <div class=\"note\">Phương trình đường cán cân thanh toán (BP = 0): NX + K = 0 ➔ (X - Z) + K = 0 ➔ 200 - (100 + 0.2Y) - 1000 + 200r = 0 ➔ -900 - 0.2Y + 200r = 0 ➔ 0.2Y = 200r - 900 ➔ Y = 1000r - 4500.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Nền tảng"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "Câu nào nói về <span class=\"keyword\">tiền lương hiệu quả</span> là <span class=\"keyword\">đúng</span>?",
     "options": [
       "Việc trả trên mức lương cân bằng cạnh tranh tạo ra rủi ro về đạo đức vì nó làm cho công nhân vô trách nhiệm",
@@ -1316,13 +1389,14 @@
       "Doanh nghiệp không có sự lựa chọn nào về việc trả tiền lương hiệu quả hay không bởi vì tiền lương này được xác định bởi luật."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Việc <span class=\"answer-keyword\">trả trên mức</span> lương cân bằng cạnh tranh có thể cải thiện sức khoẻ công nhân, giảm bớt tốc độ thay thế công nhân, cải tiến chất lượng công nhân, và <span class=\"answer-keyword\">nâng cao nỗ</span> lực công nhân. <div class=\"note\">Lý thuyết tiền lương hiệu quả cho rằng trả lương cao hơn mức cân bằng thị trường có thể tăng năng suất nhờ cải thiện sức khỏe, giảm nghỉ việc, thu hút nhân tài và tăng động lực làm việc.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Giới hạn & Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nhiều <span class=\"keyword\">nước Đông Á</span> đang tăng trưởng rất nhanh <span class=\"keyword\">vì sao</span>?",
     "options": [
       "Họ đã giành một tỷ lệ rất lớn của GDP cho <span class=\"answer-keyword\">tiết kiệm và</span> đầu tư",
@@ -1331,13 +1405,14 @@
       "Họ có nguồntài nguyên dồi dào"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Họ đã giành một tỷ lệ rất lớn của GDP cho <span class=\"answer-keyword\">tiết kiệm và</span> đầu tư <div class=\"note\">Sự thần kỳ kinh tế của Đông Á (như Hàn Quốc, Đài Loan, Singapore) chủ yếu dựa trên tỷ lệ tiết kiệm và đầu tư rất cao, thúc đẩy tích lũy vốn và tăng trưởng nhanh chóng.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Nền tảng"
+    ],
     "question": "<span class=\"keyword\">Nước nào sau đây</span> có thể được sử dụng như ví dụ chứng tỏ rằng một nền kinh tế <span class=\"keyword\">không cần sự</span> phong phú tài nguyên thiên nhiên để thành công?",
     "options": [
       "Hoa Kỳ",
@@ -1346,13 +1421,14 @@
       "<span class=\"answer-keyword\">Nhật Bản</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhật Bản</span> <div class=\"note\">Nhật Bản là quốc gia rất nghèo tài nguyên thiên nhiên nhưng đã đạt được sự thành công và phát triển kinh tế vượt bậc thông qua vốn nhân lực và công nghệ.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Nền tảng"
-    ]
-  },
-  {
+      "Logic & Nguyên tắc"
+    ],
     "question": "Tìm câu <span class=\"keyword\">SAI</span> trong các câu sau đây?",
     "options": [
       "MPC + MPS = 1",
@@ -1361,11 +1437,7 @@
       "MPC = 1 - MPS"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">\\(MPS = \\frac{\\Delta</span> Y_d}{\\Delta S}\\) <div class=\"note\">Công thức đúng của Khuynh hướng tiết kiệm biên là \\(MPS = \\frac{\\Delta S}{\\Delta Y_d}\\) (mức thay đổi của tiết kiệm chia cho mức thay đổi của thu nhập khả dụng). Công thức ở đáp án C bị đảo ngược tử và mẫu nên là phát biểu sai.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1396,7 +1468,8 @@
       "<span class=\"answer-keyword\">Đầu tư ròng lớn</span> hơn không",
       "Đầu tư ròng lớn hơn tổng đầu tư"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đầu tư ròng lớn</span> hơn không"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đầu tư ròng lớn</span> hơn không",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1411,7 +1484,8 @@
       "Mức độ làm việc chăm chỉ của chúng ta.",
       "<span class=\"answer-keyword\">Năng suất của chúng</span> ta, vì thu nhập của chúng ta bằng chính những gì chúng ta sản xuất ra."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Năng suất của chúng</span> ta, vì thu nhập của chúng ta bằng chính những gì chúng ta sản xuất ra."
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Năng suất của chúng</span> ta, vì thu nhập của chúng ta bằng chính những gì chúng ta sản xuất ra.",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1426,7 +1500,8 @@
       "Lạm phát do giá yếu tố sản xuất tăng lên",
       "<span class=\"answer-keyword\">Lạm phát do cầu</span> kéo"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lạm phát do cầu</span> kéo"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lạm phát do cầu</span> kéo",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1441,7 +1516,8 @@
       "<span class=\"answer-keyword\">Giảm xuống 40 tỷ</span>",
       "Giảm xuống 13,33 tỷ"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm xuống 40 tỷ</span>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm xuống 40 tỷ</span>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1472,7 +1548,8 @@
       "Nhập khẩu và xuất khẩu giảm",
       "Chính phủ cắt giảm các khoản trợ cấp và giảm thuế"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chính phủ tăng chi</span> tiêu cho quốc phòng"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chính phủ tăng chi</span> tiêu cho quốc phòng",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1487,7 +1564,8 @@
       "Làm dịch chuyền đường cầu tiền sang trái và làm tăng lãi suất cân bằng",
       "Làm dịch chuyển đường cầu tiền sang trái và làm giảm lãi suất cân bằng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Làm dịch chuyển đường</span> cầu tiền sang phải và làm tăng lãi suất cân bằng"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Làm dịch chuyển đường</span> cầu tiền sang phải và làm tăng lãi suất cân bằng",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1502,7 +1580,8 @@
       "Tăng",
       "<span class=\"answer-keyword\">Giảm</span>"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm</span>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1517,7 +1596,8 @@
       "<span class=\"answer-keyword\">3%</span>",
       "2%"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3%</span>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3%</span>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1548,7 +1628,8 @@
       "Đường LM dịch chuyển sang trái",
       "Đường IS dịch chuyển sang phải"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường LM dịch chuyển</span> sang phải"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường LM dịch chuyển</span> sang phải",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1563,7 +1644,8 @@
       "Đường BP thẳng đứng",
       "Đường BP dốc lên"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường BP nằm ngang</span>"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường BP nằm ngang</span>",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1578,7 +1660,8 @@
       "Thị trường tiền tệ cân bằng",
       "Thị trường hàng hóa cân bằng"
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cán cân thanh toán</span> cân bằng"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cán cân thanh toán</span> cân bằng",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1593,7 +1676,8 @@
       "Giá USD giảm",
       "Tổng cầu sẽ tăng do mọi người kỳ vọng giá vàng sẽ tăng nên chi tiêu cho việc mua vàng tích trữ nhiều hơn."
     ],
-    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giá vàng trong nước</span> tăng"
+    "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giá vàng trong nước</span> tăng",
+    "weight": "normal"
   },
   {
     "tags": [
@@ -1612,6 +1696,11 @@
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Nền tảng"
+    ],
     "question": "Khoản mục nào sau đây <span class=\"keyword\">được tính</span> một cách trực tiếp trong GDP theo <span class=\"keyword\">tiếp cận chi tiêu</span>?",
     "options": [
       "Công việc nội trợ",
@@ -1620,13 +1709,14 @@
       "Hoạt động mua bán ma túy bất hợp pháp"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch vụ</span> tư vấn <div class=\"note\">Dịch vụ tư vấn là sản phẩm cuối cùng và hợp pháp, được giao dịch trên thị trường nên được tính vào GDP. Nội trợ, hàng trung gian và các hoạt động bất hợp pháp không được tính.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
       "Nền tảng"
-    ]
-  },
-  {
+    ],
     "question": "Theo <span class=\"keyword\">tiếp cận chi tiêu</span> trong việc tính GDP, khoản mục <span class=\"keyword\">chi trả lương</span> cho công nhân viên chức làm việc cho bộ máy quản lý nhà nước được tính là:",
     "options": [
       "Đầu tư",
@@ -1635,13 +1725,14 @@
       "<span class=\"answer-keyword\">Mua hàng của</span> Chính phủ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mua hàng của</span> Chính phủ <div class=\"note\">Tiền lương trả cho công nhân viên chức nhà nước được coi là khoản chi tiêu của Chính phủ để mua dịch vụ công cộng.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Nền tảng"
-    ]
-  },
-  {
+      "Giới hạn & Rủi ro"
+    ],
     "question": "Theo lý thuyết của Keynes, những <span class=\"keyword\">chính sách nào</span> sau đây thích hợp nhất nhằm <span class=\"keyword\">giảm thất nghiệp</span>?",
     "options": [
       "Tăng thuế và giảm số mua hàng hóa của Chính phủ.",
@@ -1650,13 +1741,14 @@
       "<span class=\"answer-keyword\">Giảm thuế</span> và <span class=\"answer-keyword\">gia tăng</span> số mua hàng hóa của Chính phủ."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm thuế</span> và <span class=\"answer-keyword\">gia tăng</span> số mua hàng hóa của Chính phủ. <div class=\"note\">Để giảm thất nghiệp cần thực hiện chính sách tài khóa mở rộng để kích cầu, bao gồm việc giảm thuế và tăng số lượng mua hàng hóa của Chính phủ.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Giới hạn & Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
+      "Nền tảng"
+    ],
     "question": "Giả sử năm 2010 (năm gốc) có giá và lượng của gạo (10; 2), thịt (20; 3), xăng (40; 4). Năm 2011 có giá và lượng tương ứng là gạo (11; 3), thịt (22; 4), xăng (42; 5). <span class=\"keyword\">Tính tỷ lệ lạm phát</span> (theo CPI) của năm 2011 <span class=\"keyword\">so với 2010</span>.",
     "options": [
       "If = 10%",
@@ -1665,13 +1757,14 @@
       "<span class=\"answer-keyword\">If = 6,7%</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">If = 6,7%</span> <div class=\"note\">Chi phí giỏ hàng năm 2010 = 10x2 + 20x3 + 40x4 = 240. Chi phí giỏ hàng năm 2011 (cố định lượng 2010) = 11x2 + 22x3 + 42x4 = 256. CPI 2011 = (256/240)x100 = 106,67. Lạm phát = 6,67%.</div>",
-    "tags": [
-      "Kiến thức",
-      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu <span class=\"keyword\">đầu tư tăng</span> thêm một lượng là 15 và <span class=\"keyword\">khuynh hướng tiêu dùng</span> biên là 0,8, khuynh hướng đầu tư biên là 0. Mức sản lượng sẽ là:",
     "options": [
       "Tăng thêm 40",
@@ -1680,14 +1773,14 @@
       "<span class=\"answer-keyword\">Tăng thêm 75</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Tăng thêm 75</span> <div class=\"note\">Số nhân tổng cầu k = 1 / (1 - 0.8) = 5. Mức sản lượng tăng thêm = k x 15 = 75.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Để <span class=\"keyword\">tăng lượng tiền mạnh</span> (tiền cơ sở) ngân hàng trung ương sẽ:",
     "options": [
       "Bán trái phiếu chính phủ trên thị trường mở",
@@ -1696,13 +1789,14 @@
       "Tăng tỷ lệ dự trữ bắt buộc"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mua ngoại tệ</span> để duy trì tỷ giá không đổi <div class=\"note\">Khi NHTW mua ngoại tệ, họ sẽ bơm nội tệ ra thị trường, trực tiếp làm tăng lượng tiền cơ sở (tiền mạnh). Các phương án còn lại đều làm giảm hoặc không tăng cơ sở tiền tệ.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu sự gia tăng <span class=\"keyword\">chi tiêu của Chính phủ</span> về hàng hóa và dịch vụ là 10 tỷ dẫn đến <span class=\"keyword\">đường IS dịch chuyển</span> 40 tỷ, có thể kết luận rằng <span class=\"keyword\">số nhân tồng cầu</span> là:",
     "options": [
       "0,2",
@@ -1711,13 +1805,14 @@
       "<span class=\"answer-keyword\">4</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">4</span> <div class=\"note\">Khoảng dịch chuyển của đường IS (theo trục hoành) đúng bằng sự thay đổi của sản lượng khi lãi suất không đổi, tức là ΔY = k * ΔG. Suy ra số nhân tổng cầu k = ΔY / ΔG = 40 / 10 = 4.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "<span class=\"keyword\">Câu nhận định</span> nào trong số các câu sau là <span class=\"keyword\">đúng</span>?",
     "options": [
       "Các nước đều có tốc độ tăng trưởng và mức sản lượng như nhau vì mỗi nước đều có được các nhân tố sản xuất giống nhau.",
@@ -1726,13 +1821,14 @@
       "Các nước có thể có tỷ lệ tăng trưởng khác nhau nhưng mức GDP bình quân của mỗi nước là như nhau"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Mức GDP bình quân cũng như tốc độ tăng trưởng của các nước có sự <span class=\"answer-keyword\">khác nhau lớn</span>, và theo thời gian, các nước nghèo có thể trở nên giàu một cách tương đối. <div class=\"note\">Thực tế chứng minh các quốc gia có sự khác biệt rất lớn về mức sống và tốc độ tăng trưởng. Các nước nghèo có thể đạt tốc độ tăng trưởng cao để thu hẹp khoảng cách.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Góc nhìn Đa chiều"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Xét nền kinh tế nhỏ có vốn tự do luân chuyển, để <span class=\"keyword\">cố định tỷ giá</span> hối đoái, chính sách <span class=\"keyword\">tài khóa thu hẹp</span> thì:",
     "options": [
       "Sẽ làm tăng lãi suất, tăng sản lượng.",
@@ -1741,13 +1837,14 @@
       "Phải được phối hợp với chính sách tiền tệ mở rộng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Phải được phối hợp với chính sách <span class=\"answer-keyword\">tiền tệ thu hẹp</span>. <div class=\"note\">Trong mô hình Mundell-Fleming, khi áp dụng tỷ giá cố định, chính sách tài khóa thu hẹp làm giảm lãi suất, gây áp lực giảm giá nội tệ. Để duy trì tỷ giá, ngân hàng trung ương phải bán ngoại tệ, mua nội tệ vào, làm giảm cung tiền (chính sách tiền tệ thu hẹp).</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Hệ thống"
+    ],
     "question": "Chính phủ chi tiêu cho hàng hóa và dịch vụ là 100 triệu USD và trợ cấp 10% thu nhập quốc dân. Tỷ lệ thuế trực thu là 30%. Trong <span class=\"keyword\">khung thu nhập</span> nào, Chính phủ có <span class=\"keyword\">thặng dư ngân sách</span>?",
     "options": [
       "<span class=\"answer-keyword\">&gt; 500 triệu</span> USD",
@@ -1756,14 +1853,14 @@
       "&lt; 500 triệu USD"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">&gt; 500 triệu</span> USD <div class=\"note\">Thu ngân sách T = 0,3Y. Chi ngân sách = G + Tr = 100 + 0,1Y. Để thặng dư thì T &gt; G + Tr nên 0,3Y &gt; 100 + 0,1Y, tương đương 0,2Y &gt; 100, do đó Y &gt; 500.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Hệ thống"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
+      "Logic & Nguyên tắc"
+    ],
     "question": "<span class=\"keyword\">Cắt giảm</span> các khoản <span class=\"keyword\">chi ngân sách</span> của Chính phủ là một trong những biện pháp để:",
     "options": [
       "<span class=\"answer-keyword\">Hạn chế lạm phát</span>",
@@ -1772,13 +1869,14 @@
       "Tăng đầu tư cho giáo dục"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Hạn chế lạm phát</span> <div class=\"note\">Cắt giảm chi tiêu của Chính phủ (G) làm giảm tổng cầu, đây là chính sách tài khóa thu hẹp giúp kiểm soát lạm phát do cầu kéo.</div>",
-    "tags": [
-      "Kiến thức",
-      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Việt Nam <span class=\"keyword\">tăng thuế</span> nhập khẩu vàng từ 0,5% lên 1% và <span class=\"keyword\">bỏ khung lãi suất</span> trần VNĐ 12%/năm khiến cho:",
     "options": [
       "Giá vàng trong nước giảm",
@@ -1787,13 +1885,14 @@
       "Giá vàng trong nước <span class=\"answer-keyword\">tăng</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Giá vàng trong nước <span class=\"answer-keyword\">tăng</span> <div class=\"note\">Việc tăng thuế nhập khẩu khiến chi phí nhập vàng tăng lên, từ đó đẩy giá vàng bán ra trong nước tăng.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Nước nào sau đây có thể được sử dụng như ví dụ chứng tỏ rằng một nền kinh tế <span class=\"keyword\">không cần</span> phải có sự <span class=\"keyword\">phong phú</span> tài nguyên thiên nhiên để thành công?",
     "options": [
       "Nga",
@@ -1802,13 +1901,14 @@
       "Hoa Kỳ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Nhật Bản</span> <div class=\"note\">Nhật Bản là một quốc đảo nghèo tài nguyên thiên nhiên nhưng lại đạt được mức tăng trưởng kinh tế thần kỳ nhờ vào công nghệ, giáo dục và vốn con người.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Góc nhìn Đa chiều"
-    ]
-  },
-  {
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu <span class=\"keyword\">GDP bình quân</span> thực tế năm 2000 là 18,073$ và năm 2001 là 18,635$ thì <span class=\"keyword\">tỷ lệ tăng trưởng</span> là bao nhiêu?",
     "options": [
       "18.6%",
@@ -1817,13 +1917,14 @@
       "<span class=\"answer-keyword\">3.1%</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">3.1%</span> <div class=\"note\">Tỷ lệ tăng trưởng = (18,635 - 18,073) / 18,073 * 100% ≈ 3.1%.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Logic & Nguyên tắc"
-    ]
-  },
-  {
+      "Cấu trúc"
+    ],
     "question": "<span class=\"keyword\">Khoản mục nào</span> sau đây được tính trực tiếp trong GDP theo <span class=\"keyword\">cách tiếp cận chi tiêu</span>?",
     "options": [
       "Giá trị hàng hóa trung gian",
@@ -1832,14 +1933,14 @@
       "<span class=\"answer-keyword\">Dịch vụ tư vấn</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch vụ tư vấn</span> <div class=\"note\">Theo cách tiếp cận chi tiêu, GDP đo lường tổng chi tiêu cho hàng hóa và dịch vụ cuối cùng. Dịch vụ tư vấn là dịch vụ cuối cùng hợp pháp. Hàng hóa trung gian, công việc nội trợ, và hoạt động phi pháp không được tính vào GDP.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Cấu trúc"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Theo lý thuyết của <span class=\"keyword\">Keynes</span>, những chính sách nào sau đây thích hợp nhất nhằm <span class=\"keyword\">giảm tỷ lệ thất nghiệp</span>?",
     "options": [
       "Tăng thuế thu nhập và tăng số mua hàng hóa của Chính phủ.",
@@ -1848,13 +1949,14 @@
       "<span class=\"answer-keyword\">Giảm thuế</span> và <span class=\"answer-keyword\">gia tăng số mua</span> hàng hóa của Chính phủ."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Giảm thuế</span> và <span class=\"answer-keyword\">gia tăng số mua</span> hàng hóa của Chính phủ. <div class=\"note\">Để giảm thất nghiệp, cần kích thích tổng cầu (mở rộng tài khóa) bằng cách giảm thuế để tăng tiêu dùng và đầu tư, đồng thời tăng chi tiêu (số mua hàng hóa) của Chính phủ.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Trên đồ thị cung cầu tiền tệ (trục tung là lãi suất, trục hoành là lượng tiền), sự <span class=\"keyword\">cắt giảm thu nhập</span> làm:",
     "options": [
       "<span class=\"answer-keyword\">Dịch chuyển đường cầu tiền</span> sang trái và làm <span class=\"answer-keyword\">giảm lãi suất</span> cân bằng",
@@ -1863,13 +1965,14 @@
       "Dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch chuyển đường cầu tiền</span> sang trái và làm <span class=\"answer-keyword\">giảm lãi suất</span> cân bằng <div class=\"note\">Khi thu nhập giảm, nhu cầu giữ tiền để giao dịch giảm xuống, làm đường cầu tiền dịch chuyển sang trái. Cung tiền không đổi, dẫn đến lãi suất cân bằng giảm.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Hệ thống"
+    ],
     "question": "Giả sử phương trình đường <span class=\"keyword\">IS là: Y = 2400 – 200r</span> và <span class=\"keyword\">LM: r = -6 + 0,005Y</span>. Sản lượng và lãi suất cân bằng sẽ là:",
     "options": [
       "r = 3%, Y = 3600",
@@ -1878,13 +1981,14 @@
       "r = 4%, Y = 1800"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">r = 3%</span>, <span class=\"answer-keyword\">Y = 1800</span> <div class=\"note\">Thế r từ LM vào IS: Y = 2400 - 200(-6 + 0.005Y) = 2400 + 1200 - 1Y. Giải ra 2Y = 3600 ➔ Y = 1800. Suy ra r = -6 + 0.005*1800 = 3%.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
       "Hệ thống"
-    ]
-  },
-  {
+    ],
     "question": "Với các hàm số: C = 100 + 0,8Yd; I = 240 + 0,16Y – 80r; X = 210; M = 50 + 0,2Y; G = 500; T = 50 + 0,2Y. <span class=\"keyword\">Phương trình đường IS</span> có dạng?",
     "options": [
       "Y = 2400 + 320r",
@@ -1893,13 +1997,14 @@
       "<span class=\"answer-keyword\">Y = 2400 – 200r</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 2400 – 200r</span> <div class=\"note\">Yd = Y - T = Y - 50 - 0.2Y = 0.8Y - 50. Tổng cầu AD = C + I + G + X - M = 100 + 0.8(0.8Y - 50) + 240 + 0.16Y - 80r + 500 + 210 - (50 + 0.2Y). AD = 960 + 0.6Y - 80r. Đường IS khi Y = AD ➔ Y = 960 + 0.6Y - 80r ➔ 0.4Y = 960 - 80r ➔ Y = 2400 - 200r.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Hệ thống"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Góc nhìn Đa chiều"
+    ],
     "question": "Câu nhận định nào về <span class=\"keyword\">tốc độ tăng trưởng</span> và <span class=\"keyword\">GDP bình quân</span> là đúng?",
     "options": [
       "Các nước có thể có mức GDP bình quân khác nhau nhưng đều tăng trưởng với tỷ lệ như nhau.",
@@ -1908,14 +2013,14 @@
       "Các nước có thể có tỷ lệ tăng trưởng khác nhau nhưng mức GDP bình quân của mỗi nước là như nhau."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Mức GDP bình quân</span> cũng như tốc độ tăng trưởng có sự khác nhau lớn, và theo thời gian, <span class=\"answer-keyword\">các nước nghèo</span> có thể trở nên giàu một cách tương đối. <div class=\"note\">Thực tế cho thấy GDP bình quân và tốc độ tăng trưởng của các quốc gia rất khác biệt. Nhờ hiệu ứng bắt kịp (catch-up effect), các nước nghèo có khả năng tăng trưởng nhanh hơn để dần thu hẹp khoảng cách.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Góc nhìn Đa chiều"
-    ],
     "weight": "high"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
+      "Nền tảng"
+    ],
     "question": "Một nền kinh tế trong trạng thái <span class=\"keyword\">toàn dụng nhân công</span> có nghĩa là:",
     "options": [
       "Không còn thất nghiệp và không còn lạm phát",
@@ -1924,13 +2029,14 @@
       "<span class=\"answer-keyword\">Vẫn còn</span> một tỷ lệ lạm phát và <span class=\"answer-keyword\">tỷ lệ thất nghiệp nhất định</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Vẫn còn</span> một tỷ lệ lạm phát và <span class=\"answer-keyword\">tỷ lệ thất nghiệp nhất định</span> <div class=\"note\">Trạng thái toàn dụng nhân công (hay sản lượng tiềm năng) là khi nền kinh tế chỉ còn thất nghiệp tự nhiên (không bằng 0) và vẫn tồn tại một mức lạm phát ổn định.</div>",
-    "tags": [
-      "Kiến thức",
-      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp",
-      "Nền tảng"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
+      "Giới hạn & Rủi ro"
+    ],
     "question": "Điểm nào dưới đây <span class=\"keyword\">KHÔNG đẩy cán cân thanh toán</span> của Việt Nam đến thặng dư trong tài khoản giao dịch?",
     "options": [
       "Thuê ít phim Mỹ hơn để chiếu ở Việt Nam, chi phí cho mỗi cuốn phim giữ nguyên",
@@ -1939,13 +2045,14 @@
       "Tăng thu nhập từ xuất khẩu nhờ bán đồ cổ sang Mỹ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Bán những khoản đầu tư</span> của Việt Nam ở ngành <span class=\"answer-keyword\">công nghiệp Campuchia</span> <div class=\"note\">Bán khoản đầu tư (tài sản) ở nước ngoài thuộc về Tài khoản Vốn (Capital Account), không thuộc Tài khoản Giao dịch vãng lai (Current Account), do đó không làm tăng thặng dư của tài khoản giao dịch.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế",
-      "Giới hạn & Rủi ro"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Quan & Đo Lường Tăng Trưởng",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Theo số liệu của Tổng cục Thống kê <span class=\"keyword\">tốc độ tăng GDP</span> thực tế của Việt Nam năm 2006 là <span class=\"keyword\">8,2%</span>. Điều đó có nghĩa là:",
     "options": [
       "GDP tính theo giá cố định của năm 2006 bằng 108,2% so với năm gốc.",
@@ -1954,13 +2061,14 @@
       "GDP danh nghĩa của năm 2006 bằng 108,2% so với năm gốc."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">GDP tính theo giá cố định</span> của năm 2006 bằng <span class=\"answer-keyword\">108,2%</span> so với <span class=\"answer-keyword\">năm 2005</span>. <div class=\"note\">Tốc độ tăng trưởng GDP thực tế đo lường dựa trên GDP thực tế (tính theo giá cố định). Tăng 8,2% nghĩa là GDP thực tế năm 2006 bằng 108,2% (100% + 8,2%) so với năm liền kề trước đó (2005).</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Quan & Đo Lường Tăng Trưởng",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
+      "Logic & Nguyên tắc"
+    ],
     "question": "Nếu khuynh hướng tiêu dùng biên theo thu nhập khả dụng là 0,8, đầu tư biên theo sản lượng là 0,2, thuế biên là 0,2, nhập khẩu biên là 0,14. <span class=\"keyword\">Số nhân của thuế</span> là:",
     "options": [
       "<span class=\"answer-keyword\">-2,67</span>",
@@ -1969,13 +2077,13 @@
       "-3,33"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">-2,67</span> <div class=\"note\">Số nhân tổng cầu k = 1 / [1 - Cm(1 - Tm) - Im + Mm] = 1 / [1 - 0.8*(1 - 0.2) - 0.2 + 0.14] = 1 / [1 - 0.64 - 0.2 + 0.14] = 1 / 0.3 = 3.33. Số nhân của thuế (mt) = -Cm * k = -0.8 * 3.33 = -2.664 ≈ -2.67.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô",
-      "Logic & Nguyên tắc"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "<span class=\"keyword\">Đường BP</span> được định nghĩa là một đường tập hợp những phối hợp giữa lãi suất và sản lượng mà ở đó:",
     "options": [
       "Thị trường hàng hóa cân bằng",
@@ -1984,12 +2092,13 @@
       "Cán cân thương mại cân bằng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cán cân thanh toán</span> cân bằng<div class=\"note\">Đường BP (Balance of Payments) là tập hợp các điểm phối hợp giữa lãi suất và sản lượng mà tại đó cán cân thanh toán quốc tế của một quốc gia đạt trạng thái cân bằng.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "Khi chính phủ <span class=\"keyword\">tăng thuế</span> đánh vào hàng tiêu dùng <span class=\"keyword\">nhập khẩu</span>:",
     "options": [
       "<span class=\"answer-keyword\">Đường tổng cầu</span> dịch chuyển <span class=\"answer-keyword\">sang phải</span>",
@@ -1998,12 +2107,13 @@
       "Đường tổng cung dịch chuyển sang trái"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường tổng cầu</span> dịch chuyển <span class=\"answer-keyword\">sang phải</span><div class=\"note\">Tăng thuế hàng nhập khẩu làm giảm nhập khẩu, khuyến khích tiêu dùng hàng nội địa. Khối lượng xuất khẩu ròng (NX = X - M) tăng lên, làm tổng cầu AD tăng và đường AD dịch chuyển sang phải.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Xét nền kinh tế nhỏ có vốn chu chuyển hoàn hảo, để <span class=\"keyword\">cố định tỷ giá</span> hối đoái, chính sách <span class=\"keyword\">tài khóa thu hẹp</span> thì:",
     "options": [
       "Phải được phối hợp với chính sách tiền tệ mở rộng.",
@@ -2012,12 +2122,13 @@
       "Sẽ làm tăng lãi suất, tăng sản lượng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Phải được phối hợp với chính sách <span class=\"answer-keyword\">tiền tệ thu hẹp</span>.<div class=\"note\">Trong mô hình Mundell-Fleming (vốn luân chuyển hoàn hảo, tỷ giá cố định), tài khóa thu hẹp làm giảm lãi suất trong nước, gây áp lực dòng vốn chảy ra và làm giảm giá đồng nội tệ. Để giữ tỷ giá cố định, NHTW phải bán ngoại tệ, mua nội tệ vào, tức là thực hiện chính sách tiền tệ thu hẹp.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "Thành phần nào của tổng chi tiêu <span class=\"keyword\">thay đổi nhiều hơn</span> trong một <span class=\"keyword\">chu kỳ kinh doanh</span> (xét trên góc độ tỷ lệ)?",
     "options": [
       "Chi tiêu của doanh nghiệp về tiền công và các loại tiền thưởng",
@@ -2026,12 +2137,13 @@
       "Chi tiêu cho tiêu dùng hàng hóa và dịch vụ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div>Chi tiêu của <span class=\"answer-keyword\">doanh nghiệp</span> về <span class=\"answer-keyword\">hàng hóa tư bản</span><div class=\"note\">Đầu tư (chi tiêu của doanh nghiệp về hàng hóa tư bản, máy móc, thiết bị) là thành phần nhạy cảm và biến động mạnh nhất (theo tỷ lệ phần trăm) trong suốt một chu kỳ kinh doanh so với tiêu dùng hay chi tiêu chính phủ.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Khi cung tiền và cầu tiền được biểu diễn bằng một đồ thị với trục tung là lãi suất và trục hoành là lượng tiền, sự <span class=\"keyword\">cắt giảm thu nhập</span> làm:",
     "options": [
       "Dịch chuyển đường cầu tiền sang phải và làm tăng lãi suất cân bằng",
@@ -2040,12 +2152,13 @@
       "Dịch chuyển đường cầu tiền sang phải và làm giảm lãi suất cân bằng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch chuyển đường cầu tiền sang trái</span> và làm <span class=\"answer-keyword\">giảm lãi suất</span> cân bằng <div class=\"note\">Cầu tiền phụ thuộc tỷ lệ thuận với thu nhập (Y). Khi thu nhập giảm, người dân cần ít tiền hơn để giao dịch, làm đường cầu tiền dịch sang trái, dẫn đến lãi suất cân bằng giảm xuống.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Bài tập",
+      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp"
+    ],
     "question": "Giả sử <span class=\"keyword\">lãi suất danh nghĩa</span> là 7% trong khi đó <span class=\"keyword\">cung tiền tăng</span> với tốc độ 5%/năm. Nếu chính phủ <span class=\"keyword\">tăng tốc độ tăng tiền</span> từ 5% lên đến 9%, <span class=\"keyword\">hiệu ứng Fisher</span> cho thấy rằng trong dài hạn, lãi suất danh nghĩa sẽ là:",
     "options": [
       "9%",
@@ -2054,12 +2167,13 @@
       "4%"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">11%</span> <div class=\"note\">Theo phương trình số lượng tiền, cung tiền tăng thêm 4% (từ 5% lên 9%) sẽ làm lạm phát tăng thêm 4%. Theo hiệu ứng Fisher (Lãi suất danh nghĩa = Lãi suất thực + Lạm phát kỳ vọng), khi lạm phát tăng thêm 4% thì lãi suất danh nghĩa cũng phải tăng thêm một mức tương ứng 4% (từ 7% lên 11%).</div>",
-    "tags": [
-      "Bài tập",
-      "Cú Sốc Vĩ Mô: Lạm Phát & Thất Nghiệp"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Tác động ngắn hạn của chính sách <span class=\"keyword\">nới lỏng tiền tệ</span> trong nền kinh tế mở với cơ chế <span class=\"keyword\">tỷ giá hối đoái thả nổi</span> là:",
     "options": [
       "Đồng nội tệ tăng giá",
@@ -2068,12 +2182,13 @@
       "Sản lượng giảm"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đồng nội tệ giảm giá</span> <div class=\"note\">Nới lỏng tiền tệ làm giảm lãi suất trong nước. Dòng vốn có xu hướng chảy ra nước ngoài để tìm kiếm mức sinh lời cao hơn, làm tăng nguồn cung nội tệ trên thị trường ngoại hối, qua đó dẫn đến việc đồng nội tệ bị mất giá (giảm giá).</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Bài tập",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "Giả sử có các hàm số như sau: C = 100 + 0,8Yd ; I = 240 + 0,16Y – 80r; X = 210; M = 50 + 0,2Y; G = 500; T = 50 + 0,2Y. <span class=\"keyword\">Phương trình đường IS</span> có dạng?",
     "options": [
       "Y = 2400 - 320r",
@@ -2082,12 +2197,13 @@
       "<span class=\"answer-keyword\">Y = 2400 – 200r</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Y = 2400 – 200r</span> <div class=\"note\">Đường IS được xác định từ trạng thái cân bằng: Y = C + I + G + X - M. Thu nhập khả dụng Yd = Y - T = Y - (50 + 0.2Y). Cứ thế biến đổi gộp các hệ số của Y lại về 1 vế và giải ra, ta sẽ rút ra được phương trình Y theo r là Y = 2400 - 200r.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Bài tập",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
-  },
-  {
+    ],
     "question": "Giả sử ta có phương trình đường IS là: <span class=\"keyword\">Y = 2400 – 200r</span> và LM: <span class=\"keyword\">r = -6 + 0,005Y</span>. <span class=\"keyword\">Sản lượng và lãi suất</span> cân bằng sẽ là:",
     "options": [
       "r = 3%, Y = 3600",
@@ -2096,12 +2212,13 @@
       "<span class=\"answer-keyword\">r = 3%, Y = 1800</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">r = 3%, Y = 1800</span> <div class=\"note\">Thay trực tiếp r từ phương trình LM vào IS: Y = 2400 - 200(-6 + 0.005Y) ➔ Y = 2400 + 1200 - 1Y ➔ 2Y = 3600 ➔ Y = 1800. Sau đó thế Y = 1800 ngược lại vào phương trình LM: r = -6 + 0.005(1800) = -6 + 9 = 3%.</div>",
-    "tags": [
-      "Bài tập",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "Trên đồ thị, trục hoành ghi sản lượng quốc gia, trục tung ghi mức giá chung, <span class=\"keyword\">đường tổng cung AS dịch chuyển</span> khi:",
     "options": [
       "Mức giá chung thay đổi",
@@ -2110,12 +2227,13 @@
       "Chính phủ thay đổi các khoản chi ngân sách"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Công nghệ sản xuất</span> có những <span class=\"answer-keyword\">thay đổi đáng kể</span> <div class=\"note\">Mức giá chung (trục tung) thay đổi thì chỉ gây ra sự TRƯỢT DỌC trên đường AS. Để đường AS thực sự DỊCH CHUYỂN, bắt buộc phải có các cú sốc từ phía cung như: thay đổi đột phá về công nghệ, lượng vốn, lao động hoặc chi phí nguyên vật liệu đầu vào.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Bài tập",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Giả định <span class=\"keyword\">lãi suất là 8%</span>. Nếu phải lựa chọn giữa <span class=\"keyword\">100$ ngày hôm nay</span>, bạn sẽ chọn phương án nào?",
     "options": [
       "116$ ngày này 2 năm sau",
@@ -2124,12 +2242,13 @@
       "116,56$ ngày này 2 năm sau"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">100$ ngày hôm nay</span> <div class=\"note\">Giá trị tương lai của 100$ sau 2 năm với lãi suất 8% là FV = 100 * (1 + 0.08)^2 = 116.64$. Do đó, việc nhận 100$ ngay hôm nay có giá trị cao hơn bất kỳ phương án nào đưa ra ở tương lai (cao nhất trong các đáp án chỉ là 116.56$).</div>",
-    "tags": [
-      "Bài tập",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Yếu tố nào sau đây <span class=\"keyword\">KHÔNG</span> phải là <span class=\"keyword\">công cụ</span> của chính sách tiền tệ?",
     "options": [
       "Trái phiếu chính phủ",
@@ -2138,12 +2257,13 @@
       "Lãi suất chiết khấu"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cổ phiếu của công ty</span> <div class=\"note\">Chính sách tiền tệ do Ngân hàng Trung ương thực hiện bằng 3 công cụ vĩ mô chính: (1) Tỷ lệ dự trữ bắt buộc, (2) Lãi suất chiết khấu, (3) Nghiệp vụ thị trường mở (mua bán trái phiếu chính phủ). Cổ phiếu công ty thuộc thị trường vốn doanh nghiệp tư nhân, không liên quan đến điều tiết cung tiền.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Bài tập",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "Giả sử tỷ lệ <span class=\"keyword\">tiền mặt</span> ngoài ngân hàng so với tiền ký gửi là <span class=\"keyword\">80%</span>, tỷ lệ <span class=\"keyword\">dự trữ chung</span> là <span class=\"keyword\">10%</span>. <span class=\"keyword\">Số nhân tiền</span> là:",
     "options": [
       "<span class=\"answer-keyword\">2</span>",
@@ -2152,12 +2272,13 @@
       "1,5"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">2</span> <div class=\"note\">Công thức Số nhân tiền tệ (mM) = (cr + 1) / (cr + rr). Trong đó tỷ lệ tiền mặt so với tiền gửi cr = 80% = 0.8; tỷ lệ dự trữ chung rr = 10% = 0.1. Suy ra mM = (0.8 + 1) / (0.8 + 0.1) = 1.8 / 0.9 = 2.</div>",
-    "tags": [
-      "Bài tập",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "Một sự gia tăng trong <span class=\"keyword\">nhập khẩu tự định</span> sẽ:",
     "options": [
       "Dịch chuyển đường IS sang phải",
@@ -2166,12 +2287,13 @@
       "<span class=\"answer-keyword\">Dịch chuyển đường IS sang trái</span>"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Dịch chuyển đường IS sang trái</span> <div class=\"note\">Nhập khẩu tự định (Mo) tăng làm cho Xuất khẩu ròng (NX = X - M) giảm, kéo theo Tổng cầu (AD) sụt giảm. Khi AD giảm, đường IS sẽ lập tức dịch chuyển sang trái (thu nhập cân bằng Y giảm tại mọi mức lãi suất).</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
-  },
-  {
+    ],
     "question": "Mối quan hệ <span class=\"keyword\">nghịch biến</span> giữa <span class=\"keyword\">đầu tư và lãi suất</span> khiến cho:",
     "options": [
       "Đường LM dốc lên",
@@ -2180,12 +2302,13 @@
       "Đường IS dốc lên"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Đường IS dốc xuống</span> <div class=\"note\">Khi lãi suất (r) tăng, chi phí đi vay trở nên đắt đỏ hơn dẫn đến đầu tư (I) giảm. Đầu tư giảm kéo theo Tổng cầu (AD) và Thu nhập (Y) giảm. Mối liên hệ \"r tăng ➔ Y giảm\" chính là nguyên nhân tạo ra độ dốc âm (dốc xuống) của đường IS.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
-  },
-  {
+    ],
     "question": "Khi <span class=\"keyword\">thu nhập tăng</span>, <span class=\"keyword\">đường IS</span> cho biết:",
     "options": [
       "lãi suất phải tăng để đảm bảo sự cân bằng trên thị trường hàng hóa.",
@@ -2194,12 +2317,13 @@
       "lãi suất phải giảm để đảm bảo sự cân bằng trên thị trường tài sản."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">lãi suất phải giảm</span> để đảm bảo sự <span class=\"answer-keyword\">cân bằng</span> trên thị trường <span class=\"answer-keyword\">hàng hóa</span>. <div class=\"note\">Đường IS (Investment = Saving) tập hợp các phối hợp (r, Y) để đảm bảo thị trường HÀNG HÓA cân bằng (Y = AD). Do đường IS có độ dốc âm, khi thu nhập Y tăng (dịch sang phải) thì mức lãi suất tương ứng r bắt buộc phải giảm xuống để duy trì trạng thái cân bằng.</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
-  },
-  {
+    ],
     "question": "Khi đầu tư làm <span class=\"keyword\">tăng khối lượng tư bản</span> trong nền kinh tế, đầu tư sẽ:",
     "options": [
       "<span class=\"answer-keyword\">Không gây ra tác động gì tới mức tổng cung ngắn hạn</span>, nhưng làm thay đổi mức <span class=\"answer-keyword\">sản lượng tiềm năng</span>, qua đó làm dịch chuyển đường <span class=\"answer-keyword\">tổng cung dài hạn sang phải</span>.",
@@ -2208,12 +2332,13 @@
       "Gây ra tác động như một cú sốc cung thuận lợi và làm dịch chuyển đường tổng cung sang phải, qua đó làm tăng cả mức tổng cung và tổng cầu."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Không gây ra tác động gì tới mức tổng cung ngắn hạn</span>, nhưng làm thay đổi mức <span class=\"answer-keyword\">sản lượng tiềm năng</span>, qua đó làm dịch chuyển đường <span class=\"answer-keyword\">tổng cung dài hạn sang phải</span>. <div class=\"note\">Gia tăng khối lượng tư bản (K) làm bành trướng năng lực sản xuất cốt lõi của quốc gia, qua đó làm tăng trực tiếp sản lượng tiềm năng (Yp). Việc Yp tăng sẽ trực tiếp đẩy đường Tổng cung dài hạn (LRAS) dịch chuyển sang phải. Mức độ tác động lên SRAS tùy thuộc quan điểm học phái nhưng nền tảng là sự dịch chuyển của LRAS.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Khái Niệm Kinh Tế Vĩ Mô Cơ Bản"
+    ],
     "question": "Sự gia tăng nhân tố nào sau đây <span class=\"keyword\">không làm tăng năng suất</span> của một quốc gia?",
     "options": [
       "Tài nguyên thiên nhiên/ công nhân",
@@ -2222,12 +2347,13 @@
       "Vốn nhân lực/ công nhân"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Lao động</span> <div class=\"note\">Năng suất (Productivity) được định nghĩa là lượng hàng hóa sản xuất ra TÍNH TRÊN MỖI ĐƠN VỊ LAO ĐỘNG (Y/L). Việc đơn thuần tăng số lượng lao động (L) chỉ làm tăng tổng sản lượng (Y) chứ không hề cải thiện năng suất bình quân của từng cá nhân. Năng suất chỉ tăng khi nâng cấp vốn nhân lực, tư bản vật chất hoặc công nghệ.</div>",
-    "tags": [
-      "Kiến thức",
-      "Khái Niệm Kinh Tế Vĩ Mô Cơ Bản"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "<span class=\"keyword\">Đường tổng cung</span> thể hiện mối quan hệ giữa:",
     "options": [
       "<span class=\"answer-keyword\">mức giá chung</span> và <span class=\"answer-keyword\">lượng tổng cung</span>.",
@@ -2236,12 +2362,13 @@
       "mức giá chung và GDP danh nghĩa."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">mức giá chung</span> và <span class=\"answer-keyword\">lượng tổng cung</span>. <div class=\"note\">Đường Tổng cung (AS - Aggregate Supply) là đường biểu diễn lượng hàng hóa và dịch vụ mà các doanh nghiệp sẵn sàng sản xuất (Lượng tổng cung - nằm ở trục hoành) tương ứng tại mỗi mức giá chung (Trục tung) trong nền kinh tế.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
+    ],
     "question": "<span class=\"keyword\">Đường BP</span> được định nghĩa là một đường tập hợp những phối hợp giữa <span class=\"keyword\">lãi suất và sản lượng</span> mà ở đó:",
     "options": [
       "Thị trường hàng hóa cân bằng",
@@ -2250,12 +2377,13 @@
       "Cán cân thương mại cân bằng"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Cán cân thanh toán cân bằng</span> <div class=\"note\">Đường BP (Balance of Payments) tập hợp các phối hợp (r, Y) để Cán cân thanh toán quốc gia đạt trạng thái cân bằng (BP = 0). Nếu nằm trên đường BP thì thặng dư/thâm hụt tài khoản vãng lai (NX) sẽ được bù đắp vừa khít bởi thâm hụt/thặng dư của tài khoản vốn (F).</div>",
+    "weight": "normal"
+  },
+  {
     "tags": [
       "Kiến thức",
       "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
-  },
-  {
+    ],
     "question": "Xét nền <span class=\"keyword\">kinh tế nhỏ</span> có <span class=\"keyword\">vốn luân chuyển</span> tự do, để <span class=\"keyword\">cố định tỷ giá</span> hối đoái, <span class=\"keyword\">chính sách tài khóa thu hẹp</span> thì:",
     "options": [
       "Phải được phối hợp với chính sách tiền tệ mở rộng.",
@@ -2264,12 +2392,13 @@
       "Sẽ làm tăng lãi suất, tăng sản lượng."
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Phải được phối hợp</span> với <span class=\"answer-keyword\">chính sách tiền tệ thu hẹp</span>. <div class=\"note\">Trong mô hình Mundell-Fleming (vốn luân chuyển hoàn hảo), chính sách tài khóa thu hẹp làm giảm lãi suất trong nước. Dòng vốn lập tức chảy ra ngoài làm đồng nội tệ có áp lực mất giá. Để CỐ ĐỊNH tỷ giá, NHTW bắt buộc phải can thiệp bằng cách bán ngoại tệ/rút nội tệ về, tức là bị động thực hiện chính sách tiền tệ THU HẸP.</div>",
-    "tags": [
-      "Kiến thức",
-      "Thị Trường Tiền Tệ & Tài Chính Quốc Tế"
-    ]
+    "weight": "normal"
   },
   {
+    "tags": [
+      "Kiến thức",
+      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
+    ],
     "question": "<span class=\"keyword\">Thành phần nào</span> của tổng chi tiêu <span class=\"keyword\">thay đổi nhiều hơn</span> trong một <span class=\"keyword\">chu kỳ kinh doanh</span> (xét trên góc độ tỷ lệ)?",
     "options": [
       "Chi tiêu của doanh nghiệp về tiền công và các loại tiền thưởng",
@@ -2278,9 +2407,6 @@
       "Chi tiêu cho tiêu dùng hàng hóa và dịch vụ"
     ],
     "answer": "<div class=\"answer-title\">✅ Đáp án:</div><span class=\"answer-keyword\">Chi tiêu của doanh nghiệp</span> về <span class=\"answer-keyword\">hàng hóa tư bản</span> <div class=\"note\">Chi tiêu cho hàng hóa tư bản (đầu tư của doanh nghiệp) là thành phần biến động mạnh nhất và nhạy cảm nhất theo chu kỳ kinh doanh. Trong khi đó, tiêu dùng của hộ gia đình (C) hoặc chi tiêu chính phủ (G) thường ổn định hơn nhiều nhờ xu hướng duy trì mức sống và các cam kết ngân sách dài hạn.</div>",
-    "tags": [
-      "Kiến thức",
-      "Tổng Cung, Tổng Cầu & Mô Hình Vĩ Mô"
-    ]
+    "weight": "normal"
   }
 ]
